@@ -1,0 +1,324 @@
+{
+  "version": "2.5B.0",
+  "fixture": "archive q scores are synthetic; RuleIR programs and proposal interpreter are real",
+  "lineage": [
+    {
+      "generation": 1,
+      "parent": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+      "child": "74ab85bbb58e188a422997a8ad899c779032db194ae6cc82a0f5c50260e799dd",
+      "edit": "PARENT:uniform->best",
+      "proposal_options": 15
+    },
+    {
+      "generation": 2,
+      "parent": "74ab85bbb58e188a422997a8ad899c779032db194ae6cc82a0f5c50260e799dd",
+      "child": "1710b41ec57395e86f10fb44b9c81958060c5c1f61cebb7902cefaa509467f3b",
+      "edit": "ADD_FILTER:rare_family",
+      "proposal_options": 15
+    }
+  ],
+  "lineage_status": "ungated, generated without selecting on dev/neural scores",
+  "editor_hashes": {
+    "fixed": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+    "static_adaptive": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+    "parent_best": "74ab85bbb58e188a422997a8ad899c779032db194ae6cc82a0f5c50260e799dd",
+    "learning_rate_family": "9508bd27ebf45fc86e87ca17ee289cba0c16a4ad21bfdc174710e70381e13805",
+    "self_only_negative": "ed59ebf906d491f9cbd6d23687cb238f80237948a72c04349146450c186ff0a3",
+    "inherited_gen1": "74ab85bbb58e188a422997a8ad899c779032db194ae6cc82a0f5c50260e799dd",
+    "inherited_gen2": "1710b41ec57395e86f10fb44b9c81958060c5c1f61cebb7902cefaa509467f3b"
+  },
+  "search_hashes": {
+    "fixed": "f11be241577291bdf843f4a5800feeb63900f134bbc24691d01025804a059ce7",
+    "static_adaptive": "17c64eb4d37f8b3e937a7898975021be9eeb182ab0760359cf7ac6521f2932dd",
+    "parent_best": "98dfca1e1330557ed676dc034ade4c521db91cf008d00d6ec2fd5fa74275784a",
+    "learning_rate_family": "800c8e5e407d8b3288a40d180acb50be330373499645b480fdc665bfb3bca479",
+    "self_only_negative": "f11be241577291bdf843f4a5800feeb63900f134bbc24691d01025804a059ce7",
+    "inherited_gen1": "98dfca1e1330557ed676dc034ade4c521db91cf008d00d6ec2fd5fa74275784a",
+    "inherited_gen2": "6a42b56e94bc9023fbf56c6d3ce11461d8fce89718c7cf277007133b5d1a5619"
+  },
+  "comparisons": {
+    "fixed": {
+      "cases": 36,
+      "different_rule_trace_count": 0,
+      "difference_rate": 0.0,
+      "nonempty_proposals": 36,
+      "unique_programs": 13,
+      "total_proposal_attempts": 38
+    },
+    "static_adaptive": {
+      "cases": 36,
+      "different_rule_trace_count": 36,
+      "difference_rate": 1.0,
+      "nonempty_proposals": 36,
+      "unique_programs": 3,
+      "total_proposal_attempts": 36
+    },
+    "parent_best": {
+      "cases": 36,
+      "different_rule_trace_count": 32,
+      "difference_rate": 0.8888888888888888,
+      "nonempty_proposals": 36,
+      "unique_programs": 20,
+      "total_proposal_attempts": 36
+    },
+    "learning_rate_family": {
+      "cases": 36,
+      "different_rule_trace_count": 32,
+      "difference_rate": 0.8888888888888888,
+      "nonempty_proposals": 36,
+      "unique_programs": 6,
+      "total_proposal_attempts": 40
+    },
+    "self_only_negative": {
+      "cases": 36,
+      "different_rule_trace_count": 0,
+      "difference_rate": 0.0,
+      "nonempty_proposals": 36,
+      "unique_programs": 13,
+      "total_proposal_attempts": 38
+    },
+    "inherited_gen1": {
+      "cases": 36,
+      "different_rule_trace_count": 32,
+      "difference_rate": 0.8888888888888888,
+      "nonempty_proposals": 36,
+      "unique_programs": 20,
+      "total_proposal_attempts": 36
+    },
+    "inherited_gen2": {
+      "cases": 36,
+      "different_rule_trace_count": 36,
+      "difference_rate": 1.0,
+      "nonempty_proposals": 36,
+      "unique_programs": 10,
+      "total_proposal_attempts": 36
+    }
+  },
+  "examples": {
+    "fixed": [
+      {
+        "fixture": "normal",
+        "seed": 0,
+        "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+        "proposal": "ffa64326d64b09799fad07d2a9a13e4b198feeb1d467c7938c4e9869640459d3",
+        "family": "structural",
+        "action": "memory_state:g",
+        "attempts": 1,
+        "rejections": 0
+      },
+      {
+        "fixture": "normal",
+        "seed": 1,
+        "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+        "proposal": "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+        "family": "structural",
+        "action": "memory_state:g",
+        "attempts": 1,
+        "rejections": 0
+      },
+      {
+        "fixture": "normal",
+        "seed": 2,
+        "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+        "proposal": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+        "family": "decay",
+        "action": "decay:20->zero",
+        "attempts": 1,
+        "rejections": 0
+      }
+    ],
+    "static_adaptive": [
+      {
+        "fixture": "normal",
+        "seed": 0,
+        "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+        "proposal": "95f565de08ef7cbb9894885fd7d80eddda77868c70c608eb29b196256f710d02",
+        "family": "decay",
+        "action": "decay:5->wd_small",
+        "attempts": 1,
+        "rejections": 0
+      },
+      {
+        "fixture": "normal",
+        "seed": 1,
+        "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+        "proposal": "95f565de08ef7cbb9894885fd7d80eddda77868c70c608eb29b196256f710d02",
+        "family": "decay",
+        "action": "decay:5->wd_small",
+        "attempts": 1,
+        "rejections": 0
+      },
+      {
+        "fixture": "normal",
+        "seed": 2,
+        "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+        "proposal": "95f565de08ef7cbb9894885fd7d80eddda77868c70c608eb29b196256f710d02",
+        "family": "decay",
+        "action": "decay:5->wd_small",
+        "attempts": 1,
+        "rejections": 0
+      }
+    ],
+    "parent_best": [
+      {
+        "fixture": "normal",
+        "seed": 0,
+        "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+        "proposal": "009efa589128e9e20ac58259f26ac4f4f5d5ba4b02ddef784d21ef3172836735",
+        "family": "decay",
+        "action": "decay:5->zero",
+        "attempts": 1,
+        "rejections": 0
+      },
+      {
+        "fixture": "normal",
+        "seed": 1,
+        "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+        "proposal": "32d70970a5cb62ac81170980e349bc0c57622df6896d0e0c02c268a4458f3fb9",
+        "family": "moment",
+        "action": "beta:b1->b99",
+        "attempts": 1,
+        "rejections": 0
+      },
+      {
+        "fixture": "normal",
+        "seed": 2,
+        "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+        "proposal": "1c03ef68f1ebb7b801958d7d5e58b4e1f827cd3b0c0f7470271d682342d5d406",
+        "family": "structural",
+        "action": "memory_state:m",
+        "attempts": 1,
+        "rejections": 0
+      }
+    ],
+    "learning_rate_family": [
+      {
+        "fixture": "normal",
+        "seed": 0,
+        "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+        "proposal": "ffa64326d64b09799fad07d2a9a13e4b198feeb1d467c7938c4e9869640459d3",
+        "family": "structural",
+        "action": "memory_state:g",
+        "attempts": 1,
+        "rejections": 0
+      },
+      {
+        "fixture": "normal",
+        "seed": 1,
+        "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+        "proposal": "00f51e8eefea1ac5f327999b387eebee1f0282112d3117f6719e22cff7dab54d",
+        "family": "learning_rate",
+        "action": "lr:lr012->lr",
+        "attempts": 1,
+        "rejections": 0
+      },
+      {
+        "fixture": "normal",
+        "seed": 2,
+        "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+        "proposal": "00f51e8eefea1ac5f327999b387eebee1f0282112d3117f6719e22cff7dab54d",
+        "family": "learning_rate",
+        "action": "lr:lr012->lr",
+        "attempts": 1,
+        "rejections": 0
+      }
+    ],
+    "self_only_negative": [
+      {
+        "fixture": "normal",
+        "seed": 0,
+        "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+        "proposal": "ffa64326d64b09799fad07d2a9a13e4b198feeb1d467c7938c4e9869640459d3",
+        "family": "structural",
+        "action": "memory_state:g",
+        "attempts": 1,
+        "rejections": 0
+      },
+      {
+        "fixture": "normal",
+        "seed": 1,
+        "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+        "proposal": "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+        "family": "structural",
+        "action": "memory_state:g",
+        "attempts": 1,
+        "rejections": 0
+      },
+      {
+        "fixture": "normal",
+        "seed": 2,
+        "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+        "proposal": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+        "family": "decay",
+        "action": "decay:20->zero",
+        "attempts": 1,
+        "rejections": 0
+      }
+    ],
+    "inherited_gen1": [
+      {
+        "fixture": "normal",
+        "seed": 0,
+        "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+        "proposal": "009efa589128e9e20ac58259f26ac4f4f5d5ba4b02ddef784d21ef3172836735",
+        "family": "decay",
+        "action": "decay:5->zero",
+        "attempts": 1,
+        "rejections": 0
+      },
+      {
+        "fixture": "normal",
+        "seed": 1,
+        "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+        "proposal": "32d70970a5cb62ac81170980e349bc0c57622df6896d0e0c02c268a4458f3fb9",
+        "family": "moment",
+        "action": "beta:b1->b99",
+        "attempts": 1,
+        "rejections": 0
+      },
+      {
+        "fixture": "normal",
+        "seed": 2,
+        "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+        "proposal": "1c03ef68f1ebb7b801958d7d5e58b4e1f827cd3b0c0f7470271d682342d5d406",
+        "family": "structural",
+        "action": "memory_state:m",
+        "attempts": 1,
+        "rejections": 0
+      }
+    ],
+    "inherited_gen2": [
+      {
+        "fixture": "normal",
+        "seed": 0,
+        "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+        "proposal": "95f565de08ef7cbb9894885fd7d80eddda77868c70c608eb29b196256f710d02",
+        "family": "decay",
+        "action": "decay:5->wd_small",
+        "attempts": 1,
+        "rejections": 0
+      },
+      {
+        "fixture": "normal",
+        "seed": 1,
+        "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+        "proposal": "009efa589128e9e20ac58259f26ac4f4f5d5ba4b02ddef784d21ef3172836735",
+        "family": "decay",
+        "action": "decay:5->zero",
+        "attempts": 1,
+        "rejections": 0
+      },
+      {
+        "fixture": "normal",
+        "seed": 2,
+        "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+        "proposal": "009efa589128e9e20ac58259f26ac4f4f5d5ba4b02ddef784d21ef3172836735",
+        "family": "decay",
+        "action": "decay:5->zero",
+        "attempts": 1,
+        "rejections": 0
+      }
+    ]
+  },
+  "trial_seeds": 12
+}

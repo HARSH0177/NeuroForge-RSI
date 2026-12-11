@@ -1,0 +1,282 @@
+{
+  "parity": [
+    {
+      "graph": "MaleCNS",
+      "rule": "SGD",
+      "max_abs_weight_diff": 0.0,
+      "updates": 8,
+      "rule_update_seconds": 0.014641080999695077,
+      "reference_update_seconds": 0.042028964000110136
+    },
+    {
+      "graph": "MaleCNS",
+      "rule": "Momentum",
+      "max_abs_weight_diff": 1.1641532182693481e-10,
+      "updates": 8,
+      "rule_update_seconds": 0.016187027000000853,
+      "reference_update_seconds": 0.022464017999936914
+    },
+    {
+      "graph": "MaleCNS",
+      "rule": "Adam",
+      "max_abs_weight_diff": 2.384185791015625e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.03428732999987005,
+      "reference_update_seconds": 0.11430799799995839
+    },
+    {
+      "graph": "MaleCNS",
+      "rule": "AdamW",
+      "max_abs_weight_diff": 1.1920928955078125e-06,
+      "updates": 8,
+      "rule_update_seconds": 0.036964152999985345,
+      "reference_update_seconds": 0.00447710499997811
+    },
+    {
+      "graph": "MaleCNS",
+      "rule": "Lion",
+      "max_abs_weight_diff": 9.5367431640625e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.025637908999897263,
+      "reference_update_seconds": 0.0013656499999115113
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "SGD",
+      "max_abs_weight_diff": 7.450580596923828e-09,
+      "updates": 8,
+      "rule_update_seconds": 0.014805072999934055,
+      "reference_update_seconds": 0.002245959999754632
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "Momentum",
+      "max_abs_weight_diff": 9.313225746154785e-10,
+      "updates": 8,
+      "rule_update_seconds": 0.015426123999986885,
+      "reference_update_seconds": 0.0023244330002398783
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "Adam",
+      "max_abs_weight_diff": 3.5762786865234375e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.03488829200011878,
+      "reference_update_seconds": 0.004983004999985496
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "AdamW",
+      "max_abs_weight_diff": 9.5367431640625e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.03846132299997862,
+      "reference_update_seconds": 0.00509380300002249
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "Lion",
+      "max_abs_weight_diff": 9.5367431640625e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.029103734000273107,
+      "reference_update_seconds": 0.001519180999935088
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "SGD",
+      "max_abs_weight_diff": 5.960464477539063e-08,
+      "updates": 8,
+      "rule_update_seconds": 0.013801050999973086,
+      "reference_update_seconds": 0.0021190199998954995
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "Momentum",
+      "max_abs_weight_diff": 3.725290298461914e-09,
+      "updates": 8,
+      "rule_update_seconds": 0.016565491999813275,
+      "reference_update_seconds": 0.002936690000069575
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "Adam",
+      "max_abs_weight_diff": 4.76837158203125e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.04262613099990631,
+      "reference_update_seconds": 0.005584060999922258
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "AdamW",
+      "max_abs_weight_diff": 9.5367431640625e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.039673653999898306,
+      "reference_update_seconds": 0.005645507999929578
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "Lion",
+      "max_abs_weight_diff": 1.0728836059570312e-06,
+      "updates": 8,
+      "rule_update_seconds": 0.026583338000023105,
+      "reference_update_seconds": 0.001645195999913085
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "SGD",
+      "max_abs_weight_diff": 7.450580596923828e-09,
+      "updates": 8,
+      "rule_update_seconds": 0.014140035000082207,
+      "reference_update_seconds": 0.0022729259999323403
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "Momentum",
+      "max_abs_weight_diff": 1.4901161193847656e-08,
+      "updates": 8,
+      "rule_update_seconds": 0.01662145600016629,
+      "reference_update_seconds": 0.0029395919999615217
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "Adam",
+      "max_abs_weight_diff": 4.76837158203125e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.036241219999965324,
+      "reference_update_seconds": 0.005227656999977626
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "AdamW",
+      "max_abs_weight_diff": 1.1920928955078125e-06,
+      "updates": 8,
+      "rule_update_seconds": 0.03919712799984154,
+      "reference_update_seconds": 0.006027014000210329
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "Lion",
+      "max_abs_weight_diff": 1.0728836059570312e-06,
+      "updates": 8,
+      "rule_update_seconds": 0.030155753000144614,
+      "reference_update_seconds": 0.001976277000153459
+    }
+  ],
+  "packed_forward_and_gradient": "passed all four",
+  "stress_tests": "passed",
+  "candidate_count": 12,
+  "proposal_attempts": 7,
+  "seconds": 13.413768105000031,
+  "editor_positive_control": {
+    "positive_control": "constructed editor scoring fixture (not neural)",
+    "success": true,
+    "three_valid_beneficial_neighbor_steps": [
+      {
+        "generation": 1,
+        "seed_search_attempts": 7,
+        "edit": "FAMILY:any->learning_rate",
+        "parent": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+        "child": "9508bd27ebf45fc86e87ca17ee289cba0c16a4ad21bfdc174710e70381e13805",
+        "before": 0.0,
+        "after": 0.5
+      },
+      {
+        "generation": 2,
+        "seed_search_attempts": 9,
+        "edit": "ADD_FILTER:rare_family",
+        "parent": "9508bd27ebf45fc86e87ca17ee289cba0c16a4ad21bfdc174710e70381e13805",
+        "child": "3547230ed7e37297fc7ec5ee863a6089208461c38d42df999dac38c4a51b3a0e",
+        "before": 0.5,
+        "after": 0.55
+      },
+      {
+        "generation": 3,
+        "seed_search_attempts": 2,
+        "edit": "PICK:uniform->priority",
+        "parent": "3547230ed7e37297fc7ec5ee863a6089208461c38d42df999dac38c4a51b3a0e",
+        "child": "7d3117f4f99eb403bb583f4efc3b9dcced403e077ca4c266f27335bc8c26c701",
+        "before": 0.55,
+        "after": 0.67
+      }
+    ],
+    "heldout_fixture_baseline": 0.021,
+    "heldout_fixture_final": 0.6910000000000001,
+    "self_edit_dispatch": {
+      "edit": "FAMILY:any->moment",
+      "mode": "any"
+    },
+    "warning": "Guided best-neighbor enumeration, not autonomous self-improvement."
+  },
+  "lion024_reference": {
+    "max_abs_difference": 0.0,
+    "rule_id": "Lion_lr0.024",
+    "note": "Lion .024 vs V2.2b R00 = twice Lion .012 update; float64 state comparisons."
+  },
+  "v23b_tests": {
+    "passed": true,
+    "neutral_veto": true,
+    "tie_rejection": true,
+    "paired_regression_rejection": true,
+    "positive_gate_fixture": true,
+    "inherited_self_edit_mode_obeyed": true,
+    "attempted_options": 15,
+    "guided_two_step_fixture": [
+      {
+        "generation": 1,
+        "seed_search_attempts": 19,
+        "from": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+        "to": "74ab85bbb58e188a422997a8ad899c779032db194ae6cc82a0f5c50260e799dd",
+        "promotion": true
+      },
+      {
+        "generation": 2,
+        "seed_search_attempts": 4,
+        "from": "74ab85bbb58e188a422997a8ad899c779032db194ae6cc82a0f5c50260e799dd",
+        "to": "474b3d59793ab23e869379ac9d6965984ca3f0369dec7de9551092ffd8f5b80f",
+        "promotion": true
+      }
+    ],
+    "warning": "Constructed deterministic fixtures; not an empirical neural RSI result."
+  },
+  "v24_task_validation": {
+    "two_cue_xor_balanced": true,
+    "deterministic_by_seed": true,
+    "shape": [
+      19,
+      16,
+      8
+    ],
+    "six_additional_balanced_seeds": [
+      [
+        32,
+        32,
+        16
+      ],
+      [
+        32,
+        32,
+        16
+      ],
+      [
+        32,
+        32,
+        16
+      ],
+      [
+        32,
+        32,
+        16
+      ],
+      [
+        32,
+        32,
+        16
+      ],
+      [
+        32,
+        32,
+        16
+      ]
+    ],
+    "note": "XOR is an engineered within-project task. This is not evidence of broad cognitive transfer."
+  }
+}

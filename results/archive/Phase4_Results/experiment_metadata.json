@@ -1,0 +1,14 @@
+{
+  "title": "Phase 4 self-editing search mechanism positive control",
+  "protocol": "Synthetic quadratic learning-rule search; fixed meta editing versus editable meta editing",
+  "seed": 20261112,
+  "search_budget": 8,
+  "rounds": 6,
+  "children_per_round": 6,
+  "replicates": 5,
+  "successor_trials": 3,
+  "future_weight": 0.55,
+  "runtime_seconds": 18.853,
+  "warning": "This pilot DOES NOT establish general RSI, statistical significance, or an advantage of biological wiring.",
+  "holdout_protocol": "Test suites created from separate seeds; no heldout tests used for acceptance."
+}

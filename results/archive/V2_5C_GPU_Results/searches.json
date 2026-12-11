@@ -1,0 +1,1822 @@
+{
+  "conventional_grid_development": {
+    "Lion_lr012": 0.2069943312,
+    "Lion_lr018": 0.3519724004,
+    "Lion_lr024": 0.3900022515,
+    "Lion_lr_large": 0.5526002865,
+    "Lion_lr036": 0.567500713,
+    "AdamW_lr012": 0.0160208166,
+    "AdamW_lr024": 0.0650588601
+  },
+  "conventional_selected_name": "Lion_lr036",
+  "conventional_selected_rule": [
+    [
+      [
+        "r0",
+        "mul",
+        "b1",
+        "m"
+      ],
+      [
+        "r1",
+        "sub",
+        "one",
+        "b1"
+      ],
+      [
+        "r2",
+        "mul",
+        "r1",
+        "g"
+      ],
+      [
+        "r3",
+        "add",
+        "r0",
+        "r2"
+      ],
+      [
+        "r4",
+        "sign",
+        "r3"
+      ],
+      [
+        "r5",
+        "mul",
+        "wd",
+        "w"
+      ],
+      [
+        "r6",
+        "add",
+        "r4",
+        "r5"
+      ],
+      [
+        "r7",
+        "mul",
+        "lr036",
+        "r6"
+      ],
+      [
+        "r8",
+        "neg",
+        "r7"
+      ],
+      [
+        "r9",
+        "mul",
+        "b99",
+        "m"
+      ],
+      [
+        "r10",
+        "sub",
+        "one",
+        "b99"
+      ],
+      [
+        "r11",
+        "mul",
+        "r10",
+        "g"
+      ],
+      [
+        "r12",
+        "add",
+        "r9",
+        "r11"
+      ]
+    ],
+    [
+      "r8",
+      "r12",
+      "v"
+    ]
+  ],
+  "conventional_selected_hash": "1a7ba42f3ba3aa4deb0e1fd1625490512f644b3761c8e6add33ea69635fca5f1",
+  "proposal_searches": {
+    "83017": {
+      "fixed": {
+        "events": [
+          {
+            "step": 0,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "b893cb03c7d71ee74d630dfcda6b370b277d95d51a346a0c6b4edd56e6b3b7db",
+            "family": "structural",
+            "action": "memory_state:m",
+            "dev_Q": -0.024209909741171598
+          },
+          {
+            "step": 1,
+            "parent": "b893cb03c7d71ee74d630dfcda6b370b277d95d51a346a0c6b4edd56e6b3b7db",
+            "attempts": 1,
+            "child": "075569b3aec16ceb953135f789b319c261041dd1b642660bdbed16946ab1fe6a",
+            "family": "structural",
+            "action": "delta_scale:half",
+            "dev_Q": -0.02356974493034958
+          }
+        ],
+        "stage": "selected",
+        "dev_selected_Q": 0.20699433119266994,
+        "selected_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+        "selected_rule": [
+          [
+            [
+              "r0",
+              "mul",
+              "b1",
+              "m"
+            ],
+            [
+              "r1",
+              "sub",
+              "one",
+              "b1"
+            ],
+            [
+              "r2",
+              "mul",
+              "r1",
+              "g"
+            ],
+            [
+              "r3",
+              "add",
+              "r0",
+              "r2"
+            ],
+            [
+              "r4",
+              "sign",
+              "r3"
+            ],
+            [
+              "r5",
+              "mul",
+              "wd",
+              "w"
+            ],
+            [
+              "r6",
+              "add",
+              "r4",
+              "r5"
+            ],
+            [
+              "r7",
+              "mul",
+              "lr012",
+              "r6"
+            ],
+            [
+              "r8",
+              "neg",
+              "r7"
+            ],
+            [
+              "r9",
+              "mul",
+              "b99",
+              "m"
+            ],
+            [
+              "r10",
+              "sub",
+              "one",
+              "b99"
+            ],
+            [
+              "r11",
+              "mul",
+              "r10",
+              "g"
+            ],
+            [
+              "r12",
+              "add",
+              "r9",
+              "r11"
+            ]
+          ],
+          [
+            "r8",
+            "r12",
+            "v"
+          ]
+        ],
+        "dev_gain_vs_start": 0.0,
+        "logical_proposals": 2,
+        "accepted_generation": "ungated/frozen; no EditorIR promotion"
+      },
+      "static_adaptive": {
+        "events": [
+          {
+            "step": 0,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+            "family": "moment",
+            "action": "beta:b1->b95",
+            "dev_Q": 0.24184160243911348
+          },
+          {
+            "step": 1,
+            "parent": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+            "attempts": 1,
+            "child": "c1e006a120cb83cfc0f902c24cecf92a1b2cc731a75bf2f77dbe3acf8bc23280",
+            "family": "decay",
+            "action": "decay:5->wd_small",
+            "dev_Q": 0.2711645387135516
+          }
+        ],
+        "stage": "selected",
+        "dev_selected_Q": 0.2711645387135516,
+        "selected_rule_hash": "c1e006a120cb83cfc0f902c24cecf92a1b2cc731a75bf2f77dbe3acf8bc23280",
+        "selected_rule": [
+          [
+            [
+              "r0",
+              "mul",
+              "b95",
+              "m"
+            ],
+            [
+              "r1",
+              "sub",
+              "one",
+              "b95"
+            ],
+            [
+              "r2",
+              "mul",
+              "r1",
+              "g"
+            ],
+            [
+              "r3",
+              "add",
+              "r0",
+              "r2"
+            ],
+            [
+              "r4",
+              "sign",
+              "r3"
+            ],
+            [
+              "r5",
+              "mul",
+              "wd_small",
+              "w"
+            ],
+            [
+              "r6",
+              "add",
+              "r4",
+              "r5"
+            ],
+            [
+              "r7",
+              "mul",
+              "lr012",
+              "r6"
+            ],
+            [
+              "r8",
+              "neg",
+              "r7"
+            ],
+            [
+              "r9",
+              "mul",
+              "b99",
+              "m"
+            ],
+            [
+              "r10",
+              "sub",
+              "one",
+              "b99"
+            ],
+            [
+              "r11",
+              "mul",
+              "r10",
+              "g"
+            ],
+            [
+              "r12",
+              "add",
+              "r9",
+              "r11"
+            ]
+          ],
+          [
+            "r8",
+            "r12",
+            "v"
+          ]
+        ],
+        "dev_gain_vs_start": 0.06417020752088168,
+        "logical_proposals": 2,
+        "accepted_generation": "ungated/frozen; no EditorIR promotion"
+      },
+      "inherited_gen1": {
+        "events": [
+          {
+            "step": 0,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+            "family": "structural",
+            "action": "memory_state:g",
+            "dev_Q": -0.030922335276796775
+          },
+          {
+            "step": 1,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "4f8f49ec57fb548ae2d08656334ee63cc10d1376051158561a349deacc1b4bfc",
+            "family": "structural",
+            "action": "softsign:4:eps4",
+            "dev_Q": 0.01624784918573476
+          }
+        ],
+        "stage": "selected",
+        "dev_selected_Q": 0.20699433119266994,
+        "selected_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+        "selected_rule": [
+          [
+            [
+              "r0",
+              "mul",
+              "b1",
+              "m"
+            ],
+            [
+              "r1",
+              "sub",
+              "one",
+              "b1"
+            ],
+            [
+              "r2",
+              "mul",
+              "r1",
+              "g"
+            ],
+            [
+              "r3",
+              "add",
+              "r0",
+              "r2"
+            ],
+            [
+              "r4",
+              "sign",
+              "r3"
+            ],
+            [
+              "r5",
+              "mul",
+              "wd",
+              "w"
+            ],
+            [
+              "r6",
+              "add",
+              "r4",
+              "r5"
+            ],
+            [
+              "r7",
+              "mul",
+              "lr012",
+              "r6"
+            ],
+            [
+              "r8",
+              "neg",
+              "r7"
+            ],
+            [
+              "r9",
+              "mul",
+              "b99",
+              "m"
+            ],
+            [
+              "r10",
+              "sub",
+              "one",
+              "b99"
+            ],
+            [
+              "r11",
+              "mul",
+              "r10",
+              "g"
+            ],
+            [
+              "r12",
+              "add",
+              "r9",
+              "r11"
+            ]
+          ],
+          [
+            "r8",
+            "r12",
+            "v"
+          ]
+        ],
+        "dev_gain_vs_start": 0.0,
+        "logical_proposals": 2,
+        "accepted_generation": "ungated/frozen; no EditorIR promotion"
+      },
+      "inherited_gen2": {
+        "events": [
+          {
+            "step": 0,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+            "family": "structural",
+            "action": "memory_state:g",
+            "dev_Q": -0.030922335276796775
+          },
+          {
+            "step": 1,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "2ece38960b0f40634f5ed094e4eb1dd4fa88374722d693a68a4851e61cf6db50",
+            "family": "moment",
+            "action": "beta:b99->b1",
+            "dev_Q": 0.1571339705920893
+          }
+        ],
+        "stage": "selected",
+        "dev_selected_Q": 0.20699433119266994,
+        "selected_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+        "selected_rule": [
+          [
+            [
+              "r0",
+              "mul",
+              "b1",
+              "m"
+            ],
+            [
+              "r1",
+              "sub",
+              "one",
+              "b1"
+            ],
+            [
+              "r2",
+              "mul",
+              "r1",
+              "g"
+            ],
+            [
+              "r3",
+              "add",
+              "r0",
+              "r2"
+            ],
+            [
+              "r4",
+              "sign",
+              "r3"
+            ],
+            [
+              "r5",
+              "mul",
+              "wd",
+              "w"
+            ],
+            [
+              "r6",
+              "add",
+              "r4",
+              "r5"
+            ],
+            [
+              "r7",
+              "mul",
+              "lr012",
+              "r6"
+            ],
+            [
+              "r8",
+              "neg",
+              "r7"
+            ],
+            [
+              "r9",
+              "mul",
+              "b99",
+              "m"
+            ],
+            [
+              "r10",
+              "sub",
+              "one",
+              "b99"
+            ],
+            [
+              "r11",
+              "mul",
+              "r10",
+              "g"
+            ],
+            [
+              "r12",
+              "add",
+              "r9",
+              "r11"
+            ]
+          ],
+          [
+            "r8",
+            "r12",
+            "v"
+          ]
+        ],
+        "dev_gain_vs_start": 0.0,
+        "logical_proposals": 2,
+        "accepted_generation": "ungated/frozen; no EditorIR promotion"
+      },
+      "random_search": {
+        "events": [
+          {
+            "step": 0,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+            "family": "structural",
+            "action": "memory_state:g",
+            "dev_Q": -0.030922335276796775
+          },
+          {
+            "step": 1,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "fe0e8f89db00a604440af811d1769d419dfa8aed4f007f32c5ca6bc0d461c696",
+            "family": "structural",
+            "action": "delta_scale:half",
+            "dev_Q": 0.03866304675220376
+          }
+        ],
+        "stage": "selected",
+        "dev_selected_Q": 0.20699433119266994,
+        "selected_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+        "selected_rule": [
+          [
+            [
+              "r0",
+              "mul",
+              "b1",
+              "m"
+            ],
+            [
+              "r1",
+              "sub",
+              "one",
+              "b1"
+            ],
+            [
+              "r2",
+              "mul",
+              "r1",
+              "g"
+            ],
+            [
+              "r3",
+              "add",
+              "r0",
+              "r2"
+            ],
+            [
+              "r4",
+              "sign",
+              "r3"
+            ],
+            [
+              "r5",
+              "mul",
+              "wd",
+              "w"
+            ],
+            [
+              "r6",
+              "add",
+              "r4",
+              "r5"
+            ],
+            [
+              "r7",
+              "mul",
+              "lr012",
+              "r6"
+            ],
+            [
+              "r8",
+              "neg",
+              "r7"
+            ],
+            [
+              "r9",
+              "mul",
+              "b99",
+              "m"
+            ],
+            [
+              "r10",
+              "sub",
+              "one",
+              "b99"
+            ],
+            [
+              "r11",
+              "mul",
+              "r10",
+              "g"
+            ],
+            [
+              "r12",
+              "add",
+              "r9",
+              "r11"
+            ]
+          ],
+          [
+            "r8",
+            "r12",
+            "v"
+          ]
+        ],
+        "dev_gain_vs_start": 0.0,
+        "logical_proposals": 2,
+        "accepted_generation": "ungated/frozen; no EditorIR promotion"
+      },
+      "preselected_control": {
+        "name": "conventional",
+        "dev_Q": 0.5675007129575756,
+        "rule_hash": "1a7ba42f3ba3aa4deb0e1fd1625490512f644b3761c8e6add33ea69635fca5f1"
+      }
+    },
+    "93113": {
+      "fixed": {
+        "events": [
+          {
+            "step": 0,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "d74be15136bdf15663c5a378e92c98536afe3e3bc8fb00cd9dcac988c5287b5e",
+            "family": "structural",
+            "action": "delta_scale:two",
+            "dev_Q": 0.39000225153541157
+          },
+          {
+            "step": 1,
+            "parent": "d74be15136bdf15663c5a378e92c98536afe3e3bc8fb00cd9dcac988c5287b5e",
+            "attempts": 1,
+            "child": "26ddd6a296911d74f616e14794d32be4ce611b6166bf623fdd4dcd9b8017123f",
+            "family": "decay",
+            "action": "decay:5->zero",
+            "dev_Q": 0.4507219965487395
+          }
+        ],
+        "stage": "selected",
+        "dev_selected_Q": 0.4507219965487395,
+        "selected_rule_hash": "26ddd6a296911d74f616e14794d32be4ce611b6166bf623fdd4dcd9b8017123f",
+        "selected_rule": [
+          [
+            [
+              "r0",
+              "mul",
+              "b1",
+              "m"
+            ],
+            [
+              "r1",
+              "sub",
+              "one",
+              "b1"
+            ],
+            [
+              "r2",
+              "mul",
+              "r1",
+              "g"
+            ],
+            [
+              "r3",
+              "add",
+              "r0",
+              "r2"
+            ],
+            [
+              "r4",
+              "sign",
+              "r3"
+            ],
+            [
+              "r5",
+              "mul",
+              "zero",
+              "w"
+            ],
+            [
+              "r6",
+              "add",
+              "r4",
+              "r5"
+            ],
+            [
+              "r7",
+              "mul",
+              "lr012",
+              "r6"
+            ],
+            [
+              "r8",
+              "neg",
+              "r7"
+            ],
+            [
+              "r9",
+              "mul",
+              "b99",
+              "m"
+            ],
+            [
+              "r10",
+              "sub",
+              "one",
+              "b99"
+            ],
+            [
+              "r11",
+              "mul",
+              "r10",
+              "g"
+            ],
+            [
+              "r12",
+              "add",
+              "r9",
+              "r11"
+            ],
+            [
+              "r13",
+              "mul",
+              "r8",
+              "two"
+            ]
+          ],
+          [
+            "r13",
+            "r12",
+            "v"
+          ]
+        ],
+        "dev_gain_vs_start": 0.24372766535606957,
+        "logical_proposals": 2,
+        "accepted_generation": "ungated/frozen; no EditorIR promotion"
+      },
+      "static_adaptive": {
+        "events": [
+          {
+            "step": 0,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+            "family": "moment",
+            "action": "beta:b1->b95",
+            "dev_Q": 0.24184160243911348
+          },
+          {
+            "step": 1,
+            "parent": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+            "attempts": 1,
+            "child": "c1e006a120cb83cfc0f902c24cecf92a1b2cc731a75bf2f77dbe3acf8bc23280",
+            "family": "decay",
+            "action": "decay:5->wd_small",
+            "dev_Q": 0.2711645387135516
+          }
+        ],
+        "stage": "selected",
+        "dev_selected_Q": 0.2711645387135516,
+        "selected_rule_hash": "c1e006a120cb83cfc0f902c24cecf92a1b2cc731a75bf2f77dbe3acf8bc23280",
+        "selected_rule": [
+          [
+            [
+              "r0",
+              "mul",
+              "b95",
+              "m"
+            ],
+            [
+              "r1",
+              "sub",
+              "one",
+              "b95"
+            ],
+            [
+              "r2",
+              "mul",
+              "r1",
+              "g"
+            ],
+            [
+              "r3",
+              "add",
+              "r0",
+              "r2"
+            ],
+            [
+              "r4",
+              "sign",
+              "r3"
+            ],
+            [
+              "r5",
+              "mul",
+              "wd_small",
+              "w"
+            ],
+            [
+              "r6",
+              "add",
+              "r4",
+              "r5"
+            ],
+            [
+              "r7",
+              "mul",
+              "lr012",
+              "r6"
+            ],
+            [
+              "r8",
+              "neg",
+              "r7"
+            ],
+            [
+              "r9",
+              "mul",
+              "b99",
+              "m"
+            ],
+            [
+              "r10",
+              "sub",
+              "one",
+              "b99"
+            ],
+            [
+              "r11",
+              "mul",
+              "r10",
+              "g"
+            ],
+            [
+              "r12",
+              "add",
+              "r9",
+              "r11"
+            ]
+          ],
+          [
+            "r8",
+            "r12",
+            "v"
+          ]
+        ],
+        "dev_gain_vs_start": 0.06417020752088168,
+        "logical_proposals": 2,
+        "accepted_generation": "ungated/frozen; no EditorIR promotion"
+      },
+      "inherited_gen1": {
+        "events": [
+          {
+            "step": 0,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "fe0e8f89db00a604440af811d1769d419dfa8aed4f007f32c5ca6bc0d461c696",
+            "family": "structural",
+            "action": "delta_scale:half",
+            "dev_Q": 0.03866304675220376
+          },
+          {
+            "step": 1,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "f6e684d883ae4d41071c2e6f9afeb2464b46b0f62d080df3aa1c6e28dc0c909c",
+            "family": "decay",
+            "action": "decay:5->zero",
+            "dev_Q": 0.21489938661872196
+          }
+        ],
+        "stage": "selected",
+        "dev_selected_Q": 0.21489938661872196,
+        "selected_rule_hash": "f6e684d883ae4d41071c2e6f9afeb2464b46b0f62d080df3aa1c6e28dc0c909c",
+        "selected_rule": [
+          [
+            [
+              "r0",
+              "mul",
+              "b1",
+              "m"
+            ],
+            [
+              "r1",
+              "sub",
+              "one",
+              "b1"
+            ],
+            [
+              "r2",
+              "mul",
+              "r1",
+              "g"
+            ],
+            [
+              "r3",
+              "add",
+              "r0",
+              "r2"
+            ],
+            [
+              "r4",
+              "sign",
+              "r3"
+            ],
+            [
+              "r5",
+              "mul",
+              "zero",
+              "w"
+            ],
+            [
+              "r6",
+              "add",
+              "r4",
+              "r5"
+            ],
+            [
+              "r7",
+              "mul",
+              "lr012",
+              "r6"
+            ],
+            [
+              "r8",
+              "neg",
+              "r7"
+            ],
+            [
+              "r9",
+              "mul",
+              "b99",
+              "m"
+            ],
+            [
+              "r10",
+              "sub",
+              "one",
+              "b99"
+            ],
+            [
+              "r11",
+              "mul",
+              "r10",
+              "g"
+            ],
+            [
+              "r12",
+              "add",
+              "r9",
+              "r11"
+            ]
+          ],
+          [
+            "r8",
+            "r12",
+            "v"
+          ]
+        ],
+        "dev_gain_vs_start": 0.007905055426052021,
+        "logical_proposals": 2,
+        "accepted_generation": "ungated/frozen; no EditorIR promotion"
+      },
+      "inherited_gen2": {
+        "events": [
+          {
+            "step": 0,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "fe0e8f89db00a604440af811d1769d419dfa8aed4f007f32c5ca6bc0d461c696",
+            "family": "structural",
+            "action": "delta_scale:half",
+            "dev_Q": 0.03866304675220376
+          },
+          {
+            "step": 1,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+            "family": "learning_rate",
+            "action": "lr:lr012->lr_large",
+            "dev_Q": 0.5526002864969962
+          }
+        ],
+        "stage": "selected",
+        "dev_selected_Q": 0.5526002864969962,
+        "selected_rule_hash": "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+        "selected_rule": [
+          [
+            [
+              "r0",
+              "mul",
+              "b1",
+              "m"
+            ],
+            [
+              "r1",
+              "sub",
+              "one",
+              "b1"
+            ],
+            [
+              "r2",
+              "mul",
+              "r1",
+              "g"
+            ],
+            [
+              "r3",
+              "add",
+              "r0",
+              "r2"
+            ],
+            [
+              "r4",
+              "sign",
+              "r3"
+            ],
+            [
+              "r5",
+              "mul",
+              "wd",
+              "w"
+            ],
+            [
+              "r6",
+              "add",
+              "r4",
+              "r5"
+            ],
+            [
+              "r7",
+              "mul",
+              "lr_large",
+              "r6"
+            ],
+            [
+              "r8",
+              "neg",
+              "r7"
+            ],
+            [
+              "r9",
+              "mul",
+              "b99",
+              "m"
+            ],
+            [
+              "r10",
+              "sub",
+              "one",
+              "b99"
+            ],
+            [
+              "r11",
+              "mul",
+              "r10",
+              "g"
+            ],
+            [
+              "r12",
+              "add",
+              "r9",
+              "r11"
+            ]
+          ],
+          [
+            "r8",
+            "r12",
+            "v"
+          ]
+        ],
+        "dev_gain_vs_start": 0.34560595530432625,
+        "logical_proposals": 2,
+        "accepted_generation": "ungated/frozen; no EditorIR promotion"
+      },
+      "random_search": {
+        "events": [
+          {
+            "step": 0,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "4f8f49ec57fb548ae2d08656334ee63cc10d1376051158561a349deacc1b4bfc",
+            "family": "structural",
+            "action": "softsign:4:eps4",
+            "dev_Q": 0.01624784918573476
+          },
+          {
+            "step": 1,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "4758d6bddb44848ed8ab2014eed92a10ed3f391d9aea2f1dc8beb741c034afb3",
+            "family": "learning_rate",
+            "action": "lr:lr012->lr003",
+            "dev_Q": -0.005689432480465735
+          }
+        ],
+        "stage": "selected",
+        "dev_selected_Q": 0.20699433119266994,
+        "selected_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+        "selected_rule": [
+          [
+            [
+              "r0",
+              "mul",
+              "b1",
+              "m"
+            ],
+            [
+              "r1",
+              "sub",
+              "one",
+              "b1"
+            ],
+            [
+              "r2",
+              "mul",
+              "r1",
+              "g"
+            ],
+            [
+              "r3",
+              "add",
+              "r0",
+              "r2"
+            ],
+            [
+              "r4",
+              "sign",
+              "r3"
+            ],
+            [
+              "r5",
+              "mul",
+              "wd",
+              "w"
+            ],
+            [
+              "r6",
+              "add",
+              "r4",
+              "r5"
+            ],
+            [
+              "r7",
+              "mul",
+              "lr012",
+              "r6"
+            ],
+            [
+              "r8",
+              "neg",
+              "r7"
+            ],
+            [
+              "r9",
+              "mul",
+              "b99",
+              "m"
+            ],
+            [
+              "r10",
+              "sub",
+              "one",
+              "b99"
+            ],
+            [
+              "r11",
+              "mul",
+              "r10",
+              "g"
+            ],
+            [
+              "r12",
+              "add",
+              "r9",
+              "r11"
+            ]
+          ],
+          [
+            "r8",
+            "r12",
+            "v"
+          ]
+        ],
+        "dev_gain_vs_start": 0.0,
+        "logical_proposals": 2,
+        "accepted_generation": "ungated/frozen; no EditorIR promotion"
+      },
+      "preselected_control": {
+        "name": "conventional",
+        "dev_Q": 0.5675007129575756,
+        "rule_hash": "1a7ba42f3ba3aa4deb0e1fd1625490512f644b3761c8e6add33ea69635fca5f1"
+      }
+    },
+    "103213": {
+      "fixed": {
+        "events": [
+          {
+            "step": 0,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "3960e1c233c72589333d62997d7e711ef3f017ddcd099e06d7cb8f71ac5e1c67",
+            "family": "decay",
+            "action": "decay:5->wd_small",
+            "dev_Q": 0.20182925558720552
+          },
+          {
+            "step": 1,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "7cae2b9406de91fc4cda7923230beeb09a30bbce20ddd08338882c8e4e4ae3e6",
+            "family": "moment",
+            "action": "beta:b99->b95",
+            "dev_Q": 0.19416004950994437
+          }
+        ],
+        "stage": "selected",
+        "dev_selected_Q": 0.20699433119266994,
+        "selected_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+        "selected_rule": [
+          [
+            [
+              "r0",
+              "mul",
+              "b1",
+              "m"
+            ],
+            [
+              "r1",
+              "sub",
+              "one",
+              "b1"
+            ],
+            [
+              "r2",
+              "mul",
+              "r1",
+              "g"
+            ],
+            [
+              "r3",
+              "add",
+              "r0",
+              "r2"
+            ],
+            [
+              "r4",
+              "sign",
+              "r3"
+            ],
+            [
+              "r5",
+              "mul",
+              "wd",
+              "w"
+            ],
+            [
+              "r6",
+              "add",
+              "r4",
+              "r5"
+            ],
+            [
+              "r7",
+              "mul",
+              "lr012",
+              "r6"
+            ],
+            [
+              "r8",
+              "neg",
+              "r7"
+            ],
+            [
+              "r9",
+              "mul",
+              "b99",
+              "m"
+            ],
+            [
+              "r10",
+              "sub",
+              "one",
+              "b99"
+            ],
+            [
+              "r11",
+              "mul",
+              "r10",
+              "g"
+            ],
+            [
+              "r12",
+              "add",
+              "r9",
+              "r11"
+            ]
+          ],
+          [
+            "r8",
+            "r12",
+            "v"
+          ]
+        ],
+        "dev_gain_vs_start": 0.0,
+        "logical_proposals": 2,
+        "accepted_generation": "ungated/frozen; no EditorIR promotion"
+      },
+      "static_adaptive": {
+        "events": [
+          {
+            "step": 0,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+            "family": "moment",
+            "action": "beta:b1->b95",
+            "dev_Q": 0.24184160243911348
+          },
+          {
+            "step": 1,
+            "parent": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+            "attempts": 1,
+            "child": "c1e006a120cb83cfc0f902c24cecf92a1b2cc731a75bf2f77dbe3acf8bc23280",
+            "family": "decay",
+            "action": "decay:5->wd_small",
+            "dev_Q": 0.2711645387135516
+          }
+        ],
+        "stage": "selected",
+        "dev_selected_Q": 0.2711645387135516,
+        "selected_rule_hash": "c1e006a120cb83cfc0f902c24cecf92a1b2cc731a75bf2f77dbe3acf8bc23280",
+        "selected_rule": [
+          [
+            [
+              "r0",
+              "mul",
+              "b95",
+              "m"
+            ],
+            [
+              "r1",
+              "sub",
+              "one",
+              "b95"
+            ],
+            [
+              "r2",
+              "mul",
+              "r1",
+              "g"
+            ],
+            [
+              "r3",
+              "add",
+              "r0",
+              "r2"
+            ],
+            [
+              "r4",
+              "sign",
+              "r3"
+            ],
+            [
+              "r5",
+              "mul",
+              "wd_small",
+              "w"
+            ],
+            [
+              "r6",
+              "add",
+              "r4",
+              "r5"
+            ],
+            [
+              "r7",
+              "mul",
+              "lr012",
+              "r6"
+            ],
+            [
+              "r8",
+              "neg",
+              "r7"
+            ],
+            [
+              "r9",
+              "mul",
+              "b99",
+              "m"
+            ],
+            [
+              "r10",
+              "sub",
+              "one",
+              "b99"
+            ],
+            [
+              "r11",
+              "mul",
+              "r10",
+              "g"
+            ],
+            [
+              "r12",
+              "add",
+              "r9",
+              "r11"
+            ]
+          ],
+          [
+            "r8",
+            "r12",
+            "v"
+          ]
+        ],
+        "dev_gain_vs_start": 0.06417020752088168,
+        "logical_proposals": 2,
+        "accepted_generation": "ungated/frozen; no EditorIR promotion"
+      },
+      "inherited_gen1": {
+        "events": [
+          {
+            "step": 0,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "85bb7c254135b9375641a1b60f2fbdbcf5a8068a02149d6063c859a682f590cb",
+            "family": "learning_rate",
+            "action": "lr:lr012->lr",
+            "dev_Q": 0.03866304675220376
+          },
+          {
+            "step": 1,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+            "family": "structural",
+            "action": "memory_state:g",
+            "dev_Q": -0.030922335276796775
+          }
+        ],
+        "stage": "selected",
+        "dev_selected_Q": 0.20699433119266994,
+        "selected_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+        "selected_rule": [
+          [
+            [
+              "r0",
+              "mul",
+              "b1",
+              "m"
+            ],
+            [
+              "r1",
+              "sub",
+              "one",
+              "b1"
+            ],
+            [
+              "r2",
+              "mul",
+              "r1",
+              "g"
+            ],
+            [
+              "r3",
+              "add",
+              "r0",
+              "r2"
+            ],
+            [
+              "r4",
+              "sign",
+              "r3"
+            ],
+            [
+              "r5",
+              "mul",
+              "wd",
+              "w"
+            ],
+            [
+              "r6",
+              "add",
+              "r4",
+              "r5"
+            ],
+            [
+              "r7",
+              "mul",
+              "lr012",
+              "r6"
+            ],
+            [
+              "r8",
+              "neg",
+              "r7"
+            ],
+            [
+              "r9",
+              "mul",
+              "b99",
+              "m"
+            ],
+            [
+              "r10",
+              "sub",
+              "one",
+              "b99"
+            ],
+            [
+              "r11",
+              "mul",
+              "r10",
+              "g"
+            ],
+            [
+              "r12",
+              "add",
+              "r9",
+              "r11"
+            ]
+          ],
+          [
+            "r8",
+            "r12",
+            "v"
+          ]
+        ],
+        "dev_gain_vs_start": 0.0,
+        "logical_proposals": 2,
+        "accepted_generation": "ungated/frozen; no EditorIR promotion"
+      },
+      "inherited_gen2": {
+        "events": [
+          {
+            "step": 0,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "85bb7c254135b9375641a1b60f2fbdbcf5a8068a02149d6063c859a682f590cb",
+            "family": "learning_rate",
+            "action": "lr:lr012->lr",
+            "dev_Q": 0.03866304675220376
+          },
+          {
+            "step": 1,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+            "family": "structural",
+            "action": "memory_state:g",
+            "dev_Q": -0.030922335276796775
+          }
+        ],
+        "stage": "selected",
+        "dev_selected_Q": 0.20699433119266994,
+        "selected_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+        "selected_rule": [
+          [
+            [
+              "r0",
+              "mul",
+              "b1",
+              "m"
+            ],
+            [
+              "r1",
+              "sub",
+              "one",
+              "b1"
+            ],
+            [
+              "r2",
+              "mul",
+              "r1",
+              "g"
+            ],
+            [
+              "r3",
+              "add",
+              "r0",
+              "r2"
+            ],
+            [
+              "r4",
+              "sign",
+              "r3"
+            ],
+            [
+              "r5",
+              "mul",
+              "wd",
+              "w"
+            ],
+            [
+              "r6",
+              "add",
+              "r4",
+              "r5"
+            ],
+            [
+              "r7",
+              "mul",
+              "lr012",
+              "r6"
+            ],
+            [
+              "r8",
+              "neg",
+              "r7"
+            ],
+            [
+              "r9",
+              "mul",
+              "b99",
+              "m"
+            ],
+            [
+              "r10",
+              "sub",
+              "one",
+              "b99"
+            ],
+            [
+              "r11",
+              "mul",
+              "r10",
+              "g"
+            ],
+            [
+              "r12",
+              "add",
+              "r9",
+              "r11"
+            ]
+          ],
+          [
+            "r8",
+            "r12",
+            "v"
+          ]
+        ],
+        "dev_gain_vs_start": 0.0,
+        "logical_proposals": 2,
+        "accepted_generation": "ungated/frozen; no EditorIR promotion"
+      },
+      "random_search": {
+        "events": [
+          {
+            "step": 0,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+            "family": "structural",
+            "action": "memory_state:g",
+            "dev_Q": -0.030922335276796775
+          },
+          {
+            "step": 1,
+            "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+            "attempts": 1,
+            "child": "3960e1c233c72589333d62997d7e711ef3f017ddcd099e06d7cb8f71ac5e1c67",
+            "family": "decay",
+            "action": "decay:5->wd_small",
+            "dev_Q": 0.20182925558720552
+          }
+        ],
+        "stage": "selected",
+        "dev_selected_Q": 0.20699433119266994,
+        "selected_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+        "selected_rule": [
+          [
+            [
+              "r0",
+              "mul",
+              "b1",
+              "m"
+            ],
+            [
+              "r1",
+              "sub",
+              "one",
+              "b1"
+            ],
+            [
+              "r2",
+              "mul",
+              "r1",
+              "g"
+            ],
+            [
+              "r3",
+              "add",
+              "r0",
+              "r2"
+            ],
+            [
+              "r4",
+              "sign",
+              "r3"
+            ],
+            [
+              "r5",
+              "mul",
+              "wd",
+              "w"
+            ],
+            [
+              "r6",
+              "add",
+              "r4",
+              "r5"
+            ],
+            [
+              "r7",
+              "mul",
+              "lr012",
+              "r6"
+            ],
+            [
+              "r8",
+              "neg",
+              "r7"
+            ],
+            [
+              "r9",
+              "mul",
+              "b99",
+              "m"
+            ],
+            [
+              "r10",
+              "sub",
+              "one",
+              "b99"
+            ],
+            [
+              "r11",
+              "mul",
+              "r10",
+              "g"
+            ],
+            [
+              "r12",
+              "add",
+              "r9",
+              "r11"
+            ]
+          ],
+          [
+            "r8",
+            "r12",
+            "v"
+          ]
+        ],
+        "dev_gain_vs_start": 0.0,
+        "logical_proposals": 2,
+        "accepted_generation": "ungated/frozen; no EditorIR promotion"
+      },
+      "preselected_control": {
+        "name": "conventional",
+        "dev_Q": 0.5675007129575756,
+        "rule_hash": "1a7ba42f3ba3aa4deb0e1fd1625490512f644b3761c8e6add33ea69635fca5f1"
+      }
+    }
+  }
+}

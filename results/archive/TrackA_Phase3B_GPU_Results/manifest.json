@@ -1,0 +1,168 @@
+{
+  "audit": {
+    "n": 160,
+    "edges": 2601,
+    "graph_names": [
+      "MaleCNS",
+      "rewired_00",
+      "rewired_01",
+      "rewired_02"
+    ],
+    "input_bodyIds": [
+      11466,
+      519410,
+      805509,
+      904849,
+      803043,
+      809413,
+      907190,
+      46359
+    ],
+    "output_bodyIds": [
+      47468,
+      807305
+    ],
+    "port_source": "new synthetic ports, seeded uniform selection",
+    "archive_sha256": "3fc6bae79d8b151e87c73a75ae09b5ac5818aa567e25d6a81684ba7c58e2952a",
+    "metadata": {
+      "project": "NeuroForge-RSI Phase 2",
+      "dataset": "male-cns:v1.0",
+      "status": "extracted_real_data__not_trained",
+      "config": {
+        "dataset": "male-cns:v1.0",
+        "seed_type": "DNge104",
+        "target_n": 160,
+        "input_probe_count": 8,
+        "min_seed_neighbor_weight": 1,
+        "rewire_replicates": 3,
+        "rewire_swaps_per_edge": 5,
+        "random_seed": 20261110,
+        "selection_algorithm": "seed_direct_neighbor_strength_desc_bodyId_asc_v1"
+      },
+      "seed_bodyIds": [
+        12781,
+        556329
+      ],
+      "input_probe_bodyIds": [
+        27797,
+        25185,
+        66518,
+        800402,
+        801202,
+        11466,
+        56630,
+        10732
+      ],
+      "readout_probe_bodyIds": [
+        12781,
+        556329
+      ],
+      "selected_node_count": 160,
+      "edge_count": 2601,
+      "synapse_count_retained": 31744,
+      "missing_metadata_count": 0,
+      "weak_component_sizes": [
+        160
+      ],
+      "reachable_readouts": {
+        "27797": [
+          12781,
+          556329
+        ],
+        "25185": [
+          12781,
+          556329
+        ],
+        "66518": [
+          12781,
+          556329
+        ],
+        "800402": [
+          12781,
+          556329
+        ],
+        "801202": [
+          12781,
+          556329
+        ],
+        "11466": [
+          12781,
+          556329
+        ],
+        "56630": [
+          12781,
+          556329
+        ],
+        "10732": [
+          12781,
+          556329
+        ]
+      },
+      "rewires": [
+        {
+          "replicate": 0,
+          "seed": 20261110,
+          "completed_swaps": 13005,
+          "requested_swaps": 13005,
+          "edge_count": 2601,
+          "identical_edge_fraction": 0.248
+        },
+        {
+          "replicate": 1,
+          "seed": 20261111,
+          "completed_swaps": 13005,
+          "requested_swaps": 13005,
+          "edge_count": 2601,
+          "identical_edge_fraction": 0.258
+        },
+        {
+          "replicate": 2,
+          "seed": 20261112,
+          "completed_swaps": 13005,
+          "requested_swaps": 13005,
+          "edge_count": 2601,
+          "identical_edge_fraction": 0.2464
+        }
+      ],
+      "circuit_suitability_audit_file": "circuit_suitability_audit.json",
+      "biological_cautions": [
+        "Topology-constrained synthetic computation, not a validated behavior model",
+        "Unknown synaptic signs and neuron dynamics are not reconstructed",
+        "All cut-off external inputs/outputs require later boundary analysis",
+        "Current input/output probes chosen mechanically from topology",
+        "Edge swaps preserve unweighted directed degree but not motifs or weighted degree"
+      ],
+      "data_source": "https://male-cns.janelia.org/download/",
+      "source_license": "MaleCNS CC-BY",
+      "environment": {
+        "python": "3.13.18",
+        "networkx": "3.7"
+      }
+    },
+    "interpretation": "Topology-only pilot, synthetic ports, no biological learning claim."
+  },
+  "config": {
+    "steps": 400,
+    "batch": 64,
+    "val_every": 50,
+    "val_n": 512,
+    "test_n": 1024,
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "lr": 0.008
+  },
+  "device": "cuda",
+  "torch_version": "2.14.1+cu130",
+  "device_name": "Tesla T4",
+  "wall_seconds": 63.353012159999935,
+  "split_seeds": {
+    "train": "10000000+10000*seed+step",
+    "validation": "20000000+seed+batch_offset",
+    "IID": "30000000+seed+batch_offset",
+    "OOD": "40000000+seed+batch_offset"
+  },
+  "note": "Pilot only; 3 rewired graphs, synthetic ports, not a functional biological circuit."
+}

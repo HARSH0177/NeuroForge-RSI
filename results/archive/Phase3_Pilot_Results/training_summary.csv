@@ -1,0 +1,9 @@
+graph,model_seed,accuracy,test_loss,runtime_seconds,epochs,trainable_parameters
+selected_edges.csv,0,1.0,8.031104243855225e-07,0.408,25,2601
+selected_edges.csv,1,1.0,5.581725872616516e-07,0.398,25,2601
+rewired_00_edges.csv,0,1.0,5.016723321205063e-07,0.391,25,2601
+rewired_00_edges.csv,1,1.0,5.488593615154969e-07,0.371,25,2601
+rewired_01_edges.csv,0,1.0,4.873920715908753e-07,0.41,25,2601
+rewired_01_edges.csv,1,1.0,5.677962349182053e-07,0.392,25,2601
+rewired_02_edges.csv,0,1.0,5.330268777470337e-07,0.532,25,2601
+rewired_02_edges.csv,1,1.0,5.954254902462708e-07,0.438,25,2601

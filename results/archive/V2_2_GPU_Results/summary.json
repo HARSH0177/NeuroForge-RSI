@@ -1,0 +1,332 @@
+{
+  "version": "2.2.0",
+  "stage": "complete",
+  "complete": true,
+  "preset": "GPU 600-step discovery",
+  "device": "cuda",
+  "reference_count": 6,
+  "generated_programs": 12,
+  "generated_by_arm": {
+    "evolution": 6,
+    "random": 6
+  },
+  "logged_proposal_attempts": 12,
+  "admitted_proposals": 12,
+  "duplicate_or_invalid_proposals": 0,
+  "unique_program_hashes": 18,
+  "completed_trials": 48,
+  "attempted_updates": 27602,
+  "completed_updates": 27600,
+  "total_training_seconds": 545.230628985,
+  "numerical_failures": 2,
+  "dev_rankings": [
+    {
+      "id": "Lion_lr0.012",
+      "origin": "tuned_reference",
+      "q": 0.671951157629245,
+      "ok": true,
+      "parent": null,
+      "operator": "fixed_hyperparameter_sweep"
+    },
+    {
+      "id": "Lion_lr0.006",
+      "origin": "tuned_reference",
+      "q": 0.518924555021965,
+      "ok": true,
+      "parent": null,
+      "operator": "fixed_hyperparameter_sweep"
+    },
+    {
+      "id": "AdamW_lr0.012",
+      "origin": "tuned_reference",
+      "q": 0.5183394711634084,
+      "ok": true,
+      "parent": null,
+      "operator": "fixed_hyperparameter_sweep"
+    },
+    {
+      "id": "R04",
+      "origin": "random",
+      "q": 0.3032579567975927,
+      "ok": true,
+      "parent": "AdamW_lr0.006",
+      "operator": "rewire_arg"
+    },
+    {
+      "id": "AdamW_lr0.006",
+      "origin": "tuned_reference",
+      "q": 0.29111631486306444,
+      "ok": true,
+      "parent": null,
+      "operator": "fixed_hyperparameter_sweep"
+    },
+    {
+      "id": "Lion_lr0.003",
+      "origin": "tuned_reference",
+      "q": 0.2667836916795558,
+      "ok": true,
+      "parent": null,
+      "operator": "fixed_hyperparameter_sweep"
+    },
+    {
+      "id": "E05",
+      "origin": "evolution",
+      "q": 0.25157683072673187,
+      "ok": true,
+      "parent": "Lion_lr0.012",
+      "operator": "change_literal"
+    },
+    {
+      "id": "E03",
+      "origin": "evolution",
+      "q": 0.19317962807188693,
+      "ok": true,
+      "parent": "Lion_lr0.012",
+      "operator": "delete"
+    },
+    {
+      "id": "AdamW_lr0.003",
+      "origin": "tuned_reference",
+      "q": 0.05743276150940474,
+      "ok": true,
+      "parent": null,
+      "operator": "fixed_hyperparameter_sweep"
+    },
+    {
+      "id": "E04",
+      "origin": "evolution",
+      "q": 0.04330017674905079,
+      "ok": true,
+      "parent": "Lion_lr0.003",
+      "operator": "delete"
+    },
+    {
+      "id": "E01",
+      "origin": "evolution",
+      "q": -0.00017510258424502378,
+      "ok": true,
+      "parent": "Lion_lr0.012",
+      "operator": "delete"
+    },
+    {
+      "id": "E02",
+      "origin": "evolution",
+      "q": -0.003896678161928069,
+      "ok": true,
+      "parent": "Lion_lr0.012",
+      "operator": "insert"
+    },
+    {
+      "id": "R01",
+      "origin": "random",
+      "q": -0.009801573492314475,
+      "ok": true,
+      "parent": "AdamW_lr0.012",
+      "operator": "insert"
+    },
+    {
+      "id": "R00",
+      "origin": "random",
+      "q": -0.06533014225622957,
+      "ok": true,
+      "parent": "Lion_lr0.006",
+      "operator": "delete"
+    },
+    {
+      "id": "E00",
+      "origin": "evolution",
+      "q": -0.06802387068697491,
+      "ok": true,
+      "parent": "Lion_lr0.012",
+      "operator": "rewire_arg"
+    },
+    {
+      "id": "R02",
+      "origin": "random",
+      "q": -0.09786690936991138,
+      "ok": true,
+      "parent": "Lion_lr0.003",
+      "operator": "insert"
+    },
+    {
+      "id": "R03",
+      "origin": "random",
+      "q": -3.0,
+      "ok": false,
+      "parent": "AdamW_lr0.006",
+      "operator": "delete"
+    },
+    {
+      "id": "R05",
+      "origin": "random",
+      "q": -3.0,
+      "ok": true,
+      "parent": "Lion_lr0.006",
+      "operator": "change_output"
+    }
+  ],
+  "screening_rule": "No performance cutoff before complete horizon; failures stop immediately",
+  "estimated_runtime_note": "Sum of training trial seconds, not total wall-clock elapsed time. Preflight overhead and proposal CPU time separately accounted by log/protocol.",
+  "note": "First-order conventional evolutionary program search. No self-editing optimizer discovery procedure; no beneficial RSI or biological advantage claims.",
+  "screening_diagnostics": [
+    {
+      "horizon": 100,
+      "candidate_count": 18,
+      "spearman_rho": 0.48760330578512406,
+      "top_k": 5,
+      "top_k_recalled": 1,
+      "proxy_gated_selection": false
+    },
+    {
+      "horizon": 200,
+      "candidate_count": 18,
+      "spearman_rho": 0.8698347107438019,
+      "top_k": 5,
+      "top_k_recalled": 3,
+      "proxy_gated_selection": false
+    },
+    {
+      "horizon": 300,
+      "candidate_count": 18,
+      "spearman_rho": 0.9772727272727273,
+      "top_k": 5,
+      "top_k_recalled": 4,
+      "proxy_gated_selection": false
+    },
+    {
+      "horizon": 400,
+      "candidate_count": 18,
+      "spearman_rho": 0.9896694214876034,
+      "top_k": 5,
+      "top_k_recalled": 5,
+      "proxy_gated_selection": false
+    },
+    {
+      "horizon": 500,
+      "candidate_count": 18,
+      "spearman_rho": 0.9958677685950414,
+      "top_k": 5,
+      "top_k_recalled": 5,
+      "proxy_gated_selection": false
+    }
+  ],
+  "screening_diagnostic_note": "Post-hoc descriptive learning-curve diagnostics; not a validated screen and NOT used to reject candidates.",
+  "finalists": {
+    "tuned_reference": "Lion_lr0.012",
+    "evolution": "E05",
+    "random": "R04"
+  },
+  "audit": {
+    "tuned_reference": {
+      "id": "Lion_lr0.012",
+      "graphs": {
+        "MaleCNS": {
+          "blocks_completed": [
+            121,
+            122
+          ],
+          "mean_q": 0.6004305555638471,
+          "individual_q": [
+            0.4595595609796306,
+            0.7413015501480635
+          ],
+          "failures": 0,
+          "ood_conflict_accuracy": [
+            0.984375,
+            1.0
+          ]
+        },
+        "rewired_00": {
+          "blocks_completed": [
+            121,
+            122
+          ],
+          "mean_q": 0.6732748715354259,
+          "individual_q": [
+            0.6996194666226234,
+            0.6469302764482283
+          ],
+          "failures": 0,
+          "ood_conflict_accuracy": [
+            0.984375,
+            1.0
+          ]
+        }
+      }
+    },
+    "evolution": {
+      "id": "E05",
+      "graphs": {
+        "MaleCNS": {
+          "blocks_completed": [
+            121,
+            122
+          ],
+          "mean_q": 0.14957552656715112,
+          "individual_q": [
+            0.10819097940987232,
+            0.1909600737244299
+          ],
+          "failures": 0,
+          "ood_conflict_accuracy": [
+            0.9375,
+            0.9375
+          ]
+        },
+        "rewired_00": {
+          "blocks_completed": [
+            121,
+            122
+          ],
+          "mean_q": 0.1964087205799087,
+          "individual_q": [
+            0.3201492203116819,
+            0.07266822084813551
+          ],
+          "failures": 0,
+          "ood_conflict_accuracy": [
+            0.9375,
+            0.9375
+          ]
+        }
+      }
+    },
+    "random": {
+      "id": "R04",
+      "graphs": {
+        "MaleCNS": {
+          "blocks_completed": [
+            121,
+            122
+          ],
+          "mean_q": 0.2432863183633358,
+          "individual_q": [
+            0.3112214002589674,
+            0.17535123646770423
+          ],
+          "failures": 0,
+          "ood_conflict_accuracy": [
+            0.96875,
+            0.9375
+          ]
+        },
+        "rewired_00": {
+          "blocks_completed": [
+            121,
+            122
+          ],
+          "mean_q": 0.309875433578054,
+          "individual_q": [
+            0.4036191475114773,
+            0.21613171964463074
+          ],
+          "failures": 0,
+          "ood_conflict_accuracy": [
+            1.0,
+            0.953125
+          ]
+        }
+      }
+    }
+  }
+}

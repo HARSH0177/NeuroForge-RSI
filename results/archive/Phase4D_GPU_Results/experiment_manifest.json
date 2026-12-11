@@ -1,0 +1,44 @@
+{
+  "phase": "Phase 4D",
+  "protocol": "exploratory GPU pilot",
+  "config": {
+    "base_seed": 20261113,
+    "n_replicates": 12,
+    "generations": 8,
+    "candidates_per_step": 12,
+    "successor_rounds": 2,
+    "n_train_tasks": 64,
+    "n_gate_tasks": 96,
+    "n_final_tasks": 192,
+    "task_dim": 48,
+    "inner_steps": 28,
+    "checkpoints": [
+      0,
+      4,
+      8
+    ],
+    "gate_margin": 0.003,
+    "nonregression_tolerance": 0.012,
+    "output_dir": "NeuroForge_Phase4D_GPU_Results"
+  },
+  "torch_version": "2.14.1+cu130",
+  "device": "cuda",
+  "actual_cuda": true,
+  "device_name": "Tesla T4",
+  "runtime_seconds": 59.74576311100003,
+  "objective_evaluations_per_development_generation": 58,
+  "objective_evaluations_per_successor": 116,
+  "definitions": {
+    "fixed": "Unchanging worker generator with two worker search arms; selects best validated trajectory",
+    "adaptive": "Fixed three-instruction update grammar, allowed scalar rate adaptation",
+    "editable": "Constrained mutation to update grammar, scalar rate or future editor grammar",
+    "lookahead": "Two worker-search steps; virtual future meta-editor edit used only in second step",
+    "policy_guard": "Independent development validation suites for two-step branch selection",
+    "test_isolation": "Final tasks evaluated only AFTER a selected successor is frozen",
+    "replication_unit": "independent outer replicate / task-seed group; no candidate pseudo-replication",
+    "equal_budget": "all modes evaluate same number of worker programs on the same number of tasks",
+    "version_testing": "frozen version policy+meta, restart worker from common fixed initial program",
+    "unit": "log objective reduction on synthetic optimization tasks"
+  },
+  "caveat": "This is an exploratory constrained self-editing pilot, not proof of recursive self-improvement or biological learning."
+}

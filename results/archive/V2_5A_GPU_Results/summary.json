@@ -1,0 +1,402 @@
+{
+  "version": "2.5A.0",
+  "complete": true,
+  "unique_trials": 64,
+  "expected_trials": 64,
+  "conditions": [
+    {
+      "family": "recall",
+      "profile": "standard",
+      "complete": true,
+      "programs": {
+        "zero": {
+          "complete": true,
+          "Q": -0.008124721148570768,
+          "final_conflict_acc": 0.5078125,
+          "final_loss": 0.6987788081169128,
+          "ood_conflict_acc": 0.4765625,
+          "Q_sd": 0.003954030748206196
+        },
+        "Lion_lr012": {
+          "complete": true,
+          "Q": 0.6157325567648874,
+          "final_conflict_acc": 1.0,
+          "final_loss": 0.011995118577033281,
+          "ood_conflict_acc": 0.9609375,
+          "Q_sd": 0.009927074989347584
+        },
+        "Lion_lr024": {
+          "complete": true,
+          "Q": 0.7359422172646077,
+          "final_conflict_acc": 0.9921875,
+          "final_loss": 0.025036802049726248,
+          "ood_conflict_acc": 0.921875,
+          "Q_sd": 0.04292501659467471
+        },
+        "AdamW_lr012": {
+          "complete": true,
+          "Q": 0.43160924735337525,
+          "final_conflict_acc": 1.0,
+          "final_loss": 0.06056593172252178,
+          "ood_conflict_acc": 1.0,
+          "Q_sd": 0.1394567891855027
+        }
+      },
+      "diagnostics": {
+        "learnability_Q_gap_best_over_zero": 0.7440669384131785,
+        "trained_Q_spread": 0.3043329699112325,
+        "trained_max_final_conflict_accuracy": 1.0,
+        "trained_max_ood_conflict_accuracy": 1.0,
+        "low_final_accuracy_headroom": true,
+        "learnability_pass": true,
+        "discriminates_optimizers_descriptively": true,
+        "note": "Diagnostic heuristics only. These data cannot be reused as independent evidence of RSI or final editor transfer."
+      }
+    },
+    {
+      "family": "recall",
+      "profile": "sparse_cues",
+      "complete": true,
+      "programs": {
+        "zero": {
+          "complete": true,
+          "Q": -0.0030656364951275883,
+          "final_conflict_acc": 0.53125,
+          "final_loss": 0.6952721178531647,
+          "ood_conflict_acc": 0.5078125,
+          "Q_sd": 0.01144612490211242
+        },
+        "Lion_lr012": {
+          "complete": true,
+          "Q": 0.1842198694077185,
+          "final_conflict_acc": 0.96875,
+          "final_loss": 0.14077657461166382,
+          "ood_conflict_acc": 0.890625,
+          "Q_sd": 0.035461808797864966
+        },
+        "Lion_lr024": {
+          "complete": true,
+          "Q": 0.6267995279041739,
+          "final_conflict_acc": 0.984375,
+          "final_loss": 0.04027077928185463,
+          "ood_conflict_acc": 0.8828125,
+          "Q_sd": 0.049087096885715505
+        },
+        "AdamW_lr012": {
+          "complete": true,
+          "Q": -0.006336553034056003,
+          "final_conflict_acc": 0.4921875,
+          "final_loss": 0.6985593140125275,
+          "ood_conflict_acc": 0.5078125,
+          "Q_sd": 0.008200726333040226
+        }
+      },
+      "diagnostics": {
+        "learnability_Q_gap_best_over_zero": 0.6298651643993015,
+        "trained_Q_spread": 0.6331360809382299,
+        "trained_max_final_conflict_accuracy": 0.984375,
+        "trained_max_ood_conflict_accuracy": 0.890625,
+        "low_final_accuracy_headroom": true,
+        "learnability_pass": true,
+        "discriminates_optimizers_descriptively": true,
+        "note": "Diagnostic heuristics only. These data cannot be reused as independent evidence of RSI or final editor transfer."
+      }
+    },
+    {
+      "family": "recall",
+      "profile": "interference",
+      "complete": true,
+      "programs": {
+        "zero": {
+          "complete": true,
+          "Q": -0.006696147259178775,
+          "final_conflict_acc": 0.4921875,
+          "final_loss": 0.6977885961532593,
+          "ood_conflict_acc": 0.5078125,
+          "Q_sd": 0.001435607214817427
+        },
+        "Lion_lr012": {
+          "complete": true,
+          "Q": 0.5147323414183484,
+          "final_conflict_acc": 1.0,
+          "final_loss": 0.014583178330212831,
+          "ood_conflict_acc": 0.9375,
+          "Q_sd": 0.03203610726451738
+        },
+        "Lion_lr024": {
+          "complete": true,
+          "Q": 0.5680064598159585,
+          "final_conflict_acc": 1.0,
+          "final_loss": 0.05267801322042942,
+          "ood_conflict_acc": 0.8046875,
+          "Q_sd": 0.07396959745479544
+        },
+        "AdamW_lr012": {
+          "complete": true,
+          "Q": 0.030698108594387596,
+          "final_conflict_acc": 0.71875,
+          "final_loss": 0.524938777089119,
+          "ood_conflict_acc": 0.640625,
+          "Q_sd": 0.016933491780680883
+        }
+      },
+      "diagnostics": {
+        "learnability_Q_gap_best_over_zero": 0.5747026070751373,
+        "trained_Q_spread": 0.537308351221571,
+        "trained_max_final_conflict_accuracy": 1.0,
+        "trained_max_ood_conflict_accuracy": 0.9375,
+        "low_final_accuracy_headroom": true,
+        "learnability_pass": true,
+        "discriminates_optimizers_descriptively": true,
+        "note": "Diagnostic heuristics only. These data cannot be reused as independent evidence of RSI or final editor transfer."
+      }
+    },
+    {
+      "family": "recall",
+      "profile": "sparse_interference",
+      "complete": true,
+      "programs": {
+        "zero": {
+          "complete": true,
+          "Q": -0.0021381770546871626,
+          "final_conflict_acc": 0.5078125,
+          "final_loss": 0.6946292519569397,
+          "ood_conflict_acc": 0.4765625,
+          "Q_sd": 0.007025293790155608
+        },
+        "Lion_lr012": {
+          "complete": true,
+          "Q": -0.034512879183705825,
+          "final_conflict_acc": 0.5234375,
+          "final_loss": 0.6966303586959839,
+          "ood_conflict_acc": 0.484375,
+          "Q_sd": 0.006535468581056416
+        },
+        "Lion_lr024": {
+          "complete": true,
+          "Q": 0.14492869328525587,
+          "final_conflict_acc": 0.875,
+          "final_loss": 0.28155725449323654,
+          "ood_conflict_acc": 0.8125,
+          "Q_sd": 0.09733158241648039
+        },
+        "AdamW_lr012": {
+          "complete": true,
+          "Q": -0.045225033571009376,
+          "final_conflict_acc": 0.484375,
+          "final_loss": 0.7084647119045258,
+          "ood_conflict_acc": 0.515625,
+          "Q_sd": 0.010869855181207725
+        }
+      },
+      "diagnostics": {
+        "learnability_Q_gap_best_over_zero": 0.14706687033994303,
+        "trained_Q_spread": 0.19015372685626525,
+        "trained_max_final_conflict_accuracy": 0.875,
+        "trained_max_ood_conflict_accuracy": 0.8125,
+        "low_final_accuracy_headroom": false,
+        "learnability_pass": true,
+        "discriminates_optimizers_descriptively": true,
+        "note": "Diagnostic heuristics only. These data cannot be reused as independent evidence of RSI or final editor transfer."
+      }
+    },
+    {
+      "family": "xor",
+      "profile": "standard",
+      "complete": true,
+      "programs": {
+        "zero": {
+          "complete": true,
+          "Q": -0.00632518068126775,
+          "final_conflict_acc": 0.5078125,
+          "final_loss": 0.6975314617156982,
+          "ood_conflict_acc": 0.4765625,
+          "Q_sd": 0.016832053757126618
+        },
+        "Lion_lr012": {
+          "complete": true,
+          "Q": 0.9782516548227185,
+          "final_conflict_acc": 1.0,
+          "final_loss": 6.784792640246451e-05,
+          "ood_conflict_acc": 1.0,
+          "Q_sd": 0.025136304724496124
+        },
+        "Lion_lr024": {
+          "complete": true,
+          "Q": 0.9964363871980781,
+          "final_conflict_acc": 1.0,
+          "final_loss": 0.0018363464041613042,
+          "ood_conflict_acc": 0.984375,
+          "Q_sd": 0.00262544095463905
+        },
+        "AdamW_lr012": {
+          "complete": true,
+          "Q": 0.9758120303072525,
+          "final_conflict_acc": 1.0,
+          "final_loss": 0.00040073864511214197,
+          "ood_conflict_acc": 1.0,
+          "Q_sd": 0.024206011221631386
+        }
+      },
+      "diagnostics": {
+        "learnability_Q_gap_best_over_zero": 1.0027615678793458,
+        "trained_Q_spread": 0.020624356890825646,
+        "trained_max_final_conflict_accuracy": 1.0,
+        "trained_max_ood_conflict_accuracy": 1.0,
+        "low_final_accuracy_headroom": true,
+        "learnability_pass": true,
+        "discriminates_optimizers_descriptively": false,
+        "note": "Diagnostic heuristics only. These data cannot be reused as independent evidence of RSI or final editor transfer."
+      }
+    },
+    {
+      "family": "xor",
+      "profile": "sparse_cues",
+      "complete": true,
+      "programs": {
+        "zero": {
+          "complete": true,
+          "Q": -0.0074366615581313855,
+          "final_conflict_acc": 0.484375,
+          "final_loss": 0.6983018815517426,
+          "ood_conflict_acc": 0.46875,
+          "Q_sd": 0.009365984164335985
+        },
+        "Lion_lr012": {
+          "complete": true,
+          "Q": 0.7971552707368411,
+          "final_conflict_acc": 1.0,
+          "final_loss": 0.00010825642311829142,
+          "ood_conflict_acc": 1.0,
+          "Q_sd": 0.00799049664806155
+        },
+        "Lion_lr024": {
+          "complete": true,
+          "Q": 0.8852826607230999,
+          "final_conflict_acc": 1.0,
+          "final_loss": 0.00017523708811495453,
+          "ood_conflict_acc": 1.0,
+          "Q_sd": 0.02384080219670569
+        },
+        "AdamW_lr012": {
+          "complete": true,
+          "Q": 0.6743898298544634,
+          "final_conflict_acc": 1.0,
+          "final_loss": 0.0017680625896900892,
+          "ood_conflict_acc": 1.0,
+          "Q_sd": 0.030937604589162587
+        }
+      },
+      "diagnostics": {
+        "learnability_Q_gap_best_over_zero": 0.8927193222812313,
+        "trained_Q_spread": 0.21089283086863653,
+        "trained_max_final_conflict_accuracy": 1.0,
+        "trained_max_ood_conflict_accuracy": 1.0,
+        "low_final_accuracy_headroom": true,
+        "learnability_pass": true,
+        "discriminates_optimizers_descriptively": true,
+        "note": "Diagnostic heuristics only. These data cannot be reused as independent evidence of RSI or final editor transfer."
+      }
+    },
+    {
+      "family": "xor",
+      "profile": "interference",
+      "complete": true,
+      "programs": {
+        "zero": {
+          "complete": true,
+          "Q": -0.008262995199864398,
+          "final_conflict_acc": 0.5234375,
+          "final_loss": 0.6988746523857117,
+          "ood_conflict_acc": 0.5,
+          "Q_sd": 0.007064209021730611
+        },
+        "Lion_lr012": {
+          "complete": true,
+          "Q": 0.7799491105912386,
+          "final_conflict_acc": 1.0,
+          "final_loss": 0.00040894627454690635,
+          "ood_conflict_acc": 1.0,
+          "Q_sd": 0.250744771250381
+        },
+        "Lion_lr024": {
+          "complete": true,
+          "Q": 0.9952500493241209,
+          "final_conflict_acc": 1.0,
+          "final_loss": 0.00042032804049085826,
+          "ood_conflict_acc": 0.9921875,
+          "Q_sd": 0.005841482033871416
+        },
+        "AdamW_lr012": {
+          "complete": true,
+          "Q": 0.9867540984375247,
+          "final_conflict_acc": 1.0,
+          "final_loss": 0.00034958263859152794,
+          "ood_conflict_acc": 1.0,
+          "Q_sd": 0.012304413786030385
+        }
+      },
+      "diagnostics": {
+        "learnability_Q_gap_best_over_zero": 1.0035130445239853,
+        "trained_Q_spread": 0.21530093873288225,
+        "trained_max_final_conflict_accuracy": 1.0,
+        "trained_max_ood_conflict_accuracy": 1.0,
+        "low_final_accuracy_headroom": true,
+        "learnability_pass": true,
+        "discriminates_optimizers_descriptively": true,
+        "note": "Diagnostic heuristics only. These data cannot be reused as independent evidence of RSI or final editor transfer."
+      }
+    },
+    {
+      "family": "xor",
+      "profile": "sparse_interference",
+      "complete": true,
+      "programs": {
+        "zero": {
+          "complete": true,
+          "Q": -0.006269458302388231,
+          "final_conflict_acc": 0.5078125,
+          "final_loss": 0.6974928379058838,
+          "ood_conflict_acc": 0.4921875,
+          "Q_sd": 0.00651562586662325
+        },
+        "Lion_lr012": {
+          "complete": true,
+          "Q": 0.7829670146252157,
+          "final_conflict_acc": 1.0,
+          "final_loss": 0.00020459244115045294,
+          "ood_conflict_acc": 1.0,
+          "Q_sd": 0.004129044831097825
+        },
+        "Lion_lr024": {
+          "complete": true,
+          "Q": 0.8478709550187628,
+          "final_conflict_acc": 1.0,
+          "final_loss": 0.00013811491953674704,
+          "ood_conflict_acc": 1.0,
+          "Q_sd": 0.01948994336494052
+        },
+        "AdamW_lr012": {
+          "complete": true,
+          "Q": 0.5819777920865101,
+          "final_conflict_acc": 1.0,
+          "final_loss": 0.0036003864370286465,
+          "ood_conflict_acc": 1.0,
+          "Q_sd": 0.11339818080496307
+        }
+      },
+      "diagnostics": {
+        "learnability_Q_gap_best_over_zero": 0.854140413321151,
+        "trained_Q_spread": 0.2658931629322526,
+        "trained_max_final_conflict_accuracy": 1.0,
+        "trained_max_ood_conflict_accuracy": 1.0,
+        "low_final_accuracy_headroom": true,
+        "learnability_pass": true,
+        "discriminates_optimizers_descriptively": true,
+        "note": "Diagnostic heuristics only. These data cannot be reused as independent evidence of RSI or final editor transfer."
+      }
+    }
+  ],
+  "total_training_updates": 38400,
+  "scope": "Calibration only. Freeze conditions before designing future independent meta-evaluation tasks."
+}

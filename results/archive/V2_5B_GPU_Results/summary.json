@@ -1,0 +1,304 @@
+{
+  "version": "2.5B.0",
+  "complete": true,
+  "stage": "complete",
+  "saved_neural_trials": 39,
+  "new_neural_trials_this_invocation": 39,
+  "restored_trial_count": 0,
+  "neural_updates": 23400,
+  "numerical_failures": 0,
+  "dev_start": {
+    "mean_Q": 0.2792419627810427,
+    "Q_by_profile": [
+      0.19499118224394707,
+      0.6609431570288026,
+      -0.018208450929621645
+    ],
+    "final_conflict_acc_by_profile": [
+      1.0,
+      1.0,
+      0.5
+    ],
+    "ood_conflict_acc_by_profile": [
+      1.0,
+      0.9375,
+      0.5
+    ]
+  },
+  "dev_tuned_Lion024": {
+    "mean_Q": 0.48765154300053143,
+    "Q_by_profile": [
+      0.6185346755538288,
+      0.5958892176268505,
+      0.248530735820915
+    ],
+    "final_conflict_acc_by_profile": [
+      0.984375,
+      0.96875,
+      0.96875
+    ],
+    "ood_conflict_acc_by_profile": [
+      0.734375,
+      0.765625,
+      0.75
+    ]
+  },
+  "fresh_start": {
+    "mean_Q": 0.28705925950613187,
+    "Q_by_profile": [
+      0.263634143834787,
+      0.5800564988192638,
+      0.017487135864344805
+    ],
+    "final_conflict_acc_by_profile": [
+      1.0,
+      0.96875,
+      0.640625
+    ],
+    "ood_conflict_acc_by_profile": [
+      0.890625,
+      0.875,
+      0.609375
+    ]
+  },
+  "fresh_tuned_Lion024": {
+    "mean_Q": 0.5407496421188925,
+    "Q_by_profile": [
+      0.6537567508903714,
+      0.6842205282569787,
+      0.2842716472093275
+    ],
+    "final_conflict_acc_by_profile": [
+      0.984375,
+      0.96875,
+      0.921875
+    ],
+    "ood_conflict_acc_by_profile": [
+      0.765625,
+      0.734375,
+      0.75
+    ]
+  },
+  "strongest_fixed_tuned_transfer_Q": 0.5407496421188925,
+  "arms": {
+    "fixed": {
+      "editor_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+      "search_signature": "f11be241577291bdf843f4a5800feeb63900f134bbc24691d01025804a059ce7",
+      "dev_gain": 0.0,
+      "selected_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+      "fresh_Q": 0.28705925950613187,
+      "fresh_Q_gain_vs_start": 0.0,
+      "fresh_Q_delta_vs_strongest_fixed_tuned": -0.25369038261276067,
+      "fresh_final_accuracy": [
+        1.0,
+        0.96875,
+        0.640625
+      ],
+      "fresh_ood_accuracy": [
+        0.890625,
+        0.875,
+        0.609375
+      ],
+      "proposal_trace": [
+        {
+          "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "child": "4758d6bddb44848ed8ab2014eed92a10ed3f391d9aea2f1dc8beb741c034afb3",
+          "action": "lr:lr012->lr003"
+        },
+        {
+          "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "child": "f6e684d883ae4d41071c2e6f9afeb2464b46b0f62d080df3aa1c6e28dc0c909c",
+          "action": "decay:5->zero"
+        }
+      ]
+    },
+    "static_adaptive": {
+      "editor_hash": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+      "search_signature": "17c64eb4d37f8b3e937a7898975021be9eeb182ab0760359cf7ac6521f2932dd",
+      "dev_gain": 0.0562028089810539,
+      "selected_rule_hash": "c1e006a120cb83cfc0f902c24cecf92a1b2cc731a75bf2f77dbe3acf8bc23280",
+      "fresh_Q": 0.2573172251740847,
+      "fresh_Q_gain_vs_start": -0.029742034332047196,
+      "fresh_Q_delta_vs_strongest_fixed_tuned": -0.28343241694480786,
+      "fresh_final_accuracy": [
+        1.0,
+        0.96875,
+        0.515625
+      ],
+      "fresh_ood_accuracy": [
+        0.90625,
+        0.796875,
+        0.5
+      ],
+      "proposal_trace": [
+        {
+          "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "child": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+          "action": "beta:b1->b95"
+        },
+        {
+          "parent": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+          "child": "c1e006a120cb83cfc0f902c24cecf92a1b2cc731a75bf2f77dbe3acf8bc23280",
+          "action": "decay:5->wd_small"
+        }
+      ]
+    },
+    "parent_best": {
+      "editor_hash": "74ab85bbb58e188a422997a8ad899c779032db194ae6cc82a0f5c50260e799dd",
+      "search_signature": "98dfca1e1330557ed676dc034ade4c521db91cf008d00d6ec2fd5fa74275784a",
+      "dev_gain": 0.0,
+      "selected_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+      "fresh_Q": 0.28705925950613187,
+      "fresh_Q_gain_vs_start": 0.0,
+      "fresh_Q_delta_vs_strongest_fixed_tuned": -0.25369038261276067,
+      "fresh_final_accuracy": [
+        1.0,
+        0.96875,
+        0.640625
+      ],
+      "fresh_ood_accuracy": [
+        0.890625,
+        0.875,
+        0.609375
+      ],
+      "proposal_trace": [
+        {
+          "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "child": "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+          "action": "memory_state:g"
+        },
+        {
+          "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "child": "f6e684d883ae4d41071c2e6f9afeb2464b46b0f62d080df3aa1c6e28dc0c909c",
+          "action": "decay:5->zero"
+        }
+      ]
+    },
+    "learning_rate_family": {
+      "editor_hash": "9508bd27ebf45fc86e87ca17ee289cba0c16a4ad21bfdc174710e70381e13805",
+      "search_signature": "800c8e5e407d8b3288a40d180acb50be330373499645b480fdc665bfb3bca479",
+      "dev_gain": 0.0,
+      "selected_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+      "fresh_Q": 0.28705925950613187,
+      "fresh_Q_gain_vs_start": 0.0,
+      "fresh_Q_delta_vs_strongest_fixed_tuned": -0.25369038261276067,
+      "fresh_final_accuracy": [
+        1.0,
+        0.96875,
+        0.640625
+      ],
+      "fresh_ood_accuracy": [
+        0.890625,
+        0.875,
+        0.609375
+      ],
+      "proposal_trace": [
+        {
+          "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "child": "4758d6bddb44848ed8ab2014eed92a10ed3f391d9aea2f1dc8beb741c034afb3",
+          "action": "lr:lr012->lr003"
+        },
+        {
+          "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "child": "85bb7c254135b9375641a1b60f2fbdbcf5a8068a02149d6063c859a682f590cb",
+          "action": "lr:lr012->lr"
+        }
+      ]
+    },
+    "self_only_negative": {
+      "editor_hash": "ed59ebf906d491f9cbd6d23687cb238f80237948a72c04349146450c186ff0a3",
+      "search_signature": "f11be241577291bdf843f4a5800feeb63900f134bbc24691d01025804a059ce7",
+      "dev_gain": 0.0,
+      "selected_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+      "fresh_Q": 0.28705925950613187,
+      "fresh_Q_gain_vs_start": 0.0,
+      "fresh_Q_delta_vs_strongest_fixed_tuned": -0.25369038261276067,
+      "fresh_final_accuracy": [
+        1.0,
+        0.96875,
+        0.640625
+      ],
+      "fresh_ood_accuracy": [
+        0.890625,
+        0.875,
+        0.609375
+      ],
+      "proposal_trace": [
+        {
+          "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "child": "4758d6bddb44848ed8ab2014eed92a10ed3f391d9aea2f1dc8beb741c034afb3",
+          "action": "lr:lr012->lr003"
+        },
+        {
+          "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "child": "f6e684d883ae4d41071c2e6f9afeb2464b46b0f62d080df3aa1c6e28dc0c909c",
+          "action": "decay:5->zero"
+        }
+      ]
+    },
+    "inherited_gen1": {
+      "editor_hash": "74ab85bbb58e188a422997a8ad899c779032db194ae6cc82a0f5c50260e799dd",
+      "search_signature": "98dfca1e1330557ed676dc034ade4c521db91cf008d00d6ec2fd5fa74275784a",
+      "dev_gain": 0.0,
+      "selected_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+      "fresh_Q": 0.28705925950613187,
+      "fresh_Q_gain_vs_start": 0.0,
+      "fresh_Q_delta_vs_strongest_fixed_tuned": -0.25369038261276067,
+      "fresh_final_accuracy": [
+        1.0,
+        0.96875,
+        0.640625
+      ],
+      "fresh_ood_accuracy": [
+        0.890625,
+        0.875,
+        0.609375
+      ],
+      "proposal_trace": [
+        {
+          "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "child": "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+          "action": "memory_state:g"
+        },
+        {
+          "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "child": "f6e684d883ae4d41071c2e6f9afeb2464b46b0f62d080df3aa1c6e28dc0c909c",
+          "action": "decay:5->zero"
+        }
+      ]
+    },
+    "inherited_gen2": {
+      "editor_hash": "1710b41ec57395e86f10fb44b9c81958060c5c1f61cebb7902cefaa509467f3b",
+      "search_signature": "6a42b56e94bc9023fbf56c6d3ce11461d8fce89718c7cf277007133b5d1a5619",
+      "dev_gain": 0.16859810544617138,
+      "selected_rule_hash": "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+      "fresh_Q": 0.4877765322131437,
+      "fresh_Q_gain_vs_start": 0.20071727270701184,
+      "fresh_Q_delta_vs_strongest_fixed_tuned": -0.05297310990574883,
+      "fresh_final_accuracy": [
+        0.96875,
+        0.828125,
+        0.859375
+      ],
+      "fresh_ood_accuracy": [
+        0.8125,
+        0.71875,
+        0.84375
+      ],
+      "proposal_trace": [
+        {
+          "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "child": "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+          "action": "memory_state:g"
+        },
+        {
+          "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "child": "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+          "action": "lr:lr012->lr_large"
+        }
+      ]
+    }
+  },
+  "lineage_status": "ungated inheritance only; NO editor was promoted based on a neural performance gate",
+  "caveat": "Single development/transfer seed block, MaleCNS only, small budget. Diagnostic only; cannot establish true recursive self-improvement or statistical superiority."
+}

@@ -1,0 +1,824 @@
+{
+  "phase": "V2.2b",
+  "version": "2.2b.0",
+  "scope": "first-order search only; no recursive self-modifying engine",
+  "config": {
+    "preset": "GPU V2.2b full horizon",
+    "graph": "MaleCNS",
+    "audit_graphs": [
+      "MaleCNS",
+      "rewired_00"
+    ],
+    "dev_blocks": [
+      31,
+      32
+    ],
+    "audit_blocks": [
+      131,
+      132
+    ],
+    "rounds_per_arm": 8,
+    "horizon": 600,
+    "grid": 100,
+    "batch": 64,
+    "val_n": 128,
+    "soft_seconds": 1500,
+    "max_proposal_tries": 100
+  },
+  "device": "cuda",
+  "device_name": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "source_sha256": "629f5704891728c6bc835ae1db7153ff08ad99f08064bf4039530252f51c9822",
+  "v21_sha256": "a5357f9c1abdc32ddf3f1f174afe865793c6a6cd4fe4aaffcef142019b47345c",
+  "v22_sha256": "efd0c4bd050204fe67d7239b2ed30ab0f94e8b1b9b4461a05a97c0012ec3d58b",
+  "v22b_sha256": "85f9def70c9404bc8d38ec47790ce6e2607a590c9bf817a302c6b1bb813f1be4",
+  "active_graph_hashes": {
+    "MaleCNS": "b94173361d2ed92422075d62d4ed23eb696e83ccf179d55fe93e2c90d13f0af1",
+    "rewired_00": "8d21da9fbc6caf59ef67122aad343a26d32ad49467972b88999a53fbee15aa92",
+    "rewired_01": "de51da026c3c1264cdd62a628b498de4f68bf5649ea90a97c850730163f254bd",
+    "rewired_02": "2130881b2997c59e30ab24ae4974a292b65659f8d43065c2ee1327ed9a49b0a6"
+  },
+  "anchors": [
+    {
+      "id": "Lion_lr0.003",
+      "name": "Lion lr=0.003",
+      "hash": "4758d6bddb44848ed8ab2014eed92a10ed3f391d9aea2f1dc8beb741c034afb3",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "sign",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r6",
+            "add",
+            "r4",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "lr003",
+            "r6"
+          ],
+          [
+            "r8",
+            "neg",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r11",
+            "mul",
+            "r10",
+            "g"
+          ],
+          [
+            "r12",
+            "add",
+            "r9",
+            "r11"
+          ]
+        ],
+        [
+          "r8",
+          "r12",
+          "v"
+        ]
+      ],
+      "origin": "tuned_reference",
+      "parent": null,
+      "operator": "fixed_hyperparameter_sweep",
+      "lr": 0.003,
+      "generation": 0,
+      "signature": "8908e070adafc8b7a92443e7cc0d3005a2603a8cfa5877ab8a9f7d7ce967d493"
+    },
+    {
+      "id": "Lion_lr0.006",
+      "name": "Lion lr=0.006",
+      "hash": "85bb7c254135b9375641a1b60f2fbdbcf5a8068a02149d6063c859a682f590cb",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "sign",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r6",
+            "add",
+            "r4",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "lr",
+            "r6"
+          ],
+          [
+            "r8",
+            "neg",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r11",
+            "mul",
+            "r10",
+            "g"
+          ],
+          [
+            "r12",
+            "add",
+            "r9",
+            "r11"
+          ]
+        ],
+        [
+          "r8",
+          "r12",
+          "v"
+        ]
+      ],
+      "origin": "tuned_reference",
+      "parent": null,
+      "operator": "fixed_hyperparameter_sweep",
+      "lr": 0.006,
+      "generation": 0,
+      "signature": "c6d7f4f5fea746e58d4de9a3aa2dde8298b94ad2b443615529f1f885a36f5642"
+    },
+    {
+      "id": "Lion_lr0.012",
+      "name": "Lion lr=0.012",
+      "hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "sign",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r6",
+            "add",
+            "r4",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "lr012",
+            "r6"
+          ],
+          [
+            "r8",
+            "neg",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r11",
+            "mul",
+            "r10",
+            "g"
+          ],
+          [
+            "r12",
+            "add",
+            "r9",
+            "r11"
+          ]
+        ],
+        [
+          "r8",
+          "r12",
+          "v"
+        ]
+      ],
+      "origin": "tuned_reference",
+      "parent": null,
+      "operator": "fixed_hyperparameter_sweep",
+      "lr": 0.012,
+      "generation": 0,
+      "signature": "a822c7857c92f5b253b0102c20afb3699883c746a40ec20023e1367b253e12e3"
+    },
+    {
+      "id": "AdamW_lr0.003",
+      "name": "AdamW lr=0.003",
+      "hash": "cf0c467b4f61320fa9d1f5c526b13a42263a4775a1da48c75d6d8f555f343ac8",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b2",
+            "v"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b2"
+          ],
+          [
+            "r6",
+            "square",
+            "g"
+          ],
+          [
+            "r7",
+            "mul",
+            "r5",
+            "r6"
+          ],
+          [
+            "r8",
+            "add",
+            "r4",
+            "r7"
+          ],
+          [
+            "r9",
+            "pow",
+            "b1",
+            "t"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "r9"
+          ],
+          [
+            "r11",
+            "div",
+            "r3",
+            "r10"
+          ],
+          [
+            "r12",
+            "pow",
+            "b2",
+            "t"
+          ],
+          [
+            "r13",
+            "sub",
+            "one",
+            "r12"
+          ],
+          [
+            "r14",
+            "div",
+            "r8",
+            "r13"
+          ],
+          [
+            "r15",
+            "sqrt",
+            "r14"
+          ],
+          [
+            "r16",
+            "add",
+            "r15",
+            "eps"
+          ],
+          [
+            "r17",
+            "div",
+            "r11",
+            "r16"
+          ],
+          [
+            "r18",
+            "mul",
+            "lr003",
+            "r17"
+          ],
+          [
+            "r19",
+            "neg",
+            "r18"
+          ],
+          [
+            "r20",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r21",
+            "mul",
+            "lr003",
+            "r20"
+          ],
+          [
+            "r22",
+            "sub",
+            "r19",
+            "r21"
+          ]
+        ],
+        [
+          "r22",
+          "r3",
+          "r8"
+        ]
+      ],
+      "origin": "tuned_reference",
+      "parent": null,
+      "operator": "fixed_hyperparameter_sweep",
+      "lr": 0.003,
+      "generation": 0,
+      "signature": "21640550ca34dbc1d6046d82bcc7f42b0292d77571e0d294ec103315d9fed255"
+    },
+    {
+      "id": "AdamW_lr0.006",
+      "name": "AdamW lr=0.006",
+      "hash": "00f51e8eefea1ac5f327999b387eebee1f0282112d3117f6719e22cff7dab54d",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b2",
+            "v"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b2"
+          ],
+          [
+            "r6",
+            "square",
+            "g"
+          ],
+          [
+            "r7",
+            "mul",
+            "r5",
+            "r6"
+          ],
+          [
+            "r8",
+            "add",
+            "r4",
+            "r7"
+          ],
+          [
+            "r9",
+            "pow",
+            "b1",
+            "t"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "r9"
+          ],
+          [
+            "r11",
+            "div",
+            "r3",
+            "r10"
+          ],
+          [
+            "r12",
+            "pow",
+            "b2",
+            "t"
+          ],
+          [
+            "r13",
+            "sub",
+            "one",
+            "r12"
+          ],
+          [
+            "r14",
+            "div",
+            "r8",
+            "r13"
+          ],
+          [
+            "r15",
+            "sqrt",
+            "r14"
+          ],
+          [
+            "r16",
+            "add",
+            "r15",
+            "eps"
+          ],
+          [
+            "r17",
+            "div",
+            "r11",
+            "r16"
+          ],
+          [
+            "r18",
+            "mul",
+            "lr",
+            "r17"
+          ],
+          [
+            "r19",
+            "neg",
+            "r18"
+          ],
+          [
+            "r20",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r21",
+            "mul",
+            "lr",
+            "r20"
+          ],
+          [
+            "r22",
+            "sub",
+            "r19",
+            "r21"
+          ]
+        ],
+        [
+          "r22",
+          "r3",
+          "r8"
+        ]
+      ],
+      "origin": "tuned_reference",
+      "parent": null,
+      "operator": "fixed_hyperparameter_sweep",
+      "lr": 0.006,
+      "generation": 0,
+      "signature": "0857d91df761534fed9f7384f557681bab037018e25582a27e3bcf64ff66c9f4"
+    },
+    {
+      "id": "AdamW_lr0.012",
+      "name": "AdamW lr=0.012",
+      "hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b2",
+            "v"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b2"
+          ],
+          [
+            "r6",
+            "square",
+            "g"
+          ],
+          [
+            "r7",
+            "mul",
+            "r5",
+            "r6"
+          ],
+          [
+            "r8",
+            "add",
+            "r4",
+            "r7"
+          ],
+          [
+            "r9",
+            "pow",
+            "b1",
+            "t"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "r9"
+          ],
+          [
+            "r11",
+            "div",
+            "r3",
+            "r10"
+          ],
+          [
+            "r12",
+            "pow",
+            "b2",
+            "t"
+          ],
+          [
+            "r13",
+            "sub",
+            "one",
+            "r12"
+          ],
+          [
+            "r14",
+            "div",
+            "r8",
+            "r13"
+          ],
+          [
+            "r15",
+            "sqrt",
+            "r14"
+          ],
+          [
+            "r16",
+            "add",
+            "r15",
+            "eps"
+          ],
+          [
+            "r17",
+            "div",
+            "r11",
+            "r16"
+          ],
+          [
+            "r18",
+            "mul",
+            "lr012",
+            "r17"
+          ],
+          [
+            "r19",
+            "neg",
+            "r18"
+          ],
+          [
+            "r20",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r21",
+            "mul",
+            "lr012",
+            "r20"
+          ],
+          [
+            "r22",
+            "sub",
+            "r19",
+            "r21"
+          ]
+        ],
+        [
+          "r22",
+          "r3",
+          "r8"
+        ]
+      ],
+      "origin": "tuned_reference",
+      "parent": null,
+      "operator": "fixed_hyperparameter_sweep",
+      "lr": 0.012,
+      "generation": 0,
+      "signature": "b713c8f2f56d06afc22564cf27f682ed420d6c82d40d96388389a2fb2388063e"
+    }
+  ],
+  "constants": {
+    "zero": 0.0,
+    "one": 1.0,
+    "lr": 0.006,
+    "b1": 0.9,
+    "b2": 0.999,
+    "eps": 1e-08,
+    "wd": 0.01,
+    "lr_small": 0.001,
+    "lr_large": 0.03,
+    "half": 0.5,
+    "b95": 0.95,
+    "b99": 0.99,
+    "eps6": 1e-06,
+    "eps4": 0.0001,
+    "minus_one": -1.0,
+    "lr003": 0.003,
+    "lr012": 0.012,
+    "wd_small": 0.001,
+    "two": 2.0
+  },
+  "budget_note": "6 shared anchors plus 2 search arms, every admitted candidate gets all development blocks",
+  "screening": "No score-based early elimination; full 600 updates for viable GPU candidates",
+  "parent_selection": "Both arms use forced-child odd rounds; adaptive fitness tournament vs blind random parents on even rounds.",
+  "positive_control": "Artificial planted-damage quadratic only; diagnostic, not claim of neural improvement",
+  "audit": "Fresh seeds and rewired control, measured after candidate selection. No feedback to discovery.",
+  "signature": "1c56b3d1f87d0db4425e9ea41e92d4bc882a424b0f529d944fc9e0a96b2509c1"
+}

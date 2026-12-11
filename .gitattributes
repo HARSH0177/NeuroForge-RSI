@@ -1,0 +1,7 @@
+# Preserve source and result bytes for the artifact SHA-256 manifest.
+/data/** -text
+/docs/*.pdf -text
+/figures/archive/** -text
+/notebooks/** -text
+/results/** -text
+/src/** -text

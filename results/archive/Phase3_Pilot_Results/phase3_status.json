@@ -1,0 +1,18 @@
+{
+  "phase": "3",
+  "kind": "engineering_trainability_pilot",
+  "archive_sha256": "3fc6bae79d8b151e87c73a75ae09b5ac5818aa567e25d6a81684ba7c58e2952a",
+  "finite_gradients": true,
+  "original_learns_synthetic_task": true,
+  "any_rewired_control_learns_synthetic_task": true,
+  "engineering_gate_pass": true,
+  "causal_or_biological_claims": false,
+  "RSI_implemented": false,
+  "warnings": [
+    "Exploratory only: graph/circuit/task are not biologically validated",
+    "Inputs and readouts are synthetic fixed probes",
+    "Degree rewiring does not preserve synapse-strength totals",
+    "Simple task may reach ceiling accuracy: do not infer wiring advantage",
+    "Multiple models with same graph are not independently sampled graphs"
+  ]
+}

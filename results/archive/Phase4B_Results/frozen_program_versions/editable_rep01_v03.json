@@ -1,0 +1,26 @@
+{
+  "search_ops": [
+    "local",
+    "coordinate",
+    "uniform",
+    "uniform"
+  ],
+  "sigma": 0.41107267262249375,
+  "explore": 0.25,
+  "meta_ops": [
+    "sigma",
+    "explore",
+    "swap",
+    "rotate",
+    "meta_weights",
+    "meta_operator"
+  ],
+  "meta_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "version": "2.5A.0",
+  "source_connectome_sha256": "629f5704891728c6bc835ae1db7153ff08ad99f08064bf4039530252f51c9822",
+  "sources": {
+    "v21_engine.py": "a5357f9c1abdc32ddf3f1f174afe865793c6a6cd4fe4aaffcef142019b47345c",
+    "v22_engine.py": "efd0c4bd050204fe67d7239b2ed30ab0f94e8b1b9b4461a05a97c0012ec3d58b",
+    "v22b_engine.py": "85f9def70c9404bc8d38ec47790ce6e2607a590c9bf817a302c6b1bb813f1be4",
+    "v23_engine.py": "c264f1fd8c4a834b5002b6ed3a9e3171e7af307c68fdd2c98e2c7ff30ca40eea",
+    "v24_eval.py": "707ac06715a118328c7b6d460804dcf163c69120d718066e8077873fd33e0e79",
+    "v25a_tasks.py": "48d39d5403788da904ca8d5c008f2ff7b6e312b98047a4e45760cb67744d563f",
+    "v25a_engine.py": "e26a09b4f6a3d35556c76dd94655340c0b0186badcd6d39bc22185f8df32079e"
+  },
+  "device_type": "cuda",
+  "config": {
+    "version": "2.5A.0",
+    "preset": "T4 BENCHMARK CALIBRATION",
+    "horizon": 600,
+    "grid": 100,
+    "batch_size": 64,
+    "val_size": 128,
+    "blocks": [
+      1201,
+      1202
+    ],
+    "families": [
+      "recall",
+      "xor"
+    ],
+    "profiles": [
+      "standard",
+      "sparse_cues",
+      "interference",
+      "sparse_interference"
+    ],
+    "rules": [
+      "zero",
+      "Lion_lr012",
+      "Lion_lr024",
+      "AdamW_lr012"
+    ],
+    "soft_seconds": 1000
+  },
+  "scope": "Unselected, nonadaptive benchmark-sensitivity calibration; never used as held-out confirmation.",
+  "sealed_future_blocks": "2201\u20132299 reserved: DO NOT inspect until protocol selection is frozen.",
+  "summary_rules": "Reports are descriptive; no editor modification or RSI testing occurs.",
+  "screening": "All viable runs complete full 600 updates on GPU; no Q-based early stopping.",
+  "signature": "a22ddc53230294573ec86d266da3fff89ad09d1106cc92c5b8a4a3b8e5135ed1"
+}

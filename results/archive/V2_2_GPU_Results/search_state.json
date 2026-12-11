@@ -1,0 +1,1399 @@
+{
+  "stage": "complete",
+  "history": [
+    {
+      "id": "E00",
+      "name": "evolution candidate 0",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r1",
+            "add",
+            "half",
+            "r0"
+          ],
+          [
+            "r2",
+            "mul",
+            "lr012",
+            "r1"
+          ],
+          [
+            "r3",
+            "neg",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r6",
+            "mul",
+            "r5",
+            "g"
+          ],
+          [
+            "r7",
+            "add",
+            "r4",
+            "r6"
+          ]
+        ],
+        [
+          "r3",
+          "r7",
+          "v"
+        ]
+      ],
+      "hash": "06cd26c98795245f87ac06278c99edbca4bc060edf3c0179d539c44433281610",
+      "origin": "evolution",
+      "parent": "Lion_lr0.012",
+      "operator": "rewire_arg",
+      "tournament": {
+        "policy": "development_tournament_3",
+        "participants": [
+          "Lion_lr0.012",
+          "Lion_lr0.003",
+          "AdamW_lr0.012"
+        ]
+      },
+      "dev_complete": true,
+      "dev_q": -0.06802387068697491,
+      "dev_ok": true
+    },
+    {
+      "id": "R00",
+      "name": "random candidate 0",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "sign",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r6",
+            "add",
+            "r4",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "lr",
+            "r6"
+          ],
+          [
+            "r8",
+            "neg",
+            "r7"
+          ],
+          [
+            "r9",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r10",
+            "mul",
+            "r9",
+            "g"
+          ],
+          [
+            "r11",
+            "add",
+            "b99",
+            "r10"
+          ]
+        ],
+        [
+          "r8",
+          "r11",
+          "v"
+        ]
+      ],
+      "hash": "49e9dbec1f376007f80a711d7947dc4f94660a276dd057f50a9776e2092de0bf",
+      "origin": "random",
+      "parent": "Lion_lr0.006",
+      "operator": "delete",
+      "tournament": {
+        "policy": "uniform_reference_parent"
+      },
+      "dev_complete": true,
+      "dev_q": -0.06533014225622957,
+      "dev_ok": true
+    },
+    {
+      "id": "E01",
+      "name": "evolution candidate 1",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "add",
+            "r0",
+            "r1"
+          ],
+          [
+            "r3",
+            "sign",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r5",
+            "add",
+            "r3",
+            "r4"
+          ],
+          [
+            "r6",
+            "mul",
+            "lr012",
+            "r5"
+          ],
+          [
+            "r7",
+            "neg",
+            "r6"
+          ],
+          [
+            "r8",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r9",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r10",
+            "mul",
+            "r9",
+            "g"
+          ],
+          [
+            "r11",
+            "add",
+            "r8",
+            "r10"
+          ]
+        ],
+        [
+          "r7",
+          "r11",
+          "v"
+        ]
+      ],
+      "hash": "eba33658ae3f94ef4661651ee477e24544b9a16397fee6b35e7f7cc55226da17",
+      "origin": "evolution",
+      "parent": "Lion_lr0.012",
+      "operator": "delete",
+      "tournament": {
+        "policy": "development_tournament_3",
+        "participants": [
+          "Lion_lr0.012",
+          "AdamW_lr0.003",
+          "AdamW_lr0.012"
+        ]
+      },
+      "dev_complete": true,
+      "dev_q": -0.00017510258424502378,
+      "dev_ok": true
+    },
+    {
+      "id": "R01",
+      "name": "random candidate 1",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b2",
+            "v"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b2"
+          ],
+          [
+            "r6",
+            "square",
+            "g"
+          ],
+          [
+            "r7",
+            "mul",
+            "r5",
+            "r6"
+          ],
+          [
+            "r8",
+            "add",
+            "r4",
+            "r7"
+          ],
+          [
+            "r9",
+            "pow",
+            "b1",
+            "t"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "r9"
+          ],
+          [
+            "r11",
+            "div",
+            "r3",
+            "r10"
+          ],
+          [
+            "r12",
+            "pow",
+            "b2",
+            "t"
+          ],
+          [
+            "r13",
+            "sub",
+            "one",
+            "r12"
+          ],
+          [
+            "r14",
+            "div",
+            "r8",
+            "r13"
+          ],
+          [
+            "r15",
+            "sqrt",
+            "r14"
+          ],
+          [
+            "r16",
+            "add",
+            "r15",
+            "eps"
+          ],
+          [
+            "r17",
+            "div",
+            "r11",
+            "r16"
+          ],
+          [
+            "r18",
+            "mul",
+            "lr012",
+            "r17"
+          ],
+          [
+            "r19",
+            "neg",
+            "r18"
+          ],
+          [
+            "r20",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r21",
+            "mul",
+            "lr012",
+            "r20"
+          ],
+          [
+            "r22",
+            "sub",
+            "r19",
+            "r21"
+          ],
+          [
+            "r23",
+            "mul",
+            "r22",
+            "lr_large"
+          ]
+        ],
+        [
+          "r23",
+          "r3",
+          "r8"
+        ]
+      ],
+      "hash": "ea86a3231173ea9ec8a8d31bceb886367cf1a2be0e2156c2594ddf4f8b67c650",
+      "origin": "random",
+      "parent": "AdamW_lr0.012",
+      "operator": "insert",
+      "tournament": {
+        "policy": "uniform_reference_parent"
+      },
+      "dev_complete": true,
+      "dev_q": -0.009801573492314475,
+      "dev_ok": true
+    },
+    {
+      "id": "E02",
+      "name": "evolution candidate 2",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "sign",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r6",
+            "add",
+            "r4",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "lr012",
+            "r6"
+          ],
+          [
+            "r8",
+            "neg",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r11",
+            "mul",
+            "r10",
+            "g"
+          ],
+          [
+            "r12",
+            "add",
+            "r9",
+            "r11"
+          ],
+          [
+            "r13",
+            "max",
+            "r8",
+            "lr_small"
+          ]
+        ],
+        [
+          "r13",
+          "r12",
+          "v"
+        ]
+      ],
+      "hash": "343a1bc4c624966cf3d8e41db8f0d778ef8f9dc694ecba4d31e55b80767a736f",
+      "origin": "evolution",
+      "parent": "Lion_lr0.012",
+      "operator": "insert",
+      "tournament": {
+        "policy": "development_tournament_3",
+        "participants": [
+          "Lion_lr0.012",
+          "AdamW_lr0.003",
+          "E00"
+        ]
+      },
+      "dev_complete": true,
+      "dev_q": -0.003896678161928069,
+      "dev_ok": true
+    },
+    {
+      "id": "R02",
+      "name": "random candidate 2",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "sign",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r6",
+            "add",
+            "r4",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "lr003",
+            "r6"
+          ],
+          [
+            "r8",
+            "neg",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r11",
+            "mul",
+            "r10",
+            "g"
+          ],
+          [
+            "r12",
+            "add",
+            "r9",
+            "r11"
+          ],
+          [
+            "r13",
+            "add",
+            "r12",
+            "b95"
+          ]
+        ],
+        [
+          "r8",
+          "r13",
+          "v"
+        ]
+      ],
+      "hash": "e81f8092015446161bb1138cae8ad1e76cd7083b40aa09544d38b068058f5d0c",
+      "origin": "random",
+      "parent": "Lion_lr0.003",
+      "operator": "insert",
+      "tournament": {
+        "policy": "uniform_reference_parent"
+      },
+      "dev_complete": true,
+      "dev_q": -0.09786690936991138,
+      "dev_ok": true
+    },
+    {
+      "id": "E03",
+      "name": "evolution candidate 3",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "sign",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r6",
+            "add",
+            "r4",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "lr012",
+            "r6"
+          ],
+          [
+            "r8",
+            "neg",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "b99",
+            "m"
+          ]
+        ],
+        [
+          "r8",
+          "r9",
+          "v"
+        ]
+      ],
+      "hash": "65acbc659bac3240c220c3de9db51b94eadd71d54da360c0528fdf3eacbc2ad3",
+      "origin": "evolution",
+      "parent": "Lion_lr0.012",
+      "operator": "delete",
+      "tournament": {
+        "policy": "development_tournament_3",
+        "participants": [
+          "AdamW_lr0.012",
+          "E01",
+          "Lion_lr0.012"
+        ]
+      },
+      "dev_complete": true,
+      "dev_q": 0.19317962807188693,
+      "dev_ok": true
+    },
+    {
+      "id": "R03",
+      "name": "random candidate 3",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b2",
+            "v"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b2"
+          ],
+          [
+            "r6",
+            "mul",
+            "r5",
+            "g"
+          ],
+          [
+            "r7",
+            "add",
+            "r4",
+            "r6"
+          ],
+          [
+            "r8",
+            "pow",
+            "b1",
+            "t"
+          ],
+          [
+            "r9",
+            "sub",
+            "one",
+            "r8"
+          ],
+          [
+            "r10",
+            "div",
+            "r3",
+            "r9"
+          ],
+          [
+            "r11",
+            "pow",
+            "b2",
+            "t"
+          ],
+          [
+            "r12",
+            "sub",
+            "one",
+            "r11"
+          ],
+          [
+            "r13",
+            "div",
+            "r7",
+            "r12"
+          ],
+          [
+            "r14",
+            "sqrt",
+            "r13"
+          ],
+          [
+            "r15",
+            "add",
+            "r14",
+            "eps"
+          ],
+          [
+            "r16",
+            "div",
+            "r10",
+            "r15"
+          ],
+          [
+            "r17",
+            "mul",
+            "lr",
+            "r16"
+          ],
+          [
+            "r18",
+            "neg",
+            "r17"
+          ],
+          [
+            "r19",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r20",
+            "mul",
+            "lr",
+            "r19"
+          ],
+          [
+            "r21",
+            "sub",
+            "r18",
+            "r20"
+          ]
+        ],
+        [
+          "r21",
+          "r3",
+          "r7"
+        ]
+      ],
+      "hash": "c00c0960a0a92aaee534b54167ded162188fdbf1da3a46f7ead6601f241fd87f",
+      "origin": "random",
+      "parent": "AdamW_lr0.006",
+      "operator": "delete",
+      "tournament": {
+        "policy": "uniform_reference_parent"
+      },
+      "dev_complete": true,
+      "dev_q": -3.0,
+      "dev_ok": false
+    },
+    {
+      "id": "E04",
+      "name": "evolution candidate 4",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "add",
+            "r0",
+            "g"
+          ],
+          [
+            "r2",
+            "sign",
+            "r1"
+          ],
+          [
+            "r3",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r4",
+            "add",
+            "r2",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "lr003",
+            "r4"
+          ],
+          [
+            "r6",
+            "neg",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r8",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r9",
+            "mul",
+            "r8",
+            "g"
+          ],
+          [
+            "r10",
+            "add",
+            "r7",
+            "r9"
+          ]
+        ],
+        [
+          "r6",
+          "r10",
+          "v"
+        ]
+      ],
+      "hash": "164873857ccc757bb8cbf9ac7d74d3004abe9d49f3cbbefe2afdc4860f031525",
+      "origin": "evolution",
+      "parent": "Lion_lr0.003",
+      "operator": "delete",
+      "tournament": {
+        "policy": "development_tournament_3",
+        "participants": [
+          "E00",
+          "Lion_lr0.003",
+          "AdamW_lr0.003"
+        ]
+      },
+      "dev_complete": true,
+      "dev_q": 0.04330017674905079,
+      "dev_ok": true
+    },
+    {
+      "id": "R04",
+      "name": "random candidate 4",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b2",
+            "v"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b2"
+          ],
+          [
+            "r6",
+            "square",
+            "g"
+          ],
+          [
+            "r7",
+            "mul",
+            "r5",
+            "r6"
+          ],
+          [
+            "r8",
+            "add",
+            "r4",
+            "r7"
+          ],
+          [
+            "r9",
+            "pow",
+            "b1",
+            "t"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "r9"
+          ],
+          [
+            "r11",
+            "div",
+            "r3",
+            "r10"
+          ],
+          [
+            "r12",
+            "pow",
+            "b2",
+            "t"
+          ],
+          [
+            "r13",
+            "sub",
+            "one",
+            "r12"
+          ],
+          [
+            "r14",
+            "div",
+            "r8",
+            "r13"
+          ],
+          [
+            "r15",
+            "sqrt",
+            "r14"
+          ],
+          [
+            "r16",
+            "add",
+            "r15",
+            "eps"
+          ],
+          [
+            "r17",
+            "div",
+            "r11",
+            "r16"
+          ],
+          [
+            "r18",
+            "mul",
+            "lr",
+            "r17"
+          ],
+          [
+            "r19",
+            "neg",
+            "r18"
+          ],
+          [
+            "r20",
+            "mul",
+            "lr",
+            "zero"
+          ],
+          [
+            "r21",
+            "sub",
+            "r19",
+            "r20"
+          ]
+        ],
+        [
+          "r21",
+          "r3",
+          "r8"
+        ]
+      ],
+      "hash": "64f6325712e4c5e4113b157a9b2006fdc8b94c3fc98dd186944975402fc82050",
+      "origin": "random",
+      "parent": "AdamW_lr0.006",
+      "operator": "rewire_arg",
+      "tournament": {
+        "policy": "uniform_reference_parent"
+      },
+      "dev_complete": true,
+      "dev_q": 0.3032579567975927,
+      "dev_ok": true
+    },
+    {
+      "id": "E05",
+      "name": "evolution candidate 5",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "sign",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r6",
+            "add",
+            "r4",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "lr012",
+            "r6"
+          ],
+          [
+            "r8",
+            "neg",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "eps",
+            "m"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r11",
+            "mul",
+            "r10",
+            "g"
+          ],
+          [
+            "r12",
+            "add",
+            "r9",
+            "r11"
+          ]
+        ],
+        [
+          "r8",
+          "r12",
+          "v"
+        ]
+      ],
+      "hash": "b5a127b6de626597abd562c3250fc1a5e410ae25e0c5f27bb870305b310a8d81",
+      "origin": "evolution",
+      "parent": "Lion_lr0.012",
+      "operator": "change_literal",
+      "tournament": {
+        "policy": "development_tournament_3",
+        "participants": [
+          "AdamW_lr0.006",
+          "Lion_lr0.003",
+          "Lion_lr0.012"
+        ]
+      },
+      "dev_complete": true,
+      "dev_q": 0.25157683072673187,
+      "dev_ok": true
+    },
+    {
+      "id": "R05",
+      "name": "random candidate 5",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ]
+        ],
+        [
+          "r3",
+          "r3",
+          "v"
+        ]
+      ],
+      "hash": "799cce1508f12b8fd911af08f4ab811bf40b43784c4375ddb27c9c9a85a0bf88",
+      "origin": "random",
+      "parent": "Lion_lr0.006",
+      "operator": "change_output",
+      "tournament": {
+        "policy": "uniform_reference_parent"
+      },
+      "dev_complete": true,
+      "dev_q": -3.0,
+      "dev_ok": true
+    }
+  ],
+  "attempt_log": [
+    {
+      "arm": "evolution",
+      "round": 0,
+      "attempt": 0,
+      "from_id": "Lion_lr0.012",
+      "operator": "rewire_arg",
+      "hash": "06cd26c98795245f87ac06278c99edbca4bc060edf3c0179d539c44433281610",
+      "status": "admitted"
+    },
+    {
+      "arm": "random",
+      "round": 0,
+      "attempt": 0,
+      "from_id": "Lion_lr0.006",
+      "operator": "delete",
+      "hash": "49e9dbec1f376007f80a711d7947dc4f94660a276dd057f50a9776e2092de0bf",
+      "status": "admitted"
+    },
+    {
+      "arm": "evolution",
+      "round": 1,
+      "attempt": 0,
+      "from_id": "Lion_lr0.012",
+      "operator": "delete",
+      "hash": "eba33658ae3f94ef4661651ee477e24544b9a16397fee6b35e7f7cc55226da17",
+      "status": "admitted"
+    },
+    {
+      "arm": "random",
+      "round": 1,
+      "attempt": 0,
+      "from_id": "AdamW_lr0.012",
+      "operator": "insert",
+      "hash": "ea86a3231173ea9ec8a8d31bceb886367cf1a2be0e2156c2594ddf4f8b67c650",
+      "status": "admitted"
+    },
+    {
+      "arm": "evolution",
+      "round": 2,
+      "attempt": 0,
+      "from_id": "Lion_lr0.012",
+      "operator": "insert",
+      "hash": "343a1bc4c624966cf3d8e41db8f0d778ef8f9dc694ecba4d31e55b80767a736f",
+      "status": "admitted"
+    },
+    {
+      "arm": "random",
+      "round": 2,
+      "attempt": 0,
+      "from_id": "Lion_lr0.003",
+      "operator": "insert",
+      "hash": "e81f8092015446161bb1138cae8ad1e76cd7083b40aa09544d38b068058f5d0c",
+      "status": "admitted"
+    },
+    {
+      "arm": "evolution",
+      "round": 3,
+      "attempt": 0,
+      "from_id": "Lion_lr0.012",
+      "operator": "delete",
+      "hash": "65acbc659bac3240c220c3de9db51b94eadd71d54da360c0528fdf3eacbc2ad3",
+      "status": "admitted"
+    },
+    {
+      "arm": "random",
+      "round": 3,
+      "attempt": 0,
+      "from_id": "AdamW_lr0.006",
+      "operator": "delete",
+      "hash": "c00c0960a0a92aaee534b54167ded162188fdbf1da3a46f7ead6601f241fd87f",
+      "status": "admitted"
+    },
+    {
+      "arm": "evolution",
+      "round": 4,
+      "attempt": 0,
+      "from_id": "Lion_lr0.003",
+      "operator": "delete",
+      "hash": "164873857ccc757bb8cbf9ac7d74d3004abe9d49f3cbbefe2afdc4860f031525",
+      "status": "admitted"
+    },
+    {
+      "arm": "random",
+      "round": 4,
+      "attempt": 0,
+      "from_id": "AdamW_lr0.006",
+      "operator": "rewire_arg",
+      "hash": "64f6325712e4c5e4113b157a9b2006fdc8b94c3fc98dd186944975402fc82050",
+      "status": "admitted"
+    },
+    {
+      "arm": "evolution",
+      "round": 5,
+      "attempt": 0,
+      "from_id": "Lion_lr0.012",
+      "operator": "change_literal",
+      "hash": "b5a127b6de626597abd562c3250fc1a5e410ae25e0c5f27bb870305b310a8d81",
+      "status": "admitted"
+    },
+    {
+      "arm": "random",
+      "round": 5,
+      "attempt": 0,
+      "from_id": "Lion_lr0.006",
+      "operator": "change_output",
+      "hash": "799cce1508f12b8fd911af08f4ab811bf40b43784c4375ddb27c9c9a85a0bf88",
+      "status": "admitted"
+    }
+  ],
+  "finalists": {
+    "tuned_reference": "Lion_lr0.012",
+    "evolution": "E05",
+    "random": "R04"
+  }
+}

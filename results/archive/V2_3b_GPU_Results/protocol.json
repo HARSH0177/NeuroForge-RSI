@@ -1,0 +1,117 @@
+{
+  "phase": "V2.3b",
+  "version": "2.3b.0",
+  "config": {
+    "preset": "V2.3b T4 causal editor pilot",
+    "meta_rounds": 3,
+    "rule_steps": 3,
+    "horizon": 600,
+    "grid": 100,
+    "batch": 64,
+    "val_n": 128,
+    "soft_seconds": 1200,
+    "meta_dev_tasks": [
+      {
+        "name": "dev_MaleCNS_Lion",
+        "graph": "MaleCNS",
+        "block": 441,
+        "start": "Lion_lr0.012"
+      },
+      {
+        "name": "dev_rewired0_AdamW",
+        "graph": "rewired_00",
+        "block": 442,
+        "start": "AdamW_lr0.012"
+      }
+    ],
+    "transfer_tasks": [
+      {
+        "name": "fresh_MaleCNS_Lion024",
+        "graph": "MaleCNS",
+        "block": 541,
+        "start": "Lion_lr0.024",
+        "audit_block": 641
+      },
+      {
+        "name": "fresh_rewired1_AdamW",
+        "graph": "rewired_01",
+        "block": 542,
+        "start": "AdamW_lr0.012",
+        "audit_block": 642
+      }
+    ]
+  },
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "connectome_sha256": "629f5704891728c6bc835ae1db7153ff08ad99f08064bf4039530252f51c9822",
+  "sources": {
+    "v21_engine.py": "a5357f9c1abdc32ddf3f1f174afe865793c6a6cd4fe4aaffcef142019b47345c",
+    "v22_engine.py": "efd0c4bd050204fe67d7239b2ed30ab0f94e8b1b9b4461a05a97c0012ec3d58b",
+    "v22b_engine.py": "85f9def70c9404bc8d38ec47790ce6e2607a590c9bf817a302c6b1bb813f1be4",
+    "v23_engine.py": "c264f1fd8c4a834b5002b6ed3a9e3171e7af307c68fdd2c98e2c7ff30ca40eea",
+    "v23b_engine.py": "7949882c03f36d5639a8bde4c860b96d147cf651649605d313815e3714df3f4b"
+  },
+  "graphs": {
+    "MaleCNS": "b94173361d2ed92422075d62d4ed23eb696e83ccf179d55fe93e2c90d13f0af1",
+    "rewired_00": "8d21da9fbc6caf59ef67122aad343a26d32ad49467972b88999a53fbee15aa92",
+    "rewired_01": "de51da026c3c1264cdd62a628b498de4f68bf5649ea90a97c850730163f254bd",
+    "rewired_02": "2130881b2997c59e30ab24ae4974a292b65659f8d43065c2ee1327ed9a49b0a6"
+  },
+  "anchor_hashes": {
+    "Lion_lr0.012": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "Lion_lr0.018": "4cc8890b7e8ca77b972a9ca66e52a97a1e7bd2933c9cb91c6123dd84886c1c48",
+    "Lion_lr0.024": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "Lion_lr0.030": "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+    "AdamW_lr0.012": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "AdamW_lr0.024": "fe266ad34fd5a4d48efe3e8447a00217a4afb75c4e595e1d002fc39e529b8408"
+  },
+  "editor_ir_grammar": {
+    "PARENT": [
+      "best",
+      "tournament",
+      "uniform",
+      "latest"
+    ],
+    "FAMILY": [
+      "any",
+      "structural",
+      "moment",
+      "decay",
+      "learning_rate",
+      "balanced"
+    ],
+    "FILTER": [
+      "none",
+      "rare_family",
+      "shortest"
+    ],
+    "PICK": [
+      "uniform",
+      "priority",
+      "complexity"
+    ],
+    "SELF_EDIT": [
+      "search",
+      "self",
+      "any"
+    ]
+  },
+  "selection": "Meta-dev tasks only; meta-fitness = average best-so-far Q gain over initial rule; final editor transfer is fresh-start on held-out blocks; no use of transfer scores in selection.",
+  "search_controls": "fixed, fixed adaptive, accepted self-edits, random-parent self-edits; rejected editors cannot become adaptive parents",
+  "first_order_budget": "same rule_steps + baseline per task/editor; full-horizon scoring only; caching by task/rule hash",
+  "limitation": "Same synthetic task family on distinct graphs/seed blocks. Two meta-dev tasks and three transfer tasks are underpowered.",
+  "positive_control_note": "Separate artificial known-reachable editor fixture; not a neural research claim",
+  "promotion_gate": {
+    "min_mean_delta": 0.003,
+    "max_paired_task_regression": 1e-05,
+    "beats_static_control": true,
+    "requires_distinct_search_signature": true,
+    "requires_diverged_executed_ruleir_trace": true
+  },
+  "three_way_split": "meta_dev -> fresh-start transfer -> sealed fresh-seed rule audit",
+  "audit_policy": "One frozen best-rule program per finalist x fresh task; no RuleIR search on audit block; audit never used to select editors.",
+  "limitations": "All tasks remain variants of the synthetic memory task; small paired sample; regularized empirical acceptance not a confidence guarantee.",
+  "signature": "2860aca5ed217ee428380fd0c8c20bcc1b261645794f598a94eb95c366d1379a"
+}

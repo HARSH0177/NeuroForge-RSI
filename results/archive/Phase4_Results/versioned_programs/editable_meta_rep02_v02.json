@@ -1,0 +1,21 @@
+{
+  "search_ops": [
+    "local",
+    "uniform",
+    "uniform"
+  ],
+  "sigma": 0.19,
+  "explore": 0.45351372158673153,
+  "meta_ops": [
+    "swap_search",
+    "adjust_sigma",
+    "adjust_explore",
+    "rewrite_meta"
+  ],
+  "meta_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

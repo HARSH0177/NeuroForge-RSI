@@ -1,0 +1,2694 @@
+{
+  "project": "NeuroForge CPU program-synthesis mechanism test",
+  "version": "0.1.0",
+  "interpretation": "Engineering validation only; not a recursive self-improvement result",
+  "seed": 20261128,
+  "generated_count": 24,
+  "proposal_attempts": 35,
+  "development_seeds": [
+    1101,
+    1102
+  ],
+  "holdout_seeds": [
+    2201,
+    2202
+  ],
+  "training_steps_per_task": 80,
+  "learning_rate_fixed": 0.035,
+  "reference_parity_checks": 180,
+  "total_development_neural_trials": 128,
+  "tested_reference_rule_count": 8,
+  "novelty_caveat": "Novel IR structure and deterministic numerical behavior vs anchors, not novelty in optimizer literature",
+  "best_dev": {
+    "label": "rmsprop99",
+    "sha256": "3cc799452e19a37b92fc4e68d8050c0eaafb8df4f554f75aa927e5f52ee40d2a",
+    "q": 0.6427525248854818
+  },
+  "best_generated_dev": {
+    "label": "synth_002",
+    "sha256": "8dd8e76c17b9cebe2c094d54bee00462d8d2203b24a5a856f82a14b8d1f4cbc7",
+    "q": 0.5556207745480343
+  },
+  "holdout_q_by_program_hash": {
+    "3cc799452e19a37b92fc4e68d8050c0eaafb8df4f554f75aa927e5f52ee40d2a": 0.6727189965590887,
+    "8dd8e76c17b9cebe2c094d54bee00462d8d2203b24a5a856f82a14b8d1f4cbc7": 0.5884961694083151,
+    "e2c433f4663134cb1b500f230a46d8bc8733b159fb3cd0f8e64f645d5656747f": 0.5464416873508406,
+    "d67e95cf5cf5aff221d8aae3e4684411218715516b4060adbbe8daf6c311fa7f": 0.6023350295692301
+  },
+  "records": [
+    {
+      "label": "sgd",
+      "sha256": "e2c433f4663134cb1b500f230a46d8bc8733b159fb3cd0f8e64f645d5656747f",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "input",
+          "value": "g"
+        }
+      },
+      "dev_q": 0.5207103756107785,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.9436967602147258
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.8766361901097341
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.07955222327627098
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.18295632884238322
+        }
+      ],
+      "is_generated": false,
+      "holdout_q": 0.5464416873508406
+    },
+    {
+      "label": "momentum09",
+      "sha256": "adaf250d7f8818bcd24c8f42284e23dd223de231ec7f9ac631520d59e54fabb0",
+      "program": {
+        "m_next": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.1
+                },
+                {
+                  "op": "input",
+                  "value": "g"
+                }
+              ]
+            },
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.9
+                },
+                {
+                  "op": "input",
+                  "value": "m"
+                }
+              ]
+            }
+          ]
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "mul",
+          "args": [
+            {
+              "op": "const",
+              "value": 10.0
+            },
+            {
+              "op": "input",
+              "value": "m_new"
+            }
+          ]
+        }
+      },
+      "dev_q": 0.6035711043232357,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.9425895360688329
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.9350566535686133
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.1856951740550189
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.35094305360047806
+        }
+      ],
+      "is_generated": false
+    },
+    {
+      "label": "signsgd",
+      "sha256": "91327db8778dc04cc3631c5e0f49b488afad1f6421a0f71af54f0e72a1bf8d69",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "sign",
+          "args": [
+            {
+              "op": "input",
+              "value": "g"
+            }
+          ]
+        }
+      },
+      "dev_q": 0.6009767297412016,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.9423001631256331
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.8960645390255192
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.20666867370922704
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.3588735431044273
+        }
+      ],
+      "is_generated": false
+    },
+    {
+      "label": "rmsprop99",
+      "sha256": "3cc799452e19a37b92fc4e68d8050c0eaafb8df4f554f75aa927e5f52ee40d2a",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "square",
+                  "args": [
+                    {
+                      "op": "input",
+                      "value": "g"
+                    }
+                  ]
+                },
+                {
+                  "op": "const",
+                  "value": 0.01
+                }
+              ]
+            },
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.99
+                },
+                {
+                  "op": "input",
+                  "value": "v"
+                }
+              ]
+            }
+          ]
+        },
+        "direction": {
+          "op": "div_abs",
+          "args": [
+            {
+              "op": "input",
+              "value": "g"
+            },
+            {
+              "op": "add",
+              "args": [
+                {
+                  "op": "sqrtabs",
+                  "args": [
+                    {
+                      "op": "input",
+                      "value": "v_new"
+                    }
+                  ]
+                },
+                {
+                  "op": "const",
+                  "value": 1e-06
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "dev_q": 0.6427525248854818,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.9889740051069
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.9665973441734748
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.2196337206873502
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.3958050295742025
+        }
+      ],
+      "is_generated": false,
+      "holdout_q": 0.6727189965590887
+    },
+    {
+      "label": "lion",
+      "sha256": "d67e95cf5cf5aff221d8aae3e4684411218715516b4060adbbe8daf6c311fa7f",
+      "program": {
+        "m_next": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.01
+                },
+                {
+                  "op": "input",
+                  "value": "g"
+                }
+              ]
+            },
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.99
+                },
+                {
+                  "op": "input",
+                  "value": "m"
+                }
+              ]
+            }
+          ]
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "sign",
+          "args": [
+            {
+              "op": "add",
+              "args": [
+                {
+                  "op": "mul",
+                  "args": [
+                    {
+                      "op": "const",
+                      "value": 0.1
+                    },
+                    {
+                      "op": "input",
+                      "value": "g"
+                    }
+                  ]
+                },
+                {
+                  "op": "mul",
+                  "args": [
+                    {
+                      "op": "const",
+                      "value": 0.9
+                    },
+                    {
+                      "op": "input",
+                      "value": "m"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "dev_q": 0.5844924935919811,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.9312137903581281
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.8728218199872051
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.19763670143521705
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.3362976625873737
+        }
+      ],
+      "is_generated": false,
+      "holdout_q": 0.6023350295692301
+    },
+    {
+      "label": "hybrid_moment_sign",
+      "sha256": "d9a2f63123d69dac224b8c9efa15e14c22e57cf2eab44b7283537d07215f137f",
+      "program": {
+        "m_next": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.1
+                },
+                {
+                  "op": "input",
+                  "value": "g"
+                }
+              ]
+            },
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.9
+                },
+                {
+                  "op": "input",
+                  "value": "m"
+                }
+              ]
+            }
+          ]
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "sign",
+                  "args": [
+                    {
+                      "op": "input",
+                      "value": "m_new"
+                    }
+                  ]
+                },
+                {
+                  "op": "const",
+                  "value": 0.25
+                }
+              ]
+            },
+            {
+              "op": "input",
+              "value": "g"
+            }
+          ]
+        }
+      },
+      "dev_q": 0.5854184138668456,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.9622465311379169
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.9105425370645186
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.17563693060463692
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.2932476566603096
+        }
+      ],
+      "is_generated": false
+    },
+    {
+      "label": "normalized_grad",
+      "sha256": "7832d90dee864e0e99b28ed357e87c8e36c949f99ab527ceb5f23dd9c37e7ce1",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "square",
+                  "args": [
+                    {
+                      "op": "input",
+                      "value": "g"
+                    }
+                  ]
+                },
+                {
+                  "op": "const",
+                  "value": 0.01
+                }
+              ]
+            },
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.99
+                },
+                {
+                  "op": "input",
+                  "value": "v"
+                }
+              ]
+            }
+          ]
+        },
+        "direction": {
+          "op": "div_abs",
+          "args": [
+            {
+              "op": "input",
+              "value": "g"
+            },
+            {
+              "op": "add",
+              "args": [
+                {
+                  "op": "sqrtabs",
+                  "args": [
+                    {
+                      "op": "input",
+                      "value": "v_new"
+                    }
+                  ]
+                },
+                {
+                  "op": "const",
+                  "value": 0.1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "dev_q": 0.6235483068558868,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.9893599991903846
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.9618630176893939
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.19172933500640332
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.3512408755373655
+        }
+      ],
+      "is_generated": false
+    },
+    {
+      "label": "gradient_sign_mix",
+      "sha256": "7be0c72ccf2e355601cbc108016cb8693d5bdf19af2c49f1efdf0fe286bf2ea5",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "sign",
+                  "args": [
+                    {
+                      "op": "input",
+                      "value": "g"
+                    }
+                  ]
+                },
+                {
+                  "op": "const",
+                  "value": 0.5
+                }
+              ]
+            },
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.5
+                },
+                {
+                  "op": "input",
+                  "value": "g"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "dev_q": 0.5957081535081222,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.9567201620204089
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.9056396595295358
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.19424647260064487
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.32622631988189943
+        }
+      ],
+      "is_generated": false
+    },
+    {
+      "label": "synth_000",
+      "sha256": "50f5836d0efd43300dd20648e989a0d0a6f9d27b2a3e979bb4159f030d5f7ef4",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "neg",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 2.0
+                },
+                {
+                  "op": "input",
+                  "value": "p"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "dev_q": -188.32028146872025,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -423.7676384978563
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -294.2576525629256
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -15.687484804564022
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -19.568350009535006
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_001",
+      "sha256": "37c4d879424563d5e8755ccfc5de04d782e2d9e6138b21902e18f440f74abc7b",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "square",
+                  "args": [
+                    {
+                      "op": "input",
+                      "value": "g"
+                    }
+                  ]
+                },
+                {
+                  "op": "const",
+                  "value": 0.01
+                }
+              ]
+            },
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.99
+                },
+                {
+                  "op": "input",
+                  "value": "v"
+                }
+              ]
+            }
+          ]
+        },
+        "direction": {
+          "op": "div_abs",
+          "args": [
+            {
+              "op": "input",
+              "value": "g"
+            },
+            {
+              "op": "add",
+              "args": [
+                {
+                  "op": "sqrtabs",
+                  "args": [
+                    {
+                      "op": "add",
+                      "args": [
+                        {
+                          "op": "div_abs",
+                          "args": [
+                            {
+                              "op": "input",
+                              "value": "m_new"
+                            },
+                            {
+                              "op": "const",
+                              "value": 0.1
+                            }
+                          ]
+                        },
+                        {
+                          "op": "sign",
+                          "args": [
+                            {
+                              "op": "input",
+                              "value": "v_new"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "op": "const",
+                  "value": 0.1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "dev_q": 0.5132403106594359,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.9383442589163733
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.8669702840342853
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.0743717496552666
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.17327495003181825
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_002",
+      "sha256": "8dd8e76c17b9cebe2c094d54bee00462d8d2203b24a5a856f82a14b8d1f4cbc7",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "div_abs",
+          "args": [
+            {
+              "op": "input",
+              "value": "g"
+            },
+            {
+              "op": "add",
+              "args": [
+                {
+                  "op": "sqrtabs",
+                  "args": [
+                    {
+                      "op": "div_abs",
+                      "args": [
+                        {
+                          "op": "const",
+                          "value": 0.1
+                        },
+                        {
+                          "op": "mul",
+                          "args": [
+                            {
+                              "op": "const",
+                              "value": 2.0
+                            },
+                            {
+                              "op": "input",
+                              "value": "g"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "op": "const",
+                  "value": 0.1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "dev_q": 0.5556207745480343,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.9751344713229279
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.9417507972537826
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.08528225981067883
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.2203155698047481
+        }
+      ],
+      "is_generated": true,
+      "holdout_q": 0.5884961694083151
+    },
+    {
+      "label": "synth_003",
+      "sha256": "c659143634580e0600a9932b6ef8e8015bdfe607d1ab042b66a611f4ee07271d",
+      "program": {
+        "m_next": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.01
+                },
+                {
+                  "op": "input",
+                  "value": "g"
+                }
+              ]
+            },
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.99
+                },
+                {
+                  "op": "input",
+                  "value": "m"
+                }
+              ]
+            }
+          ]
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "add",
+          "args": [
+            {
+              "op": "sign",
+              "args": [
+                {
+                  "op": "input",
+                  "value": "v"
+                }
+              ]
+            },
+            {
+              "op": "const",
+              "value": 2.0
+            },
+            {
+              "op": "input",
+              "value": "m_new"
+            }
+          ]
+        }
+      },
+      "dev_q": -8.038322990370819,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -13.933790423350482
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -8.083707779905588
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -4.049298582001653
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -6.086495176225557
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_004",
+      "sha256": "663be60945ba067c52a2e4d4bbf634c70c461b4ce823eb64aad067a036f79d83",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "input",
+          "value": "m"
+        }
+      },
+      "dev_q": 2.7755575615628914e-17,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 1.1102230246251565e-16
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_005",
+      "sha256": "5ed4031166a45963028c20999855cecf026c8ffca4c7e495cf83d6e92a715414",
+      "program": {
+        "m_next": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.01
+                },
+                {
+                  "op": "input",
+                  "value": "g"
+                }
+              ]
+            },
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.99
+                },
+                {
+                  "op": "input",
+                  "value": "m"
+                }
+              ]
+            }
+          ]
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "add",
+          "args": [
+            {
+              "op": "square",
+              "args": [
+                {
+                  "op": "add",
+                  "args": [
+                    {
+                      "op": "input",
+                      "value": "g"
+                    },
+                    {
+                      "op": "input",
+                      "value": "m_new"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "sign",
+              "args": [
+                {
+                  "op": "input",
+                  "value": "v"
+                }
+              ]
+            },
+            {
+              "op": "const",
+              "value": 2.0
+            }
+          ]
+        }
+      },
+      "dev_q": null,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -4.410973908387871
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -7.074899245355853
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_006",
+      "sha256": "6ed01e69817b52cd00a3fe3475e7b7b2126f1685c7fd488b1374af2310da61ee",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "div_abs",
+          "args": [
+            {
+              "op": "input",
+              "value": "g"
+            },
+            {
+              "op": "add",
+              "args": [
+                {
+                  "op": "neg",
+                  "args": [
+                    {
+                      "op": "input",
+                      "value": "m_new"
+                    }
+                  ]
+                },
+                {
+                  "op": "const",
+                  "value": 0.1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "dev_q": null,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.19668445675771096
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.36754381445718176
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_007",
+      "sha256": "dba64728e1b5902c7d14d91b08355ecf70bf0dbd742ca7934b38b623a0a6cef6",
+      "program": {
+        "m_next": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.1
+                },
+                {
+                  "op": "input",
+                  "value": "g"
+                }
+              ]
+            },
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.9
+                },
+                {
+                  "op": "input",
+                  "value": "m"
+                }
+              ]
+            }
+          ]
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "mul",
+          "args": [
+            {
+              "op": "add",
+              "args": [
+                {
+                  "op": "sign",
+                  "args": [
+                    {
+                      "op": "input",
+                      "value": "m"
+                    }
+                  ]
+                },
+                {
+                  "op": "input",
+                  "value": "m"
+                }
+              ]
+            },
+            {
+              "op": "const",
+              "value": 10.0
+            }
+          ]
+        }
+      },
+      "dev_q": null,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -0.7276499978957651
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -0.3479044776564755
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_008",
+      "sha256": "a3ffabfef73bcffabc347be59dbed3e9033963954714607ef4fa2cddf9d0f2ec",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "neg",
+          "args": [
+            {
+              "op": "abs",
+              "args": [
+                {
+                  "op": "input",
+                  "value": "m"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "dev_q": 2.7755575615628914e-17,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 1.1102230246251565e-16
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_009",
+      "sha256": "634737df3ad2a1405799133dc307e211acd759f37ae66ed99b9476d77e1cedff",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "div_abs",
+          "args": [
+            {
+              "op": "input",
+              "value": "g"
+            },
+            {
+              "op": "const",
+              "value": 0.1
+            }
+          ]
+        }
+      },
+      "dev_q": null,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.19668445675771096
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.36754381445718176
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_010",
+      "sha256": "b9c4a38ff3951a150fb8b78d29064e76e8e6dc57bd119e221f8d6f43824bf3b6",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "mul",
+          "args": [
+            {
+              "op": "const",
+              "value": 10.0
+            },
+            {
+              "op": "input",
+              "value": "m_new"
+            }
+          ]
+        }
+      },
+      "dev_q": 2.7755575615628914e-17,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 1.1102230246251565e-16
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_011",
+      "sha256": "2a6c03ad9d8001d352cb5d2409a543daf06b9dfa70728deaebd6b342fd468428",
+      "program": {
+        "m_next": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.01
+                },
+                {
+                  "op": "input",
+                  "value": "g"
+                }
+              ]
+            },
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.99
+                },
+                {
+                  "op": "input",
+                  "value": "m"
+                }
+              ]
+            }
+          ]
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "mul",
+          "args": [
+            {
+              "op": "add",
+              "args": [
+                {
+                  "op": "sign",
+                  "args": [
+                    {
+                      "op": "input",
+                      "value": "m"
+                    }
+                  ]
+                },
+                {
+                  "op": "input",
+                  "value": "m"
+                }
+              ]
+            },
+            {
+              "op": "const",
+              "value": 10.0
+            }
+          ]
+        }
+      },
+      "dev_q": -51.31457294596447,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -119.03445633924478
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -83.09600764160304
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -1.8036429582857703
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -1.324184844724304
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_012",
+      "sha256": "c76191bb0353b4bda94758bdf5e5b314bf65eaceab0b7f6c62e2dd53acc174f3",
+      "program": {
+        "m_next": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.01
+                },
+                {
+                  "op": "input",
+                  "value": "g"
+                }
+              ]
+            },
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.99
+                },
+                {
+                  "op": "input",
+                  "value": "m"
+                }
+              ]
+            }
+          ]
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "add",
+          "args": [
+            {
+              "op": "sign",
+              "args": [
+                {
+                  "op": "mul",
+                  "args": [
+                    {
+                      "op": "sqrtabs",
+                      "args": [
+                        {
+                          "op": "input",
+                          "value": "g"
+                        }
+                      ]
+                    },
+                    {
+                      "op": "add",
+                      "args": [
+                        {
+                          "op": "input",
+                          "value": "m"
+                        },
+                        {
+                          "op": "input",
+                          "value": "p"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "const",
+              "value": 2.0
+            },
+            {
+              "op": "input",
+              "value": "m_new"
+            }
+          ]
+        }
+      },
+      "dev_q": -2.2761622732566247,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -3.316070257102239
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -1.7885139555096332
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -1.4765008030616018
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -2.5235640773530243
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_013",
+      "sha256": "8480bbe4114120c051fb44e644585adf0d843cd46670e2da4cc6f6102a97beb5",
+      "program": {
+        "m_next": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.99
+                },
+                {
+                  "op": "input",
+                  "value": "m"
+                }
+              ]
+            },
+            {
+              "op": "const",
+              "value": 0.009000000000000001
+            }
+          ]
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "add",
+          "args": [
+            {
+              "op": "sign",
+              "args": [
+                {
+                  "op": "mul",
+                  "args": [
+                    {
+                      "op": "sqrtabs",
+                      "args": [
+                        {
+                          "op": "input",
+                          "value": "g"
+                        }
+                      ]
+                    },
+                    {
+                      "op": "add",
+                      "args": [
+                        {
+                          "op": "input",
+                          "value": "m"
+                        },
+                        {
+                          "op": "input",
+                          "value": "p"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "const",
+              "value": 2.0
+            },
+            {
+              "op": "input",
+              "value": "m_new"
+            }
+          ]
+        }
+      },
+      "dev_q": -9.899641035479638,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -25.64366558856928
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -8.357876163320265
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -2.0940805719922415
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -3.5029418180367617
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_014",
+      "sha256": "6807a8f8eabe5206abc33a77e9fc943cc35b75451f286dabe5d03261611ee064",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "mul",
+          "args": [
+            {
+              "op": "neg",
+              "args": [
+                {
+                  "op": "input",
+                  "value": "v"
+                }
+              ]
+            },
+            {
+              "op": "const",
+              "value": 0.01
+            },
+            {
+              "op": "input",
+              "value": "m_new"
+            }
+          ]
+        }
+      },
+      "dev_q": 2.7755575615628914e-17,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 1.1102230246251565e-16
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_015",
+      "sha256": "b1ce52f52463285f302f6dda4f70288e302d605fd30266c6c78ddc9f76283427",
+      "program": {
+        "m_next": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.01
+                },
+                {
+                  "op": "input",
+                  "value": "g"
+                }
+              ]
+            },
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.99
+                },
+                {
+                  "op": "input",
+                  "value": "m"
+                }
+              ]
+            }
+          ]
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "mul",
+          "args": [
+            {
+              "op": "add",
+              "args": [
+                {
+                  "op": "sign",
+                  "args": [
+                    {
+                      "op": "const",
+                      "value": 0.9
+                    }
+                  ]
+                },
+                {
+                  "op": "input",
+                  "value": "m"
+                }
+              ]
+            },
+            {
+              "op": "const",
+              "value": 10.0
+            }
+          ]
+        }
+      },
+      "dev_q": -48.019428452660264,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -56.888651784160466
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -39.104534637944056
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -44.784069367678796
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -51.30045802085774
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_016",
+      "sha256": "90f4dfd81a52f55dc41a1f0f56c3d774e9c7305763597ea4df6fc698b0550712",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "add",
+          "args": [
+            {
+              "op": "square",
+              "args": [
+                {
+                  "op": "add",
+                  "args": [
+                    {
+                      "op": "sqrtabs",
+                      "args": [
+                        {
+                          "op": "mul",
+                          "args": [
+                            {
+                              "op": "const",
+                              "value": 0.25
+                            },
+                            {
+                              "op": "input",
+                              "value": "g"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "op": "input",
+                      "value": "g"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "sign",
+              "args": [
+                {
+                  "op": "input",
+                  "value": "v"
+                }
+              ]
+            },
+            {
+              "op": "const",
+              "value": 2.0
+            }
+          ]
+        }
+      },
+      "dev_q": null,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -4.179645069861374
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -6.35847012076397
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_017",
+      "sha256": "01b532df5c6e24fc81d29c10fbd965ae1abb6774f9957db18da157b80d8505cc",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "mul",
+          "args": [
+            {
+              "op": "div_abs",
+              "args": [
+                {
+                  "op": "input",
+                  "value": "v"
+                },
+                {
+                  "op": "input",
+                  "value": "g"
+                }
+              ]
+            },
+            {
+              "op": "input",
+              "value": "v_new"
+            }
+          ]
+        }
+      },
+      "dev_q": 2.7755575615628914e-17,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 1.1102230246251565e-16
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_018",
+      "sha256": "eb80e3608e160567f9f61318d022ec6e77d959e2074d240607d949cace895d4a",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "neg",
+          "args": [
+            {
+              "op": "abs",
+              "args": [
+                {
+                  "op": "div_abs",
+                  "args": [
+                    {
+                      "op": "mul",
+                      "args": [
+                        {
+                          "op": "input",
+                          "value": "v_new"
+                        },
+                        {
+                          "op": "input",
+                          "value": "v_new"
+                        }
+                      ]
+                    },
+                    {
+                      "op": "sign",
+                      "args": [
+                        {
+                          "op": "input",
+                          "value": "v"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "dev_q": 2.7755575615628914e-17,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 1.1102230246251565e-16
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_019",
+      "sha256": "26844cab4c7b7c232c8835bb154213ee575b9a4c256c0c9382e3a33ee58b3aa3",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "square",
+          "args": [
+            {
+              "op": "div_abs",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.01
+                },
+                {
+                  "op": "input",
+                  "value": "v"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "dev_q": null,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "failure",
+          "q": null
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_020",
+      "sha256": "74285a73b6062559a96d5e554032888d30ada6b47ab08bcbbe879917792df6a0",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "mul",
+          "args": [
+            {
+              "op": "sqrtabs",
+              "args": [
+                {
+                  "op": "input",
+                  "value": "m_new"
+                }
+              ]
+            },
+            {
+              "op": "input",
+              "value": "v_new"
+            }
+          ]
+        }
+      },
+      "dev_q": 2.7755575615628914e-17,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": 0.0
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": 1.1102230246251565e-16
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_021",
+      "sha256": "ea9063d72afa507dd02aff37528608c02f55c212662a8a3591b90b05a29b98ab",
+      "program": {
+        "m_next": {
+          "op": "input",
+          "value": "m"
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "div_abs",
+          "args": [
+            {
+              "op": "const",
+              "value": 0.25
+            },
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "input",
+                  "value": "p"
+                },
+                {
+                  "op": "input",
+                  "value": "v"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "dev_q": null,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "failure",
+          "q": null
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_022",
+      "sha256": "ca83041cb31b8c038a4d18c034a0ae3ceb97cadd9d1a1c4e4eea7f3d50d92be2",
+      "program": {
+        "m_next": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.99
+                },
+                {
+                  "op": "input",
+                  "value": "m"
+                }
+              ]
+            },
+            {
+              "op": "const",
+              "value": 0.009000000000000001
+            }
+          ]
+        },
+        "v_next": {
+          "op": "input",
+          "value": "v"
+        },
+        "direction": {
+          "op": "add",
+          "args": [
+            {
+              "op": "sign",
+              "args": [
+                {
+                  "op": "mul",
+                  "args": [
+                    {
+                      "op": "sqrtabs",
+                      "args": [
+                        {
+                          "op": "input",
+                          "value": "g"
+                        }
+                      ]
+                    },
+                    {
+                      "op": "add",
+                      "args": [
+                        {
+                          "op": "input",
+                          "value": "m"
+                        },
+                        {
+                          "op": "input",
+                          "value": "p"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "square",
+              "args": [
+                {
+                  "op": "square",
+                  "args": [
+                    {
+                      "op": "input",
+                      "value": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "input",
+              "value": "m_new"
+            }
+          ]
+        }
+      },
+      "dev_q": -0.3564165667929211,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -1.0104450242893033
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -0.05956474998157946
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -0.09495684600653331
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -0.2606996468942684
+        }
+      ],
+      "is_generated": true
+    },
+    {
+      "label": "synth_023",
+      "sha256": "dfc56e6e90007825e6df02682b5759b39638b0b7f5ffb4524db371a49e1a33d8",
+      "program": {
+        "m_next": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.01
+                },
+                {
+                  "op": "input",
+                  "value": "g"
+                }
+              ]
+            },
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.99
+                },
+                {
+                  "op": "input",
+                  "value": "m"
+                }
+              ]
+            }
+          ]
+        },
+        "v_next": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "square",
+                  "args": [
+                    {
+                      "op": "input",
+                      "value": "g"
+                    }
+                  ]
+                },
+                {
+                  "op": "const",
+                  "value": 0.01
+                }
+              ]
+            },
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "const",
+                  "value": 0.99
+                },
+                {
+                  "op": "input",
+                  "value": "v"
+                }
+              ]
+            }
+          ]
+        },
+        "direction": {
+          "op": "add",
+          "args": [
+            {
+              "op": "square",
+              "args": [
+                {
+                  "op": "add",
+                  "args": [
+                    {
+                      "op": "input",
+                      "value": "g"
+                    },
+                    {
+                      "op": "input",
+                      "value": "m_new"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "sign",
+              "args": [
+                {
+                  "op": "input",
+                  "value": "v"
+                }
+              ]
+            },
+            {
+              "op": "const",
+              "value": 2.0
+            }
+          ]
+        }
+      },
+      "dev_q": null,
+      "dev_trials": [
+        {
+          "family": "quadratic",
+          "seed": 1101,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "quadratic",
+          "seed": 1102,
+          "status": "failure",
+          "q": null
+        },
+        {
+          "family": "logistic",
+          "seed": 1101,
+          "status": "ok",
+          "q": -7.884577123328553
+        },
+        {
+          "family": "logistic",
+          "seed": 1102,
+          "status": "ok",
+          "q": -11.630471275040023
+        }
+      ],
+      "is_generated": true
+    }
+  ]
+}

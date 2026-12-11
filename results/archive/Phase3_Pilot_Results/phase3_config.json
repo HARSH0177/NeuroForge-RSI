@@ -1,0 +1,22 @@
+{
+  "task": "synthetic_delayed_cue_with_distractor",
+  "time_steps": 16,
+  "cue_step": 1,
+  "distractor_step": 7,
+  "train_examples_per_epoch": 512,
+  "test_examples": 384,
+  "epochs": 25,
+  "learning_rate": 0.05,
+  "model_seeds": [
+    0,
+    1
+  ],
+  "graph_files": [
+    "selected_edges.csv",
+    "rewired_00_edges.csv",
+    "rewired_01_edges.csv",
+    "rewired_02_edges.csv"
+  ],
+  "device": "cpu",
+  "num_threads": 4
+}

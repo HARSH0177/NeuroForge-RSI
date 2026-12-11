@@ -1,0 +1,2800 @@
+{
+  "stage": "complete",
+  "editor_candidates": [
+    {
+      "id": "A00",
+      "arm": "adaptive",
+      "generation": 1,
+      "code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "any"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "search"
+        ]
+      ],
+      "hash": "ed59ebf906d491f9cbd6d23687cb238f80237948a72c04349146450c186ff0a3",
+      "parent": "fixed",
+      "parent_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+      "edit": "SELF_EDIT:any->search",
+      "self_edit_mode": "any",
+      "operator_work": 15
+    },
+    {
+      "id": "R00",
+      "arm": "random",
+      "generation": 1,
+      "code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "moment"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "hash": "c1b561763a340f2ac4d9a570ea8fdbb4bb39e0879c00f365579397b1ccb4935f",
+      "parent": "fixed",
+      "parent_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+      "edit": "FAMILY:any->moment",
+      "self_edit_mode": "any",
+      "operator_work": 15
+    },
+    {
+      "id": "A01",
+      "arm": "adaptive",
+      "generation": 2,
+      "code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "any"
+        ],
+        [
+          "FILTER",
+          "shortest"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "search"
+        ]
+      ],
+      "hash": "52bf2fe079d2af4802667afb484dbb9de9287f91e4ac8c767e63984e68a2fe90",
+      "parent": "A00",
+      "parent_hash": "ed59ebf906d491f9cbd6d23687cb238f80237948a72c04349146450c186ff0a3",
+      "edit": "ADD_FILTER:shortest",
+      "self_edit_mode": "search",
+      "operator_work": 13
+    },
+    {
+      "id": "R01",
+      "arm": "random",
+      "generation": 2,
+      "code": [
+        [
+          "PARENT",
+          "best"
+        ],
+        [
+          "FAMILY",
+          "moment"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "hash": "c272bc1dc95ddda88b0c4e8e1e8f2fbbcafa13de79741b94f67bcfabe5378895",
+      "parent": "R00",
+      "parent_hash": "c1b561763a340f2ac4d9a570ea8fdbb4bb39e0879c00f365579397b1ccb4935f",
+      "edit": "PARENT:uniform->best",
+      "self_edit_mode": "any",
+      "operator_work": 15
+    },
+    {
+      "id": "A02",
+      "arm": "adaptive",
+      "generation": 3,
+      "code": [
+        [
+          "PARENT",
+          "latest"
+        ],
+        [
+          "FAMILY",
+          "any"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "search"
+        ]
+      ],
+      "hash": "a489729d15988fe3e912ebb9dd5f9631a08925ed13b7318ea22a5cf079cdd110",
+      "parent": "A00",
+      "parent_hash": "ed59ebf906d491f9cbd6d23687cb238f80237948a72c04349146450c186ff0a3",
+      "edit": "PARENT:uniform->latest",
+      "self_edit_mode": "search",
+      "operator_work": 13
+    },
+    {
+      "id": "R02",
+      "arm": "random",
+      "generation": 3,
+      "code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "structural"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "hash": "1a628ebbd32e2d4acdc5235d9239e0c8f6d48914e12f00572071804788640c98",
+      "parent": "R00",
+      "parent_hash": "c1b561763a340f2ac4d9a570ea8fdbb4bb39e0879c00f365579397b1ccb4935f",
+      "edit": "FAMILY:moment->structural",
+      "self_edit_mode": "any",
+      "operator_work": 15
+    }
+  ],
+  "editor_results": {
+    "fixed": {
+      "editor_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+      "editor_code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "any"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.03519010330267891,
+      "gains": [
+        0.07038020660535782,
+        0.0
+      ],
+      "cases": [
+        {
+          "task": "dev_MaleCNS_Lion",
+          "editor_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.7355353696864817,
+          "best_q": 0.8059155762918395,
+          "gain_q": 0.07038020660535782,
+          "best_rule_hash": "d74be15136bdf15663c5a378e92c98536afe3e3bc8fb00cd9dcac988c5287b5e",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "d74be15136bdf15663c5a378e92c98536afe3e3bc8fb00cd9dcac988c5287b5e",
+              "edit": "delta_scale:two",
+              "family": "structural",
+              "q": 0.8059155762918395,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "d74be15136bdf15663c5a378e92c98536afe3e3bc8fb00cd9dcac988c5287b5e",
+              "child": "82c903623a0fb228e0488d7f9c3de7db77c2a5a8dfcb681f58760beae93d5687",
+              "edit": "lr:lr012->lr_large",
+              "family": "learning_rate",
+              "q": 0.3749220453546134,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "learning_rate"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "82c903623a0fb228e0488d7f9c3de7db77c2a5a8dfcb681f58760beae93d5687",
+              "child": "5919cf99a71c994a51897f36eb749d9419b9afc109e0b16b7c6846097ef800f0",
+              "edit": "decay:5->zero",
+              "family": "decay",
+              "q": 0.19948246080110876,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            }
+          ]
+        },
+        {
+          "task": "dev_MaleCNS_AdamW",
+          "editor_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5053511546078391,
+          "best_q": 0.5053511546078391,
+          "gain_q": 0.0,
+          "best_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "best_rule_origin": "start",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+              "edit": "memory_state:g",
+              "family": "structural",
+              "q": 0.40580980429487457,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "00f51e8eefea1ac5f327999b387eebee1f0282112d3117f6719e22cff7dab54d",
+              "edit": "lr:lr012->lr",
+              "family": "learning_rate",
+              "q": 0.19251188034910882,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "learning_rate"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+              "child": "7e9825c077149864f715cd89626137c50e45cbd8d60f1691dfedf629bf834f38",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.06990223104025262,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "static_adaptive": {
+      "editor_hash": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+      "editor_code": [
+        [
+          "PARENT",
+          "best"
+        ],
+        [
+          "FAMILY",
+          "balanced"
+        ],
+        [
+          "FILTER",
+          "rare_family"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.02196189759750955,
+      "gains": [
+        0.007336141556971043,
+        0.03658765363804806
+      ],
+      "cases": [
+        {
+          "task": "dev_MaleCNS_Lion",
+          "editor_hash": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "balanced"
+            ],
+            [
+              "FILTER",
+              "rare_family"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.7355353696864817,
+          "best_q": 0.7428715112434527,
+          "gain_q": 0.007336141556971043,
+          "best_rule_hash": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.7428715112434527,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+              "child": "c1e006a120cb83cfc0f902c24cecf92a1b2cc731a75bf2f77dbe3acf8bc23280",
+              "edit": "decay:5->wd_small",
+              "family": "decay",
+              "q": 0.7282521938593899,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+              "child": "d8bab08e42ce5d8e809bae41c1ea8b014ad06ff7060f199d3bce6ef10b32635f",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.3639453691098812,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ]
+        },
+        {
+          "task": "dev_MaleCNS_AdamW",
+          "editor_hash": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "balanced"
+            ],
+            [
+              "FILTER",
+              "rare_family"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5053511546078391,
+          "best_q": 0.5419388082458871,
+          "gain_q": 0.03658765363804806,
+          "best_rule_hash": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.42031383485563034,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "edit": "decay:20->wd_small",
+              "family": "decay",
+              "q": 0.5419388082458871,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "child": "4cbcdc07ec4024747369cc2d6b735c0b2ede27d20da6d1e23642434bf4b2aa8a",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.206125919502252,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "A00": {
+      "editor_hash": "ed59ebf906d491f9cbd6d23687cb238f80237948a72c04349146450c186ff0a3",
+      "editor_code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "any"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "search"
+        ]
+      ],
+      "score": 0.03519010330267891,
+      "gains": [
+        0.07038020660535782,
+        0.0
+      ],
+      "cases": [
+        {
+          "task": "dev_MaleCNS_Lion",
+          "editor_hash": "ed59ebf906d491f9cbd6d23687cb238f80237948a72c04349146450c186ff0a3",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "search"
+            ]
+          ],
+          "initial_q": 0.7355353696864817,
+          "best_q": 0.8059155762918395,
+          "gain_q": 0.07038020660535782,
+          "best_rule_hash": "d74be15136bdf15663c5a378e92c98536afe3e3bc8fb00cd9dcac988c5287b5e",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "d74be15136bdf15663c5a378e92c98536afe3e3bc8fb00cd9dcac988c5287b5e",
+              "edit": "delta_scale:two",
+              "family": "structural",
+              "q": 0.8059155762918395,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "d74be15136bdf15663c5a378e92c98536afe3e3bc8fb00cd9dcac988c5287b5e",
+              "child": "82c903623a0fb228e0488d7f9c3de7db77c2a5a8dfcb681f58760beae93d5687",
+              "edit": "lr:lr012->lr_large",
+              "family": "learning_rate",
+              "q": 0.3749220453546134,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "learning_rate"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "82c903623a0fb228e0488d7f9c3de7db77c2a5a8dfcb681f58760beae93d5687",
+              "child": "5919cf99a71c994a51897f36eb749d9419b9afc109e0b16b7c6846097ef800f0",
+              "edit": "decay:5->zero",
+              "family": "decay",
+              "q": 0.19948246080110876,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            }
+          ]
+        },
+        {
+          "task": "dev_MaleCNS_AdamW",
+          "editor_hash": "ed59ebf906d491f9cbd6d23687cb238f80237948a72c04349146450c186ff0a3",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "search"
+            ]
+          ],
+          "initial_q": 0.5053511546078391,
+          "best_q": 0.5053511546078391,
+          "gain_q": 0.0,
+          "best_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "best_rule_origin": "start",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+              "edit": "memory_state:g",
+              "family": "structural",
+              "q": 0.40580980429487457,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "00f51e8eefea1ac5f327999b387eebee1f0282112d3117f6719e22cff7dab54d",
+              "edit": "lr:lr012->lr",
+              "family": "learning_rate",
+              "q": 0.19251188034910882,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "learning_rate"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+              "child": "7e9825c077149864f715cd89626137c50e45cbd8d60f1691dfedf629bf834f38",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.06990223104025262,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "R00": {
+      "editor_hash": "c1b561763a340f2ac4d9a570ea8fdbb4bb39e0879c00f365579397b1ccb4935f",
+      "editor_code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "moment"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.0036680707784855215,
+      "gains": [
+        0.007336141556971043,
+        0.0
+      ],
+      "cases": [
+        {
+          "task": "dev_MaleCNS_Lion",
+          "editor_hash": "c1b561763a340f2ac4d9a570ea8fdbb4bb39e0879c00f365579397b1ccb4935f",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "moment"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.7355353696864817,
+          "best_q": 0.7428715112434527,
+          "gain_q": 0.007336141556971043,
+          "best_rule_hash": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.7428715112434527,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+              "child": "9f02207afee19fb2ad2fa4d8b4b1ceb3bce11fb0f1ea76a6a397909afbfb5e46",
+              "edit": "beta:b95->b99",
+              "family": "moment",
+              "q": 0.6512587606620109,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "9f02207afee19fb2ad2fa4d8b4b1ceb3bce11fb0f1ea76a6a397909afbfb5e46",
+              "child": "1812d63a84437cd2092339878e430fcea8b9ec1f1ca383c9fa4e5d5c0056c0c5",
+              "edit": "beta:b99->b95",
+              "family": "moment",
+              "q": 0.6407874235259956,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            }
+          ]
+        },
+        {
+          "task": "dev_MaleCNS_AdamW",
+          "editor_hash": "c1b561763a340f2ac4d9a570ea8fdbb4bb39e0879c00f365579397b1ccb4935f",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "moment"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5053511546078391,
+          "best_q": 0.5053511546078391,
+          "gain_q": 0.0,
+          "best_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "best_rule_origin": "start",
+          "generated_rules": 2,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.42031383485563034,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+              "edit": "beta:b2->b99",
+              "family": "moment",
+              "q": 0.4672823487593557,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "1b2f50cccc6c0f727169d30a07fcc2ec7eee35d21ef6ff3f6e07b2ff1a2e6639",
+                    "edit": "beta:b1->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "duplicate",
+                    "hash": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+                    "edit": "beta:b1->b95"
+                  }
+                ],
+                "attempts": 3,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 2,
+              "status": "no_viable_candidate",
+              "parent": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "details": {
+                "rejections": [
+                  {
+                    "reason": "duplicate",
+                    "hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+                    "edit": "beta:b95->b1"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "6d78a4122e8d471aa3d602ebbfbd6e20a6667a0e618b020bc083e46266f52ed5",
+                    "edit": "beta:b2->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "9169bfaf067098cb01bcdeffa96972729477f323b9c77c8b1d2edffb05de8262",
+                    "edit": "beta:b2->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "1b2f50cccc6c0f727169d30a07fcc2ec7eee35d21ef6ff3f6e07b2ff1a2e6639",
+                    "edit": "beta:b95->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 4
+              }
+            }
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "A01": {
+      "editor_hash": "52bf2fe079d2af4802667afb484dbb9de9287f91e4ac8c767e63984e68a2fe90",
+      "editor_code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "any"
+        ],
+        [
+          "FILTER",
+          "shortest"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "search"
+        ]
+      ],
+      "score": 0.0,
+      "gains": [
+        0.0,
+        0.0
+      ],
+      "cases": [
+        {
+          "task": "dev_MaleCNS_Lion",
+          "editor_hash": "52bf2fe079d2af4802667afb484dbb9de9287f91e4ac8c767e63984e68a2fe90",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "FILTER",
+              "shortest"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "search"
+            ]
+          ],
+          "initial_q": 0.7355353696864817,
+          "best_q": 0.7355353696864817,
+          "gain_q": 0.0,
+          "best_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "best_rule_origin": "start",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+              "edit": "memory_state:g",
+              "family": "structural",
+              "q": 0.20211017476621185,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+              "child": "67cd1abcccb09ff0b21931f8267cc454ddc4d03ef449fe0c4a83742687b1a202",
+              "edit": "lr:lr012->lr_large",
+              "family": "learning_rate",
+              "q": 0.4751448840875657,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "learning_rate"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "67cd1abcccb09ff0b21931f8267cc454ddc4d03ef449fe0c4a83742687b1a202",
+              "child": "d73ab9c6f84142dfe556a9a61a9c37da19d10e08490ad9a16922e358aafd99eb",
+              "edit": "decay:5->zero",
+              "family": "decay",
+              "q": 0.4819854429682844,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            }
+          ]
+        },
+        {
+          "task": "dev_MaleCNS_AdamW",
+          "editor_hash": "52bf2fe079d2af4802667afb484dbb9de9287f91e4ac8c767e63984e68a2fe90",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "FILTER",
+              "shortest"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "search"
+            ]
+          ],
+          "initial_q": 0.5053511546078391,
+          "best_q": 0.5053511546078391,
+          "gain_q": 0.0,
+          "best_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "best_rule_origin": "start",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+              "edit": "memory_state:g",
+              "family": "structural",
+              "q": 0.40580980429487457,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "00f51e8eefea1ac5f327999b387eebee1f0282112d3117f6719e22cff7dab54d",
+              "edit": "lr:lr012->lr",
+              "family": "learning_rate",
+              "q": 0.19251188034910882,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "learning_rate"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+              "child": "7e9825c077149864f715cd89626137c50e45cbd8d60f1691dfedf629bf834f38",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.06990223104025262,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "R01": {
+      "editor_hash": "c272bc1dc95ddda88b0c4e8e1e8f2fbbcafa13de79741b94f67bcfabe5378895",
+      "editor_code": [
+        [
+          "PARENT",
+          "best"
+        ],
+        [
+          "FAMILY",
+          "moment"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.0036680707784855215,
+      "gains": [
+        0.007336141556971043,
+        0.0
+      ],
+      "cases": [
+        {
+          "task": "dev_MaleCNS_Lion",
+          "editor_hash": "c272bc1dc95ddda88b0c4e8e1e8f2fbbcafa13de79741b94f67bcfabe5378895",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "moment"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.7355353696864817,
+          "best_q": 0.7428715112434527,
+          "gain_q": 0.007336141556971043,
+          "best_rule_hash": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.7428715112434527,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+              "child": "43e071bd68df1eaddaa727574c5aedfd8d0778173fa359994f768a43e252f398",
+              "edit": "beta:b99->b1",
+              "family": "moment",
+              "q": 0.45281870993649254,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+              "child": "1812d63a84437cd2092339878e430fcea8b9ec1f1ca383c9fa4e5d5c0056c0c5",
+              "edit": "beta:b99->b95",
+              "family": "moment",
+              "q": 0.6407874235259956,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            }
+          ]
+        },
+        {
+          "task": "dev_MaleCNS_AdamW",
+          "editor_hash": "c272bc1dc95ddda88b0c4e8e1e8f2fbbcafa13de79741b94f67bcfabe5378895",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "moment"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5053511546078391,
+          "best_q": 0.5053511546078391,
+          "gain_q": 0.0,
+          "best_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "best_rule_origin": "start",
+          "generated_rules": 2,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.42031383485563034,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+              "edit": "beta:b2->b99",
+              "family": "moment",
+              "q": 0.4672823487593557,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "2d0b5c6f995f494e1beafc544f88f87fd046bd9c4cd7e7d5f97980a3b0f31bd6",
+                    "edit": "beta:b2->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "1b2f50cccc6c0f727169d30a07fcc2ec7eee35d21ef6ff3f6e07b2ff1a2e6639",
+                    "edit": "beta:b1->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 3,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 2,
+              "status": "no_viable_candidate",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "details": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "2d0b5c6f995f494e1beafc544f88f87fd046bd9c4cd7e7d5f97980a3b0f31bd6",
+                    "edit": "beta:b2->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "1b2f50cccc6c0f727169d30a07fcc2ec7eee35d21ef6ff3f6e07b2ff1a2e6639",
+                    "edit": "beta:b1->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "duplicate",
+                    "hash": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+                    "edit": "beta:b1->b95"
+                  },
+                  {
+                    "reason": "duplicate",
+                    "hash": "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+                    "edit": "beta:b2->b99"
+                  }
+                ],
+                "attempts": 4
+              }
+            }
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "A02": {
+      "editor_hash": "a489729d15988fe3e912ebb9dd5f9631a08925ed13b7318ea22a5cf079cdd110",
+      "editor_code": [
+        [
+          "PARENT",
+          "latest"
+        ],
+        [
+          "FAMILY",
+          "any"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "search"
+        ]
+      ],
+      "score": 0.01885829940783046,
+      "gains": [
+        0.0,
+        0.03771659881566092
+      ],
+      "cases": [
+        {
+          "task": "dev_MaleCNS_Lion",
+          "editor_hash": "a489729d15988fe3e912ebb9dd5f9631a08925ed13b7318ea22a5cf079cdd110",
+          "editor_code": [
+            [
+              "PARENT",
+              "latest"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "search"
+            ]
+          ],
+          "initial_q": 0.7355353696864817,
+          "best_q": 0.7355353696864817,
+          "gain_q": 0.0,
+          "best_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "best_rule_origin": "start",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+              "edit": "memory_state:g",
+              "family": "structural",
+              "q": 0.20211017476621185,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+              "child": "9022cd58dd784927afd0d7862842b917c0c504684ebdf00c5db1de4feaf5f12e",
+              "edit": "softsign:4:eps4",
+              "family": "structural",
+              "q": 0.04088582696868848,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "9022cd58dd784927afd0d7862842b917c0c504684ebdf00c5db1de4feaf5f12e",
+              "child": "c7ce611639587b6b758fdac4cd56bf27b55a7933b1f5601da15a4d546aaf1e08",
+              "edit": "decay:7->zero",
+              "family": "decay",
+              "q": 0.10768885456284694,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            }
+          ]
+        },
+        {
+          "task": "dev_MaleCNS_AdamW",
+          "editor_hash": "a489729d15988fe3e912ebb9dd5f9631a08925ed13b7318ea22a5cf079cdd110",
+          "editor_code": [
+            [
+              "PARENT",
+              "latest"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "search"
+            ]
+          ],
+          "initial_q": 0.5053511546078391,
+          "best_q": 0.5430677534235,
+          "gain_q": 0.03771659881566092,
+          "best_rule_hash": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+              "edit": "decay:20->zero",
+              "family": "decay",
+              "q": 0.5430677534235,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "2d0b5c6f995f494e1beafc544f88f87fd046bd9c4cd7e7d5f97980a3b0f31bd6",
+                    "edit": "beta:b2->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 2,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+              "child": "7a0f60a963def04331c45e5f1ede7fc0ba6a71094ac7afb12253dda16ddbaddf",
+              "edit": "restore_sign:20",
+              "family": "structural",
+              "q": -0.000609709908919287,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "0a9498b0396f4386922c50fcad0032db1a82d462e31f767b1201a6a74e4e6758",
+                    "edit": "lr:lr012->lr_large",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 2,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "7a0f60a963def04331c45e5f1ede7fc0ba6a71094ac7afb12253dda16ddbaddf",
+              "child": "4903a8ed1c2978e621540327bfb362fc575761bb1b91acdc4d0d344130c2803a",
+              "edit": "lr:lr012->lr",
+              "family": "learning_rate",
+              "q": -0.0011648555740166877,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "7575f3a280d3c1853f4812b0196c527c4543114a6afc43886b5aeef5ecd240f2",
+                    "edit": "delta_scale:two",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 2,
+                "chosen_family": "learning_rate"
+              }
+            }
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "R02": {
+      "editor_hash": "1a628ebbd32e2d4acdc5235d9239e0c8f6d48914e12f00572071804788640c98",
+      "editor_code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "structural"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.0,
+      "gains": [
+        0.0,
+        0.0
+      ],
+      "cases": [
+        {
+          "task": "dev_MaleCNS_Lion",
+          "editor_hash": "1a628ebbd32e2d4acdc5235d9239e0c8f6d48914e12f00572071804788640c98",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "structural"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.7355353696864817,
+          "best_q": 0.7355353696864817,
+          "gain_q": 0.0,
+          "best_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "best_rule_origin": "start",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "4f8f49ec57fb548ae2d08656334ee63cc10d1376051158561a349deacc1b4bfc",
+              "edit": "softsign:4:eps4",
+              "family": "structural",
+              "q": 0.5280556599116135,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "4f8f49ec57fb548ae2d08656334ee63cc10d1376051158561a349deacc1b4bfc",
+              "child": "8ff982f096cb02509a261c28292da9addd01e8bf83686dfd31bcba55e7fc36b1",
+              "edit": "delta_scale:two",
+              "family": "structural",
+              "q": 0.699860084767044,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "8ff982f096cb02509a261c28292da9addd01e8bf83686dfd31bcba55e7fc36b1",
+              "child": "50a0f5a80ce157178c698085eda92a3aeecc5c9ee1360e29e88dfcf31415535f",
+              "edit": "memory_state:m",
+              "family": "structural",
+              "q": 0.00025079095278535135,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ]
+        },
+        {
+          "task": "dev_MaleCNS_AdamW",
+          "editor_hash": "1a628ebbd32e2d4acdc5235d9239e0c8f6d48914e12f00572071804788640c98",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "structural"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5053511546078391,
+          "best_q": 0.5053511546078391,
+          "gain_q": 0.0,
+          "best_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "best_rule_origin": "start",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "f1ff70a1b620a640604e6d41c02ceefb0f10fd42026ff853907b1bbe9746f2c5",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.19251188034910882,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+              "edit": "memory_state:g",
+              "family": "structural",
+              "q": 0.40580980429487457,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "931461ab0bccae96931e342a3fea62c0ec8b0a36c5d197632cfa6b90662cabba",
+                    "edit": "delta_scale:two",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "duplicate",
+                    "hash": "f1ff70a1b620a640604e6d41c02ceefb0f10fd42026ff853907b1bbe9746f2c5",
+                    "edit": "delta_scale:half"
+                  }
+                ],
+                "attempts": 3,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "f1ff70a1b620a640604e6d41c02ceefb0f10fd42026ff853907b1bbe9746f2c5",
+              "child": "4cbcdc07ec4024747369cc2d6b735c0b2ede27d20da6d1e23642434bf4b2aa8a",
+              "edit": "decay:20->wd_small",
+              "family": "decay",
+              "q": 0.206125919502252,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            }
+          ]
+        }
+      ],
+      "case_count": 2
+    }
+  },
+  "meta_attempts": [],
+  "finalists": {
+    "fixed": "fixed",
+    "static_adaptive": "static_adaptive",
+    "adaptive": "A00",
+    "random": "R01"
+  },
+  "transfer_results": {
+    "fixed": {
+      "editor_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+      "editor_code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "any"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.06553188820211346,
+      "gains": [
+        0.10812188409688017,
+        0.03660145950055882,
+        0.05187232100890138
+      ],
+      "cases": [
+        {
+          "task": "held_MaleCNS_Lion024",
+          "editor_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5992655416158984,
+          "best_q": 0.7073874257127786,
+          "gain_q": 0.10812188409688017,
+          "best_rule_hash": "38f72bb45cbdab642ac1b01cb85385969822032d6b26864f8bfa17e17766354f",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "009efa589128e9e20ac58259f26ac4f4f5d5ba4b02ddef784d21ef3172836735",
+              "edit": "decay:5->zero",
+              "family": "decay",
+              "q": 0.6541404316440447,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "009efa589128e9e20ac58259f26ac4f4f5d5ba4b02ddef784d21ef3172836735",
+              "child": "3ef58e0790129cab3cbe7c8f411a48a319da31ca41a9bebee78689a3332b2746",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.6620434342884605,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "009efa589128e9e20ac58259f26ac4f4f5d5ba4b02ddef784d21ef3172836735",
+              "child": "38f72bb45cbdab642ac1b01cb85385969822032d6b26864f8bfa17e17766354f",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.7073874257127786,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            }
+          ]
+        },
+        {
+          "task": "held_rewired_AdamW",
+          "editor_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5254533566071112,
+          "best_q": 0.56205481610767,
+          "gain_q": 0.03660145950055882,
+          "best_rule_hash": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+              "edit": "memory_state:g",
+              "family": "structural",
+              "q": 0.26352706403253656,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "edit": "decay:20->wd_small",
+              "family": "decay",
+              "q": 0.56205481610767,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+              "child": "fb4f864c681a51673b2f54ab3ab31233ef45dbe048a7d2f55e4c1b8c467dcd52",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.11784707432955288,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "0e87716a9e3e58427bf14f07df431d1fc09d2f88d8464781b36ebe0183a58c48",
+                    "edit": "beta:b1->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 2,
+                "chosen_family": "moment"
+              }
+            }
+          ]
+        },
+        {
+          "task": "held_rewired1_Lion024",
+          "editor_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.7439922373634629,
+          "best_q": 0.7958645583723643,
+          "gain_q": 0.05187232100890138,
+          "best_rule_hash": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.7958645583723643,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "de338380da2a51d3502e9071c933d5b9beb704e07da4fb8782947089d6570073",
+              "edit": "delta_scale:two",
+              "family": "structural",
+              "q": 0.7073508592452533,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "duplicate",
+                    "hash": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+                    "edit": "beta:b1->b95"
+                  }
+                ],
+                "attempts": 2,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "de338380da2a51d3502e9071c933d5b9beb704e07da4fb8782947089d6570073",
+              "child": "228b6f004911fb81c63502955ed05931178fbf3e9adffea0561f23d269f0c422",
+              "edit": "decay:5->wd_small",
+              "family": "decay",
+              "q": 0.7918988664100546,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            }
+          ]
+        }
+      ],
+      "case_count": 3
+    },
+    "static_adaptive": {
+      "editor_hash": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+      "editor_code": [
+        [
+          "PARENT",
+          "best"
+        ],
+        [
+          "FAMILY",
+          "balanced"
+        ],
+        [
+          "FILTER",
+          "rare_family"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.08367172456221617,
+      "gains": [
+        0.1625413931771883,
+        0.03660145950055882,
+        0.05187232100890138
+      ],
+      "cases": [
+        {
+          "task": "held_MaleCNS_Lion024",
+          "editor_hash": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "balanced"
+            ],
+            [
+              "FILTER",
+              "rare_family"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5992655416158984,
+          "best_q": 0.7618069347930867,
+          "gain_q": 0.1625413931771883,
+          "best_rule_hash": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.7618069347930867,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+              "child": "c8f6fb958ebdc50952ff1ae95e047fa75a627bd33af646b60eebc24995bbcade",
+              "edit": "decay:5->wd_small",
+              "family": "decay",
+              "q": 0.718553926464786,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+              "child": "8e01b490dabe0e4e422f970fda29c6b0b5abda776b97bf683f1e95241985acaa",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.6757586273442467,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ]
+        },
+        {
+          "task": "held_rewired_AdamW",
+          "editor_hash": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "balanced"
+            ],
+            [
+              "FILTER",
+              "rare_family"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5254533566071112,
+          "best_q": 0.56205481610767,
+          "gain_q": 0.03660145950055882,
+          "best_rule_hash": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.3885138982979237,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "edit": "decay:20->wd_small",
+              "family": "decay",
+              "q": 0.56205481610767,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "child": "4cbcdc07ec4024747369cc2d6b735c0b2ede27d20da6d1e23642434bf4b2aa8a",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.31638940725795694,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ]
+        },
+        {
+          "task": "held_rewired1_Lion024",
+          "editor_hash": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "balanced"
+            ],
+            [
+              "FILTER",
+              "rare_family"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.7439922373634629,
+          "best_q": 0.7958645583723643,
+          "gain_q": 0.05187232100890138,
+          "best_rule_hash": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.7958645583723643,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+              "child": "c8f6fb958ebdc50952ff1ae95e047fa75a627bd33af646b60eebc24995bbcade",
+              "edit": "decay:5->wd_small",
+              "family": "decay",
+              "q": 0.62463949825255,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+              "child": "8e01b490dabe0e4e422f970fda29c6b0b5abda776b97bf683f1e95241985acaa",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.7132546865700958,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ]
+        }
+      ],
+      "case_count": 3
+    },
+    "adaptive": {
+      "editor_hash": "ed59ebf906d491f9cbd6d23687cb238f80237948a72c04349146450c186ff0a3",
+      "editor_code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "any"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "search"
+        ]
+      ],
+      "score": 0.06553188820211346,
+      "gains": [
+        0.10812188409688017,
+        0.03660145950055882,
+        0.05187232100890138
+      ],
+      "cases": [
+        {
+          "task": "held_MaleCNS_Lion024",
+          "editor_hash": "ed59ebf906d491f9cbd6d23687cb238f80237948a72c04349146450c186ff0a3",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "search"
+            ]
+          ],
+          "initial_q": 0.5992655416158984,
+          "best_q": 0.7073874257127786,
+          "gain_q": 0.10812188409688017,
+          "best_rule_hash": "38f72bb45cbdab642ac1b01cb85385969822032d6b26864f8bfa17e17766354f",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "009efa589128e9e20ac58259f26ac4f4f5d5ba4b02ddef784d21ef3172836735",
+              "edit": "decay:5->zero",
+              "family": "decay",
+              "q": 0.6541404316440447,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "009efa589128e9e20ac58259f26ac4f4f5d5ba4b02ddef784d21ef3172836735",
+              "child": "3ef58e0790129cab3cbe7c8f411a48a319da31ca41a9bebee78689a3332b2746",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.6620434342884605,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "009efa589128e9e20ac58259f26ac4f4f5d5ba4b02ddef784d21ef3172836735",
+              "child": "38f72bb45cbdab642ac1b01cb85385969822032d6b26864f8bfa17e17766354f",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.7073874257127786,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            }
+          ]
+        },
+        {
+          "task": "held_rewired_AdamW",
+          "editor_hash": "ed59ebf906d491f9cbd6d23687cb238f80237948a72c04349146450c186ff0a3",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "search"
+            ]
+          ],
+          "initial_q": 0.5254533566071112,
+          "best_q": 0.56205481610767,
+          "gain_q": 0.03660145950055882,
+          "best_rule_hash": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+              "edit": "memory_state:g",
+              "family": "structural",
+              "q": 0.26352706403253656,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "edit": "decay:20->wd_small",
+              "family": "decay",
+              "q": 0.56205481610767,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+              "child": "fb4f864c681a51673b2f54ab3ab31233ef45dbe048a7d2f55e4c1b8c467dcd52",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.11784707432955288,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "0e87716a9e3e58427bf14f07df431d1fc09d2f88d8464781b36ebe0183a58c48",
+                    "edit": "beta:b1->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 2,
+                "chosen_family": "moment"
+              }
+            }
+          ]
+        },
+        {
+          "task": "held_rewired1_Lion024",
+          "editor_hash": "ed59ebf906d491f9cbd6d23687cb238f80237948a72c04349146450c186ff0a3",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "search"
+            ]
+          ],
+          "initial_q": 0.7439922373634629,
+          "best_q": 0.7958645583723643,
+          "gain_q": 0.05187232100890138,
+          "best_rule_hash": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.7958645583723643,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "de338380da2a51d3502e9071c933d5b9beb704e07da4fb8782947089d6570073",
+              "edit": "delta_scale:two",
+              "family": "structural",
+              "q": 0.7073508592452533,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "duplicate",
+                    "hash": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+                    "edit": "beta:b1->b95"
+                  }
+                ],
+                "attempts": 2,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "de338380da2a51d3502e9071c933d5b9beb704e07da4fb8782947089d6570073",
+              "child": "228b6f004911fb81c63502955ed05931178fbf3e9adffea0561f23d269f0c422",
+              "edit": "decay:5->wd_small",
+              "family": "decay",
+              "q": 0.7918988664100546,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            }
+          ]
+        }
+      ],
+      "case_count": 3
+    },
+    "random": {
+      "editor_hash": "c272bc1dc95ddda88b0c4e8e1e8f2fbbcafa13de79741b94f67bcfabe5378895",
+      "editor_code": [
+        [
+          "PARENT",
+          "best"
+        ],
+        [
+          "FAMILY",
+          "moment"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.04661967109489743,
+      "gains": [
+        0.1398590132846923,
+        0.0,
+        0.0
+      ],
+      "cases": [
+        {
+          "task": "held_MaleCNS_Lion024",
+          "editor_hash": "c272bc1dc95ddda88b0c4e8e1e8f2fbbcafa13de79741b94f67bcfabe5378895",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "moment"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5992655416158984,
+          "best_q": 0.7391245549005907,
+          "gain_q": 0.1398590132846923,
+          "best_rule_hash": "6863ef6b2019e6620269b683f5aef9f8c273501d804fc9dea46d2e5e37d8110b",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "6463e5bb8b9e8340026ac390a82211b373a61d9e43b1cb9feeeb1720fb236347",
+              "edit": "beta:b99->b95",
+              "family": "moment",
+              "q": 0.6903105458919023,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "6463e5bb8b9e8340026ac390a82211b373a61d9e43b1cb9feeeb1720fb236347",
+              "child": "6863ef6b2019e6620269b683f5aef9f8c273501d804fc9dea46d2e5e37d8110b",
+              "edit": "beta:b95->b1",
+              "family": "moment",
+              "q": 0.7391245549005907,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "6863ef6b2019e6620269b683f5aef9f8c273501d804fc9dea46d2e5e37d8110b",
+              "child": "5306bf058e0abfc6afd9a2c2ce395803042cfab966539e655ba04ccf02fcea5c",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.6692040516507882,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            }
+          ]
+        },
+        {
+          "task": "held_rewired_AdamW",
+          "editor_hash": "c272bc1dc95ddda88b0c4e8e1e8f2fbbcafa13de79741b94f67bcfabe5378895",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "moment"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5254533566071112,
+          "best_q": 0.5254533566071112,
+          "gain_q": 0.0,
+          "best_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "best_rule_origin": "start",
+          "generated_rules": 2,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+              "edit": "beta:b2->b99",
+              "family": "moment",
+              "q": 0.525053738794458,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "1b2f50cccc6c0f727169d30a07fcc2ec7eee35d21ef6ff3f6e07b2ff1a2e6639",
+                    "edit": "beta:b1->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "2d0b5c6f995f494e1beafc544f88f87fd046bd9c4cd7e7d5f97980a3b0f31bd6",
+                    "edit": "beta:b2->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 3,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.3885138982979237,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "2d0b5c6f995f494e1beafc544f88f87fd046bd9c4cd7e7d5f97980a3b0f31bd6",
+                    "edit": "beta:b2->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "1b2f50cccc6c0f727169d30a07fcc2ec7eee35d21ef6ff3f6e07b2ff1a2e6639",
+                    "edit": "beta:b1->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "duplicate",
+                    "hash": "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+                    "edit": "beta:b2->b99"
+                  }
+                ],
+                "attempts": 4,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 2,
+              "status": "no_viable_candidate",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "details": {
+                "rejections": [
+                  {
+                    "reason": "duplicate",
+                    "hash": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+                    "edit": "beta:b1->b95"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "1b2f50cccc6c0f727169d30a07fcc2ec7eee35d21ef6ff3f6e07b2ff1a2e6639",
+                    "edit": "beta:b1->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "duplicate",
+                    "hash": "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+                    "edit": "beta:b2->b99"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "2d0b5c6f995f494e1beafc544f88f87fd046bd9c4cd7e7d5f97980a3b0f31bd6",
+                    "edit": "beta:b2->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 4
+              }
+            }
+          ]
+        },
+        {
+          "task": "held_rewired1_Lion024",
+          "editor_hash": "c272bc1dc95ddda88b0c4e8e1e8f2fbbcafa13de79741b94f67bcfabe5378895",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "moment"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.7439922373634629,
+          "best_q": 0.7439922373634629,
+          "gain_q": 0.0,
+          "best_rule_hash": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+          "best_rule_origin": "start",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "6463e5bb8b9e8340026ac390a82211b373a61d9e43b1cb9feeeb1720fb236347",
+              "edit": "beta:b99->b95",
+              "family": "moment",
+              "q": 0.6799734366242027,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "6863ef6b2019e6620269b683f5aef9f8c273501d804fc9dea46d2e5e37d8110b",
+              "edit": "beta:b99->b1",
+              "family": "moment",
+              "q": 0.38853096981537927,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "32d70970a5cb62ac81170980e349bc0c57622df6896d0e0c02c268a4458f3fb9",
+              "edit": "beta:b1->b99",
+              "family": "moment",
+              "q": -0.028251134184666515,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            }
+          ]
+        }
+      ],
+      "case_count": 3
+    }
+  }
+}

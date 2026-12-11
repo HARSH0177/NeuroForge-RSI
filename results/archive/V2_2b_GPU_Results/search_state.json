@@ -1,0 +1,2328 @@
+{
+  "stage": "complete",
+  "history": [
+    {
+      "id": "E00",
+      "name": "evolution 00",
+      "origin": "evolution",
+      "parent": "Lion_lr0.012",
+      "parent_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "abs",
+            "r3"
+          ],
+          [
+            "r5",
+            "add",
+            "r4",
+            "eps4"
+          ],
+          [
+            "r6",
+            "div",
+            "r3",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r8",
+            "add",
+            "r6",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "lr012",
+            "r8"
+          ],
+          [
+            "r10",
+            "neg",
+            "r9"
+          ],
+          [
+            "r11",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r12",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r13",
+            "mul",
+            "r12",
+            "g"
+          ],
+          [
+            "r14",
+            "add",
+            "r11",
+            "r13"
+          ]
+        ],
+        [
+          "r10",
+          "r14",
+          "v"
+        ]
+      ],
+      "hash": "4f8f49ec57fb548ae2d08656334ee63cc10d1376051158561a349deacc1b4bfc",
+      "signature": "2970a888b9b8ae4ca8be681427aeb95e54d2a2903a094c182f0b0998d6812c7c",
+      "action": "softsign:4:eps4",
+      "mutation_kind": "structural",
+      "parent_policy": {
+        "policy": "fitness_tournament_3",
+        "participants": [
+          "Lion_lr0.003",
+          "Lion_lr0.006",
+          "Lion_lr0.012"
+        ]
+      },
+      "generation": 1,
+      "dev_complete": true,
+      "dev_q": 0.2528177899067634,
+      "dev_ok": true
+    },
+    {
+      "id": "R00",
+      "name": "random 00",
+      "origin": "random",
+      "parent": "Lion_lr0.012",
+      "parent_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "sign",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r6",
+            "add",
+            "r4",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "lr012",
+            "r6"
+          ],
+          [
+            "r8",
+            "neg",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r11",
+            "mul",
+            "r10",
+            "g"
+          ],
+          [
+            "r12",
+            "add",
+            "r9",
+            "r11"
+          ],
+          [
+            "r13",
+            "mul",
+            "r8",
+            "two"
+          ]
+        ],
+        [
+          "r13",
+          "r12",
+          "v"
+        ]
+      ],
+      "hash": "d74be15136bdf15663c5a378e92c98536afe3e3bc8fb00cd9dcac988c5287b5e",
+      "signature": "298f9e75e5b0b6476305b529364f04f249b4528afb6eb7470f062d123d05c94f",
+      "action": "delta_scale:two",
+      "mutation_kind": "structural",
+      "parent_policy": {
+        "policy": "fitness_blind_uniform_parent"
+      },
+      "generation": 1,
+      "dev_complete": true,
+      "dev_q": 0.7805203636744328,
+      "dev_ok": true
+    },
+    {
+      "id": "E01",
+      "name": "evolution 01",
+      "origin": "evolution",
+      "parent": "E00",
+      "parent_hash": "4f8f49ec57fb548ae2d08656334ee63cc10d1376051158561a349deacc1b4bfc",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "abs",
+            "r3"
+          ],
+          [
+            "r5",
+            "add",
+            "r4",
+            "eps4"
+          ],
+          [
+            "r6",
+            "div",
+            "r3",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r8",
+            "add",
+            "r6",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "lr012",
+            "r8"
+          ],
+          [
+            "r10",
+            "neg",
+            "r9"
+          ],
+          [
+            "r11",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r12",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r13",
+            "mul",
+            "r12",
+            "g"
+          ],
+          [
+            "r14",
+            "add",
+            "r11",
+            "r13"
+          ],
+          [
+            "r15",
+            "mul",
+            "r10",
+            "two"
+          ]
+        ],
+        [
+          "r15",
+          "r14",
+          "v"
+        ]
+      ],
+      "hash": "8ff982f096cb02509a261c28292da9addd01e8bf83686dfd31bcba55e7fc36b1",
+      "signature": "d0c0b05347101feb9b812f09486b49057e790ceedccb222ad9c179972ff778cd",
+      "action": "delta_scale:two",
+      "mutation_kind": "structural",
+      "parent_policy": {
+        "policy": "forced_descendant_best_prior_child"
+      },
+      "generation": 2,
+      "dev_complete": true,
+      "dev_q": 0.611274744046953,
+      "dev_ok": true
+    },
+    {
+      "id": "R01",
+      "name": "random 01",
+      "origin": "random",
+      "parent": "R00",
+      "parent_hash": "d74be15136bdf15663c5a378e92c98536afe3e3bc8fb00cd9dcac988c5287b5e",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "abs",
+            "r3"
+          ],
+          [
+            "r5",
+            "add",
+            "r4",
+            "eps6"
+          ],
+          [
+            "r6",
+            "div",
+            "r3",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r8",
+            "add",
+            "r6",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "lr012",
+            "r8"
+          ],
+          [
+            "r10",
+            "neg",
+            "r9"
+          ],
+          [
+            "r11",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r12",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r13",
+            "mul",
+            "r12",
+            "g"
+          ],
+          [
+            "r14",
+            "add",
+            "r11",
+            "r13"
+          ],
+          [
+            "r15",
+            "mul",
+            "r10",
+            "two"
+          ]
+        ],
+        [
+          "r15",
+          "r14",
+          "v"
+        ]
+      ],
+      "hash": "7507ea35bdfc845e699cb16b06f6971b1a796155e3e636dc9740be06fe36e8b9",
+      "signature": "7dd0bf5ec18ed3f556a1a85fbcc155e67e0af3afadf3c25a87055dbd3dd51f16",
+      "action": "softsign:4:eps6",
+      "mutation_kind": "structural",
+      "parent_policy": {
+        "policy": "forced_descendant_uniform_prior_child"
+      },
+      "generation": 2,
+      "dev_complete": true,
+      "dev_q": 0.7120231710962633,
+      "dev_ok": true
+    },
+    {
+      "id": "E02",
+      "name": "evolution 02",
+      "origin": "evolution",
+      "parent": "E01",
+      "parent_hash": "8ff982f096cb02509a261c28292da9addd01e8bf83686dfd31bcba55e7fc36b1",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "abs",
+            "r3"
+          ],
+          [
+            "r5",
+            "add",
+            "r4",
+            "eps4"
+          ],
+          [
+            "r6",
+            "div",
+            "r3",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "wd_small",
+            "w"
+          ],
+          [
+            "r8",
+            "add",
+            "r6",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "lr012",
+            "r8"
+          ],
+          [
+            "r10",
+            "neg",
+            "r9"
+          ],
+          [
+            "r11",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r12",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r13",
+            "mul",
+            "r12",
+            "g"
+          ],
+          [
+            "r14",
+            "add",
+            "r11",
+            "r13"
+          ],
+          [
+            "r15",
+            "mul",
+            "r10",
+            "two"
+          ]
+        ],
+        [
+          "r15",
+          "r14",
+          "v"
+        ]
+      ],
+      "hash": "fd0e58bb6907c0d6a1d35598bf644ddb7684a29754df3a8377d5c67d5656f03d",
+      "signature": "ee69708fc7522a25001f188199099cee5dc24bd5e92ea0d99ce6b7d2baab5175",
+      "action": "decay:7->wd_small",
+      "mutation_kind": "decay",
+      "parent_policy": {
+        "policy": "fitness_tournament_3",
+        "participants": [
+          "E01",
+          "Lion_lr0.006",
+          "Lion_lr0.003"
+        ]
+      },
+      "generation": 3,
+      "dev_complete": true,
+      "dev_q": 0.6322790968147999,
+      "dev_ok": true
+    },
+    {
+      "id": "R02",
+      "name": "random 02",
+      "origin": "random",
+      "parent": "AdamW_lr0.003",
+      "parent_hash": "cf0c467b4f61320fa9d1f5c526b13a42263a4775a1da48c75d6d8f555f343ac8",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b2",
+            "v"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b2"
+          ],
+          [
+            "r6",
+            "square",
+            "g"
+          ],
+          [
+            "r7",
+            "mul",
+            "r5",
+            "r6"
+          ],
+          [
+            "r8",
+            "add",
+            "r4",
+            "r7"
+          ],
+          [
+            "r9",
+            "pow",
+            "b1",
+            "t"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "r9"
+          ],
+          [
+            "r11",
+            "div",
+            "r3",
+            "r10"
+          ],
+          [
+            "r12",
+            "pow",
+            "b2",
+            "t"
+          ],
+          [
+            "r13",
+            "sub",
+            "one",
+            "r12"
+          ],
+          [
+            "r14",
+            "div",
+            "r8",
+            "r13"
+          ],
+          [
+            "r15",
+            "sqrt",
+            "r14"
+          ],
+          [
+            "r16",
+            "add",
+            "r15",
+            "eps"
+          ],
+          [
+            "r17",
+            "div",
+            "r11",
+            "r16"
+          ],
+          [
+            "r18",
+            "mul",
+            "lr003",
+            "r17"
+          ],
+          [
+            "r19",
+            "neg",
+            "r18"
+          ],
+          [
+            "r20",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r21",
+            "mul",
+            "lr003",
+            "r20"
+          ],
+          [
+            "r22",
+            "sub",
+            "r19",
+            "r21"
+          ]
+        ],
+        [
+          "r22",
+          "m",
+          "r8"
+        ]
+      ],
+      "hash": "d25823fe6e251f8a57b065f612cc3b58f445a1672686f95a8e1a2e350cfb68df",
+      "signature": "e9e7fdd9eb346c9a3fcfa90849c7b9d61704c618a1c44ced86754e2446473aa7",
+      "action": "memory_state:m",
+      "mutation_kind": "structural",
+      "parent_policy": {
+        "policy": "fitness_blind_uniform_parent"
+      },
+      "generation": 1,
+      "dev_complete": true,
+      "dev_q": -0.017301471756521414,
+      "dev_ok": true
+    },
+    {
+      "id": "E03",
+      "name": "evolution 03",
+      "origin": "evolution",
+      "parent": "E02",
+      "parent_hash": "fd0e58bb6907c0d6a1d35598bf644ddb7684a29754df3a8377d5c67d5656f03d",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "abs",
+            "r3"
+          ],
+          [
+            "r5",
+            "add",
+            "r4",
+            "eps4"
+          ],
+          [
+            "r6",
+            "div",
+            "r3",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "wd_small",
+            "w"
+          ],
+          [
+            "r8",
+            "add",
+            "r6",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "lr012",
+            "r8"
+          ],
+          [
+            "r10",
+            "neg",
+            "r9"
+          ],
+          [
+            "r11",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r12",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r13",
+            "mul",
+            "r12",
+            "g"
+          ],
+          [
+            "r14",
+            "add",
+            "r11",
+            "r13"
+          ],
+          [
+            "r15",
+            "mul",
+            "r10",
+            "two"
+          ],
+          [
+            "r16",
+            "mul",
+            "r15",
+            "half"
+          ]
+        ],
+        [
+          "r16",
+          "r14",
+          "v"
+        ]
+      ],
+      "hash": "44245745d91e2af762480600c13da9a6db7ea4ec0610bf12c219a6d76d90d24f",
+      "signature": "8661a1a2ddcea055fbe2c0ea8fd15fa9e71f21a6171e153a2ec891447c96b7bc",
+      "action": "delta_scale:half",
+      "mutation_kind": "structural",
+      "parent_policy": {
+        "policy": "forced_descendant_best_prior_child"
+      },
+      "generation": 4,
+      "dev_complete": true,
+      "dev_q": 0.2686065073562113,
+      "dev_ok": true
+    },
+    {
+      "id": "R03",
+      "name": "random 03",
+      "origin": "random",
+      "parent": "R01",
+      "parent_hash": "7507ea35bdfc845e699cb16b06f6971b1a796155e3e636dc9740be06fe36e8b9",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "abs",
+            "r3"
+          ],
+          [
+            "r5",
+            "add",
+            "r4",
+            "eps6"
+          ],
+          [
+            "r6",
+            "div",
+            "r3",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r8",
+            "add",
+            "r6",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "lr012",
+            "r8"
+          ],
+          [
+            "r10",
+            "neg",
+            "r9"
+          ],
+          [
+            "r11",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r12",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r13",
+            "mul",
+            "r12",
+            "g"
+          ],
+          [
+            "r14",
+            "add",
+            "r11",
+            "r13"
+          ],
+          [
+            "r15",
+            "mul",
+            "r10",
+            "two"
+          ]
+        ],
+        [
+          "r15",
+          "r14",
+          "v"
+        ]
+      ],
+      "hash": "344684e5c8dac23880e5e3b1d372f12bae9ac51efeaecba88394c6c42a840836",
+      "signature": "8be2f092c63c5f68e3854d9408f893c38d6eed6e5d65547b24f1ca09541cac2d",
+      "action": "beta:b99->b1",
+      "mutation_kind": "moment",
+      "parent_policy": {
+        "policy": "forced_descendant_uniform_prior_child"
+      },
+      "generation": 3,
+      "dev_complete": true,
+      "dev_q": 0.7789365586474564,
+      "dev_ok": true
+    },
+    {
+      "id": "E04",
+      "name": "evolution 04",
+      "origin": "evolution",
+      "parent": "Lion_lr0.012",
+      "parent_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "sign",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r6",
+            "add",
+            "r4",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "lr_large",
+            "r6"
+          ],
+          [
+            "r8",
+            "neg",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r11",
+            "mul",
+            "r10",
+            "g"
+          ],
+          [
+            "r12",
+            "add",
+            "r9",
+            "r11"
+          ]
+        ],
+        [
+          "r8",
+          "r12",
+          "v"
+        ]
+      ],
+      "hash": "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+      "signature": "b8e4e7e18c2462fdd1e6aed2773f4c44077038a88e21439ccf2466f0df3d3bd5",
+      "action": "lr:lr012->lr_large",
+      "mutation_kind": "learning_rate",
+      "parent_policy": {
+        "policy": "fitness_tournament_3",
+        "participants": [
+          "AdamW_lr0.012",
+          "Lion_lr0.012",
+          "E00"
+        ]
+      },
+      "generation": 1,
+      "dev_complete": true,
+      "dev_q": 0.7178245892466537,
+      "dev_ok": true
+    },
+    {
+      "id": "R04",
+      "name": "random 04",
+      "origin": "random",
+      "parent": "AdamW_lr0.012",
+      "parent_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b2",
+            "v"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b2"
+          ],
+          [
+            "r6",
+            "square",
+            "g"
+          ],
+          [
+            "r7",
+            "mul",
+            "r5",
+            "r6"
+          ],
+          [
+            "r8",
+            "add",
+            "r4",
+            "r7"
+          ],
+          [
+            "r9",
+            "pow",
+            "b1",
+            "t"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "r9"
+          ],
+          [
+            "r11",
+            "div",
+            "r3",
+            "r10"
+          ],
+          [
+            "r12",
+            "pow",
+            "b2",
+            "t"
+          ],
+          [
+            "r13",
+            "sub",
+            "one",
+            "r12"
+          ],
+          [
+            "r14",
+            "div",
+            "r8",
+            "r13"
+          ],
+          [
+            "r15",
+            "sqrt",
+            "r14"
+          ],
+          [
+            "r16",
+            "add",
+            "r15",
+            "eps"
+          ],
+          [
+            "r17",
+            "div",
+            "r11",
+            "r16"
+          ],
+          [
+            "r18",
+            "mul",
+            "lr012",
+            "r17"
+          ],
+          [
+            "r19",
+            "neg",
+            "r18"
+          ],
+          [
+            "r20",
+            "mul",
+            "zero",
+            "w"
+          ],
+          [
+            "r21",
+            "mul",
+            "lr012",
+            "r20"
+          ],
+          [
+            "r22",
+            "sub",
+            "r19",
+            "r21"
+          ]
+        ],
+        [
+          "r22",
+          "r3",
+          "r8"
+        ]
+      ],
+      "hash": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+      "signature": "483729b114fbe29facaca7d87bdd5b9c96f5bfedcfde77eef733c32ed38d481b",
+      "action": "decay:20->zero",
+      "mutation_kind": "decay",
+      "parent_policy": {
+        "policy": "fitness_blind_uniform_parent"
+      },
+      "generation": 1,
+      "dev_complete": true,
+      "dev_q": 0.4782126624674716,
+      "dev_ok": true
+    },
+    {
+      "id": "E05",
+      "name": "evolution 05",
+      "origin": "evolution",
+      "parent": "E04",
+      "parent_hash": "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "sign",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r6",
+            "add",
+            "r4",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "lr_large",
+            "r6"
+          ],
+          [
+            "r8",
+            "neg",
+            "r7"
+          ]
+        ],
+        [
+          "r8",
+          "g",
+          "v"
+        ]
+      ],
+      "hash": "67cd1abcccb09ff0b21931f8267cc454ddc4d03ef449fe0c4a83742687b1a202",
+      "signature": "f70e1ace6954e81b7a401aadfebe49880ba0b816943c141d0be949c4acc3c403",
+      "action": "memory_state:g",
+      "mutation_kind": "structural",
+      "parent_policy": {
+        "policy": "forced_descendant_best_prior_child"
+      },
+      "generation": 2,
+      "dev_complete": true,
+      "dev_q": 0.4041466485329989,
+      "dev_ok": true
+    },
+    {
+      "id": "R05",
+      "name": "random 05",
+      "origin": "random",
+      "parent": "R02",
+      "parent_hash": "d25823fe6e251f8a57b065f612cc3b58f445a1672686f95a8e1a2e350cfb68df",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b95",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b95"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b2",
+            "v"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b2"
+          ],
+          [
+            "r6",
+            "square",
+            "g"
+          ],
+          [
+            "r7",
+            "mul",
+            "r5",
+            "r6"
+          ],
+          [
+            "r8",
+            "add",
+            "r4",
+            "r7"
+          ],
+          [
+            "r9",
+            "pow",
+            "b95",
+            "t"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "r9"
+          ],
+          [
+            "r11",
+            "div",
+            "r3",
+            "r10"
+          ],
+          [
+            "r12",
+            "pow",
+            "b2",
+            "t"
+          ],
+          [
+            "r13",
+            "sub",
+            "one",
+            "r12"
+          ],
+          [
+            "r14",
+            "div",
+            "r8",
+            "r13"
+          ],
+          [
+            "r15",
+            "sqrt",
+            "r14"
+          ],
+          [
+            "r16",
+            "add",
+            "r15",
+            "eps"
+          ],
+          [
+            "r17",
+            "div",
+            "r11",
+            "r16"
+          ],
+          [
+            "r18",
+            "mul",
+            "lr003",
+            "r17"
+          ],
+          [
+            "r19",
+            "neg",
+            "r18"
+          ],
+          [
+            "r20",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r21",
+            "mul",
+            "lr003",
+            "r20"
+          ],
+          [
+            "r22",
+            "sub",
+            "r19",
+            "r21"
+          ]
+        ],
+        [
+          "r22",
+          "m",
+          "r8"
+        ]
+      ],
+      "hash": "7985ba1ebda6f7dfe814b427b0c1520b2e03ac570a7642191a4c6e991a2621d8",
+      "signature": "f44fe35b0138029e488dfcab0c5adfa3a59efbe4062338cb63f405d73071cd6b",
+      "action": "beta:b1->b95",
+      "mutation_kind": "moment",
+      "parent_policy": {
+        "policy": "forced_descendant_uniform_prior_child"
+      },
+      "generation": 2,
+      "dev_complete": true,
+      "dev_q": -0.023882409389618164,
+      "dev_ok": true
+    },
+    {
+      "id": "E06",
+      "name": "evolution 06",
+      "origin": "evolution",
+      "parent": "Lion_lr0.012",
+      "parent_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "sign",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "wd_small",
+            "w"
+          ],
+          [
+            "r6",
+            "add",
+            "r4",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "lr012",
+            "r6"
+          ],
+          [
+            "r8",
+            "neg",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r11",
+            "mul",
+            "r10",
+            "g"
+          ],
+          [
+            "r12",
+            "add",
+            "r9",
+            "r11"
+          ]
+        ],
+        [
+          "r8",
+          "r12",
+          "v"
+        ]
+      ],
+      "hash": "3960e1c233c72589333d62997d7e711ef3f017ddcd099e06d7cb8f71ac5e1c67",
+      "signature": "1ed113c503e9a7abe558b10f7830198be80fe4c5e548836f263bc931bd472c22",
+      "action": "decay:5->wd_small",
+      "mutation_kind": "decay",
+      "parent_policy": {
+        "policy": "fitness_tournament_3",
+        "participants": [
+          "Lion_lr0.012",
+          "AdamW_lr0.012",
+          "E01"
+        ]
+      },
+      "generation": 1,
+      "dev_complete": true,
+      "dev_q": 0.6605781983109809,
+      "dev_ok": true
+    },
+    {
+      "id": "R06",
+      "name": "random 06",
+      "origin": "random",
+      "parent": "R04",
+      "parent_hash": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b2",
+            "v"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b2"
+          ],
+          [
+            "r6",
+            "square",
+            "g"
+          ],
+          [
+            "r7",
+            "mul",
+            "r5",
+            "r6"
+          ],
+          [
+            "r8",
+            "add",
+            "r4",
+            "r7"
+          ],
+          [
+            "r9",
+            "pow",
+            "b1",
+            "t"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "r9"
+          ],
+          [
+            "r11",
+            "div",
+            "r3",
+            "r10"
+          ],
+          [
+            "r12",
+            "pow",
+            "b2",
+            "t"
+          ],
+          [
+            "r13",
+            "sub",
+            "one",
+            "r12"
+          ],
+          [
+            "r14",
+            "div",
+            "r8",
+            "r13"
+          ],
+          [
+            "r15",
+            "sqrt",
+            "r14"
+          ],
+          [
+            "r16",
+            "add",
+            "r15",
+            "eps"
+          ],
+          [
+            "r17",
+            "div",
+            "r11",
+            "r16"
+          ],
+          [
+            "r18",
+            "mul",
+            "lr003",
+            "r17"
+          ],
+          [
+            "r19",
+            "neg",
+            "r18"
+          ],
+          [
+            "r20",
+            "mul",
+            "zero",
+            "w"
+          ],
+          [
+            "r21",
+            "mul",
+            "lr003",
+            "r20"
+          ],
+          [
+            "r22",
+            "sub",
+            "r19",
+            "r21"
+          ]
+        ],
+        [
+          "r22",
+          "r3",
+          "r8"
+        ]
+      ],
+      "hash": "ca9ae6331ce28a82646c185079b286ae74a40c3a6f3301075073b21733573924",
+      "signature": "6baa860e3a892dd1110ecbbc784c21161f3bbfc352846db837cd9149c6c7927f",
+      "action": "lr:lr012->lr003",
+      "mutation_kind": "learning_rate",
+      "parent_policy": {
+        "policy": "fitness_blind_uniform_parent"
+      },
+      "generation": 2,
+      "dev_complete": true,
+      "dev_q": 0.0070571691773879675,
+      "dev_ok": true
+    },
+    {
+      "id": "E07",
+      "name": "evolution 07",
+      "origin": "evolution",
+      "parent": "E04",
+      "parent_hash": "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "sign",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r6",
+            "add",
+            "r4",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "lr_large",
+            "r6"
+          ],
+          [
+            "r8",
+            "neg",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r11",
+            "mul",
+            "r10",
+            "g"
+          ],
+          [
+            "r12",
+            "add",
+            "r9",
+            "r11"
+          ]
+        ],
+        [
+          "r8",
+          "r12",
+          "v"
+        ]
+      ],
+      "hash": "bde711dcda4356ebf91e8ff8ac5e919f627ac8d221e7f21a15d20cebc740fd04",
+      "signature": "03f303764fab79432357e4f2a29fbe6db457a567cd61747f369b03b65a0588a4",
+      "action": "beta:b99->b1",
+      "mutation_kind": "moment",
+      "parent_policy": {
+        "policy": "forced_descendant_best_prior_child"
+      },
+      "generation": 2,
+      "dev_complete": true,
+      "dev_q": 0.731033489675328,
+      "dev_ok": true
+    },
+    {
+      "id": "R07",
+      "name": "random 07",
+      "origin": "random",
+      "parent": "R05",
+      "parent_hash": "7985ba1ebda6f7dfe814b427b0c1520b2e03ac570a7642191a4c6e991a2621d8",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b95",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b95"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b2",
+            "v"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b2"
+          ],
+          [
+            "r6",
+            "square",
+            "g"
+          ],
+          [
+            "r7",
+            "mul",
+            "r5",
+            "r6"
+          ],
+          [
+            "r8",
+            "add",
+            "r4",
+            "r7"
+          ],
+          [
+            "r9",
+            "pow",
+            "b95",
+            "t"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "r9"
+          ],
+          [
+            "r11",
+            "div",
+            "r3",
+            "r10"
+          ],
+          [
+            "r12",
+            "pow",
+            "b2",
+            "t"
+          ],
+          [
+            "r13",
+            "sub",
+            "one",
+            "r12"
+          ],
+          [
+            "r14",
+            "div",
+            "r8",
+            "r13"
+          ],
+          [
+            "r15",
+            "sqrt",
+            "r14"
+          ],
+          [
+            "r16",
+            "add",
+            "r15",
+            "eps"
+          ],
+          [
+            "r17",
+            "div",
+            "r11",
+            "r16"
+          ],
+          [
+            "r18",
+            "mul",
+            "lr012",
+            "r17"
+          ],
+          [
+            "r19",
+            "neg",
+            "r18"
+          ],
+          [
+            "r20",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r21",
+            "mul",
+            "lr012",
+            "r20"
+          ],
+          [
+            "r22",
+            "sub",
+            "r19",
+            "r21"
+          ]
+        ],
+        [
+          "r22",
+          "m",
+          "r8"
+        ]
+      ],
+      "hash": "96de5088a41c74a733da0ebaf4983f1acbe08a1460681afc0d659a1f7dc98898",
+      "signature": "d932e9357994e89288c7ba86264d77295a04078afc5da814aa3de7a0124583db",
+      "action": "lr:lr003->lr012",
+      "mutation_kind": "learning_rate",
+      "parent_policy": {
+        "policy": "forced_descendant_uniform_prior_child"
+      },
+      "generation": 3,
+      "dev_complete": true,
+      "dev_q": -0.004213778340400209,
+      "dev_ok": true
+    }
+  ],
+  "attempts": [
+    {
+      "arm": "evolution",
+      "round": 0,
+      "try": 0,
+      "parent": "Lion_lr0.012",
+      "action": "softsign:4:eps4",
+      "kind": "structural",
+      "hash": "4f8f49ec57fb548ae2d08656334ee63cc10d1376051158561a349deacc1b4bfc",
+      "status": "admitted"
+    },
+    {
+      "arm": "random",
+      "round": 0,
+      "try": 0,
+      "parent": "Lion_lr0.012",
+      "action": "delta_scale:two",
+      "kind": "structural",
+      "hash": "d74be15136bdf15663c5a378e92c98536afe3e3bc8fb00cd9dcac988c5287b5e",
+      "status": "admitted"
+    },
+    {
+      "arm": "evolution",
+      "round": 1,
+      "try": 0,
+      "parent": "E00",
+      "action": "delta_scale:two",
+      "kind": "structural",
+      "hash": "8ff982f096cb02509a261c28292da9addd01e8bf83686dfd31bcba55e7fc36b1",
+      "status": "admitted"
+    },
+    {
+      "arm": "random",
+      "round": 1,
+      "try": 0,
+      "parent": "R00",
+      "action": "softsign:4:eps6",
+      "kind": "structural",
+      "hash": "7507ea35bdfc845e699cb16b06f6971b1a796155e3e636dc9740be06fe36e8b9",
+      "status": "admitted"
+    },
+    {
+      "arm": "evolution",
+      "round": 2,
+      "try": 0,
+      "parent": "E01",
+      "action": "decay:7->wd_small",
+      "kind": "decay",
+      "hash": "fd0e58bb6907c0d6a1d35598bf644ddb7684a29754df3a8377d5c67d5656f03d",
+      "status": "admitted"
+    },
+    {
+      "arm": "random",
+      "round": 2,
+      "try": 0,
+      "parent": "AdamW_lr0.003",
+      "action": "memory_state:m",
+      "kind": "structural",
+      "hash": "d25823fe6e251f8a57b065f612cc3b58f445a1672686f95a8e1a2e350cfb68df",
+      "status": "admitted"
+    },
+    {
+      "arm": "evolution",
+      "round": 3,
+      "try": 0,
+      "parent": "E02",
+      "action": "delta_scale:half",
+      "kind": "structural",
+      "hash": "44245745d91e2af762480600c13da9a6db7ea4ec0610bf12c219a6d76d90d24f",
+      "status": "admitted"
+    },
+    {
+      "arm": "random",
+      "round": 3,
+      "try": 0,
+      "parent": "R01",
+      "action": "beta:b99->b1",
+      "kind": "moment",
+      "hash": "344684e5c8dac23880e5e3b1d372f12bae9ac51efeaecba88394c6c42a840836",
+      "status": "admitted"
+    },
+    {
+      "arm": "evolution",
+      "round": 4,
+      "try": 0,
+      "parent": "Lion_lr0.012",
+      "action": "beta:b1->b95",
+      "kind": "moment",
+      "hash": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+      "status": "duplicate_behavioral"
+    },
+    {
+      "arm": "evolution",
+      "round": 4,
+      "try": 1,
+      "parent": "Lion_lr0.012",
+      "action": "delta_scale:half",
+      "kind": "structural",
+      "hash": "fe0e8f89db00a604440af811d1769d419dfa8aed4f007f32c5ca6bc0d461c696",
+      "status": "duplicate_behavioral"
+    },
+    {
+      "arm": "evolution",
+      "round": 4,
+      "try": 2,
+      "parent": "Lion_lr0.012",
+      "action": "delta_scale:two",
+      "kind": "structural",
+      "hash": "d74be15136bdf15663c5a378e92c98536afe3e3bc8fb00cd9dcac988c5287b5e",
+      "status": "duplicate_structural"
+    },
+    {
+      "arm": "evolution",
+      "round": 4,
+      "try": 3,
+      "parent": "Lion_lr0.012",
+      "action": "delta_scale:half",
+      "kind": "structural",
+      "hash": "fe0e8f89db00a604440af811d1769d419dfa8aed4f007f32c5ca6bc0d461c696",
+      "status": "duplicate_behavioral"
+    },
+    {
+      "arm": "evolution",
+      "round": 4,
+      "try": 4,
+      "parent": "Lion_lr0.012",
+      "action": "lr:lr012->lr_large",
+      "kind": "learning_rate",
+      "hash": "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+      "status": "admitted"
+    },
+    {
+      "arm": "random",
+      "round": 4,
+      "try": 0,
+      "parent": "AdamW_lr0.012",
+      "action": "delta_scale:half",
+      "kind": "structural",
+      "hash": "f1ff70a1b620a640604e6d41c02ceefb0f10fd42026ff853907b1bbe9746f2c5",
+      "status": "duplicate_behavioral"
+    },
+    {
+      "arm": "random",
+      "round": 4,
+      "try": 1,
+      "parent": "AdamW_lr0.012",
+      "action": "delta_scale:half",
+      "kind": "structural",
+      "hash": "f1ff70a1b620a640604e6d41c02ceefb0f10fd42026ff853907b1bbe9746f2c5",
+      "status": "duplicate_behavioral"
+    },
+    {
+      "arm": "random",
+      "round": 4,
+      "try": 2,
+      "parent": "AdamW_lr0.012",
+      "action": "decay:20->zero",
+      "kind": "decay",
+      "hash": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+      "status": "admitted"
+    },
+    {
+      "arm": "evolution",
+      "round": 5,
+      "try": 0,
+      "parent": "E04",
+      "action": "memory_state:g",
+      "kind": "structural",
+      "hash": "67cd1abcccb09ff0b21931f8267cc454ddc4d03ef449fe0c4a83742687b1a202",
+      "status": "admitted"
+    },
+    {
+      "arm": "random",
+      "round": 5,
+      "try": 0,
+      "parent": "R02",
+      "action": "beta:b1->b95",
+      "kind": "moment",
+      "hash": "7985ba1ebda6f7dfe814b427b0c1520b2e03ac570a7642191a4c6e991a2621d8",
+      "status": "admitted"
+    },
+    {
+      "arm": "evolution",
+      "round": 6,
+      "try": 0,
+      "parent": "Lion_lr0.012",
+      "action": "decay:5->wd_small",
+      "kind": "decay",
+      "hash": "3960e1c233c72589333d62997d7e711ef3f017ddcd099e06d7cb8f71ac5e1c67",
+      "status": "admitted"
+    },
+    {
+      "arm": "random",
+      "round": 6,
+      "try": 0,
+      "parent": "R04",
+      "action": "beta:b2->b95",
+      "kind": "moment",
+      "hash": "0afba1d539d8638bf0288ad93afae7d2e620037cd571b9d754afae4c8954f6aa",
+      "status": "unsafe_behavior",
+      "reason": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+    },
+    {
+      "arm": "random",
+      "round": 6,
+      "try": 1,
+      "parent": "R04",
+      "action": "beta:b1->b99",
+      "kind": "moment",
+      "hash": "7355a78493c07a3587cbcd772536c90fff34dcf8d4aadeea5260e3614623530a",
+      "status": "unsafe_behavior",
+      "reason": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+    },
+    {
+      "arm": "random",
+      "round": 6,
+      "try": 2,
+      "parent": "R04",
+      "action": "beta:b2->b95",
+      "kind": "moment",
+      "hash": "0afba1d539d8638bf0288ad93afae7d2e620037cd571b9d754afae4c8954f6aa",
+      "status": "unsafe_behavior",
+      "reason": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+    },
+    {
+      "arm": "random",
+      "round": 6,
+      "try": 3,
+      "parent": "R04",
+      "action": "lr:lr012->lr003",
+      "kind": "learning_rate",
+      "hash": "ca9ae6331ce28a82646c185079b286ae74a40c3a6f3301075073b21733573924",
+      "status": "admitted"
+    },
+    {
+      "arm": "evolution",
+      "round": 7,
+      "try": 0,
+      "parent": "E04",
+      "action": "lr:lr_large->lr012",
+      "kind": "learning_rate",
+      "hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+      "status": "duplicate_structural"
+    },
+    {
+      "arm": "evolution",
+      "round": 7,
+      "try": 1,
+      "parent": "E04",
+      "action": "beta:b99->b1",
+      "kind": "moment",
+      "hash": "bde711dcda4356ebf91e8ff8ac5e919f627ac8d221e7f21a15d20cebc740fd04",
+      "status": "admitted"
+    },
+    {
+      "arm": "random",
+      "round": 7,
+      "try": 0,
+      "parent": "R05",
+      "action": "lr:lr003->lr012",
+      "kind": "learning_rate",
+      "hash": "96de5088a41c74a733da0ebaf4983f1acbe08a1460681afc0d659a1f7dc98898",
+      "status": "admitted"
+    }
+  ],
+  "finalists": {
+    "reference": "Lion_lr0.012",
+    "evolution": "E07",
+    "random": "R00"
+  }
+}

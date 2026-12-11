@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="330" viewBox="0 0 770 330" role="img" aria-labelledby="title desc">
+<title id="title">V2.5C holdout difference by search seed</title>
+<desc id="desc">Frozen Gen 2 minus tuned Lion 0.036 in Q. Two negative differences and one positive. Values are from the reported primary-endpoint summary.</desc>
+<rect width="770" height="330" fill="#fff"/>
+<g fill="#202a34" font-family="system-ui, sans-serif" font-size="14">
+<text x="40" y="39" font-size="22" font-weight="700">V2.5C holdout difference by search seed</text>
+<text x="40" y="65">Frozen Gen 2 minus tuned Lion 0.036 (Q)</text>
+<text x="40" y="96" font-weight="600">Search seed</text>
+<line x1="573" x2="573" y1="96" y2="250" stroke="#3f4d59"/>
+<text x="40" y="128">83017</text><rect x="258.651" y="110" width="314.349" height="25" rx="3" fill="#a53e32"/><text x="249.651" y="128" text-anchor="end">-0.29938</text>
+<text x="40" y="182">93113</text><rect x="573" y="164" width="97.1355" height="25" rx="3" fill="#176c72"/><text x="679.1355" y="182" text-anchor="start">0.09251</text>
+<text x="40" y="236">103213</text><rect x="258.651" y="218" width="314.349" height="25" rx="3" fill="#a53e32"/><text x="249.651" y="236" text-anchor="end">-0.29938</text>
+<text x="573" y="270" text-anchor="middle">0</text>
+<text x="40" y="304" fill="#4d5965">Historical primary-endpoint audit · reported mean −0.16875 Q</text>
+</g>
+</svg>

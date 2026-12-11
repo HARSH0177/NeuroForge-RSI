@@ -1,0 +1,323 @@
+{
+  "tasks": {
+    "passed": 24,
+    "cases": [
+      {
+        "family": "recall",
+        "profile": "standard",
+        "seed": 17,
+        "ok": true
+      },
+      {
+        "family": "recall",
+        "profile": "sparse_cues",
+        "seed": 17,
+        "ok": true
+      },
+      {
+        "family": "recall",
+        "profile": "interference",
+        "seed": 17,
+        "ok": true
+      },
+      {
+        "family": "recall",
+        "profile": "sparse_interference",
+        "seed": 17,
+        "ok": true
+      },
+      {
+        "family": "recall",
+        "profile": "standard",
+        "seed": 23,
+        "ok": true
+      },
+      {
+        "family": "recall",
+        "profile": "sparse_cues",
+        "seed": 23,
+        "ok": true
+      },
+      {
+        "family": "recall",
+        "profile": "interference",
+        "seed": 23,
+        "ok": true
+      },
+      {
+        "family": "recall",
+        "profile": "sparse_interference",
+        "seed": 23,
+        "ok": true
+      },
+      {
+        "family": "recall",
+        "profile": "standard",
+        "seed": 31,
+        "ok": true
+      },
+      {
+        "family": "recall",
+        "profile": "sparse_cues",
+        "seed": 31,
+        "ok": true
+      },
+      {
+        "family": "recall",
+        "profile": "interference",
+        "seed": 31,
+        "ok": true
+      },
+      {
+        "family": "recall",
+        "profile": "sparse_interference",
+        "seed": 31,
+        "ok": true
+      },
+      {
+        "family": "xor",
+        "profile": "standard",
+        "seed": 17,
+        "ok": true
+      },
+      {
+        "family": "xor",
+        "profile": "sparse_cues",
+        "seed": 17,
+        "ok": true
+      },
+      {
+        "family": "xor",
+        "profile": "interference",
+        "seed": 17,
+        "ok": true
+      },
+      {
+        "family": "xor",
+        "profile": "sparse_interference",
+        "seed": 17,
+        "ok": true
+      },
+      {
+        "family": "xor",
+        "profile": "standard",
+        "seed": 23,
+        "ok": true
+      },
+      {
+        "family": "xor",
+        "profile": "sparse_cues",
+        "seed": 23,
+        "ok": true
+      },
+      {
+        "family": "xor",
+        "profile": "interference",
+        "seed": 23,
+        "ok": true
+      },
+      {
+        "family": "xor",
+        "profile": "sparse_interference",
+        "seed": 23,
+        "ok": true
+      },
+      {
+        "family": "xor",
+        "profile": "standard",
+        "seed": 31,
+        "ok": true
+      },
+      {
+        "family": "xor",
+        "profile": "sparse_cues",
+        "seed": 31,
+        "ok": true
+      },
+      {
+        "family": "xor",
+        "profile": "interference",
+        "seed": 31,
+        "ok": true
+      },
+      {
+        "family": "xor",
+        "profile": "sparse_interference",
+        "seed": 31,
+        "ok": true
+      }
+    ],
+    "note": "Tests preserve original targets, query, read time and both true late cues; transformations are deterministic."
+  },
+  "optimizer": {
+    "parity": [
+      {
+        "graph": "MaleCNS",
+        "rule": "SGD",
+        "max_abs_weight_diff": 0.0,
+        "updates": 8,
+        "rule_update_seconds": 0.044703519999984564,
+        "reference_update_seconds": 0.03861281299992925
+      },
+      {
+        "graph": "MaleCNS",
+        "rule": "Momentum",
+        "max_abs_weight_diff": 1.1641532182693481e-10,
+        "updates": 8,
+        "rule_update_seconds": 0.01515746500001569,
+        "reference_update_seconds": 0.021784006999894245
+      },
+      {
+        "graph": "MaleCNS",
+        "rule": "Adam",
+        "max_abs_weight_diff": 2.384185791015625e-07,
+        "updates": 8,
+        "rule_update_seconds": 0.07228808000007803,
+        "reference_update_seconds": 0.10063341700009687
+      },
+      {
+        "graph": "MaleCNS",
+        "rule": "AdamW",
+        "max_abs_weight_diff": 1.1920928955078125e-06,
+        "updates": 8,
+        "rule_update_seconds": 0.031038931999944452,
+        "reference_update_seconds": 0.003089668000029633
+      },
+      {
+        "graph": "MaleCNS",
+        "rule": "Lion",
+        "max_abs_weight_diff": 9.5367431640625e-07,
+        "updates": 8,
+        "rule_update_seconds": 0.02161050600005865,
+        "reference_update_seconds": 0.001218794000010348
+      },
+      {
+        "graph": "rewired_00",
+        "rule": "SGD",
+        "max_abs_weight_diff": 7.450580596923828e-09,
+        "updates": 8,
+        "rule_update_seconds": 0.012170212000000902,
+        "reference_update_seconds": 0.0015190929999562286
+      },
+      {
+        "graph": "rewired_00",
+        "rule": "Momentum",
+        "max_abs_weight_diff": 9.313225746154785e-10,
+        "updates": 8,
+        "rule_update_seconds": 0.013530463999984477,
+        "reference_update_seconds": 0.0017978210000819672
+      },
+      {
+        "graph": "rewired_00",
+        "rule": "Adam",
+        "max_abs_weight_diff": 3.5762786865234375e-07,
+        "updates": 8,
+        "rule_update_seconds": 0.029293144999996912,
+        "reference_update_seconds": 0.0032863100001350176
+      },
+      {
+        "graph": "rewired_00",
+        "rule": "AdamW",
+        "max_abs_weight_diff": 9.5367431640625e-07,
+        "updates": 8,
+        "rule_update_seconds": 0.032547104000059335,
+        "reference_update_seconds": 0.003372013999921819
+      },
+      {
+        "graph": "rewired_00",
+        "rule": "Lion",
+        "max_abs_weight_diff": 9.5367431640625e-07,
+        "updates": 8,
+        "rule_update_seconds": 0.021536094999987654,
+        "reference_update_seconds": 0.0012779759999261842
+      },
+      {
+        "graph": "rewired_01",
+        "rule": "SGD",
+        "max_abs_weight_diff": 5.960464477539063e-08,
+        "updates": 8,
+        "rule_update_seconds": 0.011578357000018968,
+        "reference_update_seconds": 0.0015352509999502217
+      },
+      {
+        "graph": "rewired_01",
+        "rule": "Momentum",
+        "max_abs_weight_diff": 3.725290298461914e-09,
+        "updates": 8,
+        "rule_update_seconds": 0.013068129000089357,
+        "reference_update_seconds": 0.0017357610000772183
+      },
+      {
+        "graph": "rewired_01",
+        "rule": "Adam",
+        "max_abs_weight_diff": 4.76837158203125e-07,
+        "updates": 8,
+        "rule_update_seconds": 0.030177121999884093,
+        "reference_update_seconds": 0.0032797709999385916
+      },
+      {
+        "graph": "rewired_01",
+        "rule": "AdamW",
+        "max_abs_weight_diff": 9.5367431640625e-07,
+        "updates": 8,
+        "rule_update_seconds": 0.03330029799997192,
+        "reference_update_seconds": 0.0032370839999771306
+      },
+      {
+        "graph": "rewired_01",
+        "rule": "Lion",
+        "max_abs_weight_diff": 1.0728836059570312e-06,
+        "updates": 8,
+        "rule_update_seconds": 0.025075353999909566,
+        "reference_update_seconds": 0.0012959110000565488
+      },
+      {
+        "graph": "rewired_02",
+        "rule": "SGD",
+        "max_abs_weight_diff": 7.450580596923828e-09,
+        "updates": 8,
+        "rule_update_seconds": 0.011390495000000556,
+        "reference_update_seconds": 0.0014947970001344402
+      },
+      {
+        "graph": "rewired_02",
+        "rule": "Momentum",
+        "max_abs_weight_diff": 1.4901161193847656e-08,
+        "updates": 8,
+        "rule_update_seconds": 0.012701498999945215,
+        "reference_update_seconds": 0.0017233699999792407
+      },
+      {
+        "graph": "rewired_02",
+        "rule": "Adam",
+        "max_abs_weight_diff": 4.76837158203125e-07,
+        "updates": 8,
+        "rule_update_seconds": 0.029872353999962797,
+        "reference_update_seconds": 0.003127510999945571
+      },
+      {
+        "graph": "rewired_02",
+        "rule": "AdamW",
+        "max_abs_weight_diff": 1.1920928955078125e-06,
+        "updates": 8,
+        "rule_update_seconds": 0.04191948900006537,
+        "reference_update_seconds": 0.0037376820000076805
+      },
+      {
+        "graph": "rewired_02",
+        "rule": "Lion",
+        "max_abs_weight_diff": 1.0728836059570312e-06,
+        "updates": 8,
+        "rule_update_seconds": 0.02731236100004253,
+        "reference_update_seconds": 0.0015806950000865072
+      }
+    ],
+    "packed_forward_and_gradient": "passed all four",
+    "stress_tests": "passed",
+    "candidate_count": 12,
+    "proposal_attempts": 7,
+    "seconds": 11.220961633000002
+  },
+  "device_name": "Tesla T4",
+  "torch_version": "2.14.1+cu130"
+}

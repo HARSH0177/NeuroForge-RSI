@@ -1,0 +1,6108 @@
+{
+  "stage": "complete",
+  "editor_candidates": [
+    {
+      "id": "A00",
+      "arm": "adaptive",
+      "generation": 1,
+      "code": [
+        [
+          "PARENT",
+          "latest"
+        ],
+        [
+          "FAMILY",
+          "any"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "hash": "19fd49c276b89d7cd61eb70a294d61719b394382cc6b92137cbcd53c7d09e7bd",
+      "parent": "fixed",
+      "parent_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+      "edit": "PARENT:uniform->latest",
+      "unavailable": false,
+      "self_edit_mode": "any",
+      "proposal_options": 15
+    },
+    {
+      "id": "R00",
+      "arm": "random",
+      "generation": 1,
+      "code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "any"
+        ],
+        [
+          "PICK",
+          "complexity"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "hash": "671123e712ab80d312521e650c3b54e81bcdd5b38d288ba0b41943676fd56fcc",
+      "parent": "fixed",
+      "parent_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+      "edit": "PICK:uniform->complexity",
+      "unavailable": false,
+      "self_edit_mode": "any",
+      "proposal_options": 15
+    },
+    {
+      "id": "A01",
+      "arm": "adaptive",
+      "generation": 2,
+      "code": [
+        [
+          "PARENT",
+          "latest"
+        ],
+        [
+          "FAMILY",
+          "balanced"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "hash": "36f852bc2dd0ae7a10841d285a2b50c9a529a3a99a4305a41b43488b66874dfa",
+      "parent": "A00",
+      "parent_hash": "19fd49c276b89d7cd61eb70a294d61719b394382cc6b92137cbcd53c7d09e7bd",
+      "edit": "FAMILY:any->balanced",
+      "unavailable": false,
+      "self_edit_mode": "any",
+      "proposal_options": 15
+    },
+    {
+      "id": "R01",
+      "arm": "random",
+      "generation": 2,
+      "code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "moment"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "hash": "c1b561763a340f2ac4d9a570ea8fdbb4bb39e0879c00f365579397b1ccb4935f",
+      "parent": "fixed",
+      "parent_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+      "edit": "FAMILY:any->moment",
+      "unavailable": false,
+      "self_edit_mode": "any",
+      "proposal_options": 15
+    },
+    {
+      "id": "A02",
+      "arm": "adaptive",
+      "generation": 3,
+      "code": [
+        [
+          "PARENT",
+          "latest"
+        ],
+        [
+          "FAMILY",
+          "structural"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "hash": "40f438cc8f638f72cfc6e2547e337a7bcc8a2fbf5fbdf91e6e240190086b0b0b",
+      "parent": "A00",
+      "parent_hash": "19fd49c276b89d7cd61eb70a294d61719b394382cc6b92137cbcd53c7d09e7bd",
+      "edit": "FAMILY:any->structural",
+      "unavailable": false,
+      "self_edit_mode": "any",
+      "proposal_options": 15
+    },
+    {
+      "id": "R02",
+      "arm": "random",
+      "generation": 3,
+      "code": [
+        [
+          "PARENT",
+          "best"
+        ],
+        [
+          "FAMILY",
+          "moment"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "hash": "c272bc1dc95ddda88b0c4e8e1e8f2fbbcafa13de79741b94f67bcfabe5378895",
+      "parent": "R01",
+      "parent_hash": "c1b561763a340f2ac4d9a570ea8fdbb4bb39e0879c00f365579397b1ccb4935f",
+      "edit": "PARENT:uniform->best",
+      "unavailable": false,
+      "self_edit_mode": "any",
+      "proposal_options": 15
+    }
+  ],
+  "editor_results": {
+    "fixed": {
+      "editor_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+      "editor_code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "any"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.018005245445293916,
+      "gains": [
+        0.03601049089058783,
+        0.0
+      ],
+      "cases": [
+        {
+          "task": "dev_MaleCNS_Lion",
+          "editor_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.6900669035232603,
+          "best_q": 0.7260773944138481,
+          "gain_q": 0.03601049089058783,
+          "best_rule_hash": "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+              "edit": "lr:lr012->lr_large",
+              "family": "learning_rate",
+              "q": 0.7260773944138481,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "learning_rate"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "4f8f49ec57fb548ae2d08656334ee63cc10d1376051158561a349deacc1b4bfc",
+              "edit": "softsign:4:eps4",
+              "family": "structural",
+              "q": 0.26183408249294504,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "4f8f49ec57fb548ae2d08656334ee63cc10d1376051158561a349deacc1b4bfc",
+              "child": "a27ce6366563fb30fee741bec159b6037cfacea67f40d9f2fdc44daea10a3634",
+              "edit": "memory_state:m",
+              "family": "structural",
+              "q": -0.005374460587298069,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "sign",
+                "r3"
+              ],
+              [
+                "r5",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r6",
+                "add",
+                "r4",
+                "r5"
+              ],
+              [
+                "r7",
+                "mul",
+                "lr_large",
+                "r6"
+              ],
+              [
+                "r8",
+                "neg",
+                "r7"
+              ],
+              [
+                "r9",
+                "mul",
+                "b99",
+                "m"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "b99"
+              ],
+              [
+                "r11",
+                "mul",
+                "r10",
+                "g"
+              ],
+              [
+                "r12",
+                "add",
+                "r9",
+                "r11"
+              ]
+            ],
+            [
+              "r8",
+              "r12",
+              "v"
+            ]
+          ],
+          "search_signature": "f11be241577291bdf843f4a5800feeb63900f134bbc24691d01025804a059ce7",
+          "executed_trace": [
+            [
+              "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+              "lr:lr012->lr_large",
+              "ok"
+            ],
+            [
+              "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "4f8f49ec57fb548ae2d08656334ee63cc10d1376051158561a349deacc1b4bfc",
+              "softsign:4:eps4",
+              "ok"
+            ],
+            [
+              "4f8f49ec57fb548ae2d08656334ee63cc10d1376051158561a349deacc1b4bfc",
+              "a27ce6366563fb30fee741bec159b6037cfacea67f40d9f2fdc44daea10a3634",
+              "memory_state:m",
+              "ok"
+            ]
+          ]
+        },
+        {
+          "task": "dev_rewired0_AdamW",
+          "editor_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5327178975093554,
+          "best_q": 0.5327178975093554,
+          "gain_q": 0.0,
+          "best_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "best_rule_origin": "start",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "09d9aab0db98fdbc6eaa4a4f59383e98d3333d282ac2a4b80d7a0e1854faaed0",
+              "edit": "memory_state:m",
+              "family": "structural",
+              "q": -0.008625061675593404,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "09d9aab0db98fdbc6eaa4a4f59383e98d3333d282ac2a4b80d7a0e1854faaed0",
+              "child": "30def95ee3bacd18b98aa1ef719aa3af556516b9eab6c623d5c13208110108b6",
+              "edit": "decay:20->wd_small",
+              "family": "decay",
+              "q": -0.008970374174750662,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "09d9aab0db98fdbc6eaa4a4f59383e98d3333d282ac2a4b80d7a0e1854faaed0",
+              "child": "96de5088a41c74a733da0ebaf4983f1acbe08a1460681afc0d659a1f7dc98898",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": -0.011855311483536468,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "mul",
+                "b2",
+                "v"
+              ],
+              [
+                "r5",
+                "sub",
+                "one",
+                "b2"
+              ],
+              [
+                "r6",
+                "square",
+                "g"
+              ],
+              [
+                "r7",
+                "mul",
+                "r5",
+                "r6"
+              ],
+              [
+                "r8",
+                "add",
+                "r4",
+                "r7"
+              ],
+              [
+                "r9",
+                "pow",
+                "b1",
+                "t"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "r9"
+              ],
+              [
+                "r11",
+                "div",
+                "r3",
+                "r10"
+              ],
+              [
+                "r12",
+                "pow",
+                "b2",
+                "t"
+              ],
+              [
+                "r13",
+                "sub",
+                "one",
+                "r12"
+              ],
+              [
+                "r14",
+                "div",
+                "r8",
+                "r13"
+              ],
+              [
+                "r15",
+                "sqrt",
+                "r14"
+              ],
+              [
+                "r16",
+                "add",
+                "r15",
+                "eps"
+              ],
+              [
+                "r17",
+                "div",
+                "r11",
+                "r16"
+              ],
+              [
+                "r18",
+                "mul",
+                "lr012",
+                "r17"
+              ],
+              [
+                "r19",
+                "neg",
+                "r18"
+              ],
+              [
+                "r20",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r21",
+                "mul",
+                "lr012",
+                "r20"
+              ],
+              [
+                "r22",
+                "sub",
+                "r19",
+                "r21"
+              ]
+            ],
+            [
+              "r22",
+              "r3",
+              "r8"
+            ]
+          ],
+          "search_signature": "f11be241577291bdf843f4a5800feeb63900f134bbc24691d01025804a059ce7",
+          "executed_trace": [
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "09d9aab0db98fdbc6eaa4a4f59383e98d3333d282ac2a4b80d7a0e1854faaed0",
+              "memory_state:m",
+              "ok"
+            ],
+            [
+              "09d9aab0db98fdbc6eaa4a4f59383e98d3333d282ac2a4b80d7a0e1854faaed0",
+              "30def95ee3bacd18b98aa1ef719aa3af556516b9eab6c623d5c13208110108b6",
+              "decay:20->wd_small",
+              "ok"
+            ],
+            [
+              "09d9aab0db98fdbc6eaa4a4f59383e98d3333d282ac2a4b80d7a0e1854faaed0",
+              "96de5088a41c74a733da0ebaf4983f1acbe08a1460681afc0d659a1f7dc98898",
+              "beta:b1->b95",
+              "ok"
+            ]
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "static_adaptive": {
+      "editor_hash": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+      "editor_code": [
+        [
+          "PARENT",
+          "best"
+        ],
+        [
+          "FAMILY",
+          "balanced"
+        ],
+        [
+          "FILTER",
+          "rare_family"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.0077369862015941315,
+      "gains": [
+        0.0,
+        0.015473972403188263
+      ],
+      "cases": [
+        {
+          "task": "dev_MaleCNS_Lion",
+          "editor_hash": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "balanced"
+            ],
+            [
+              "FILTER",
+              "rare_family"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.6900669035232603,
+          "best_q": 0.6900669035232603,
+          "gain_q": 0.0,
+          "best_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "best_rule_origin": "start",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.6834249185992278,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "3960e1c233c72589333d62997d7e711ef3f017ddcd099e06d7cb8f71ac5e1c67",
+              "edit": "decay:5->wd_small",
+              "family": "decay",
+              "q": 0.6485552955051466,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "fe0e8f89db00a604440af811d1769d419dfa8aed4f007f32c5ca6bc0d461c696",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.5170922556665802,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "sign",
+                "r3"
+              ],
+              [
+                "r5",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r6",
+                "add",
+                "r4",
+                "r5"
+              ],
+              [
+                "r7",
+                "mul",
+                "lr012",
+                "r6"
+              ],
+              [
+                "r8",
+                "neg",
+                "r7"
+              ],
+              [
+                "r9",
+                "mul",
+                "b99",
+                "m"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "b99"
+              ],
+              [
+                "r11",
+                "mul",
+                "r10",
+                "g"
+              ],
+              [
+                "r12",
+                "add",
+                "r9",
+                "r11"
+              ]
+            ],
+            [
+              "r8",
+              "r12",
+              "v"
+            ]
+          ],
+          "search_signature": "17c64eb4d37f8b3e937a7898975021be9eeb182ab0760359cf7ac6521f2932dd",
+          "executed_trace": [
+            [
+              "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+              "beta:b1->b95",
+              "ok"
+            ],
+            [
+              "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "3960e1c233c72589333d62997d7e711ef3f017ddcd099e06d7cb8f71ac5e1c67",
+              "decay:5->wd_small",
+              "ok"
+            ],
+            [
+              "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "fe0e8f89db00a604440af811d1769d419dfa8aed4f007f32c5ca6bc0d461c696",
+              "delta_scale:half",
+              "ok"
+            ]
+          ]
+        },
+        {
+          "task": "dev_rewired0_AdamW",
+          "editor_hash": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "balanced"
+            ],
+            [
+              "FILTER",
+              "rare_family"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5327178975093554,
+          "best_q": 0.5481918699125437,
+          "gain_q": 0.015473972403188263,
+          "best_rule_hash": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.41877219491369766,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "edit": "decay:20->wd_small",
+              "family": "decay",
+              "q": 0.5481918699125437,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "child": "4cbcdc07ec4024747369cc2d6b735c0b2ede27d20da6d1e23642434bf4b2aa8a",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.28639996117752986,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "mul",
+                "b2",
+                "v"
+              ],
+              [
+                "r5",
+                "sub",
+                "one",
+                "b2"
+              ],
+              [
+                "r6",
+                "square",
+                "g"
+              ],
+              [
+                "r7",
+                "mul",
+                "r5",
+                "r6"
+              ],
+              [
+                "r8",
+                "add",
+                "r4",
+                "r7"
+              ],
+              [
+                "r9",
+                "pow",
+                "b1",
+                "t"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "r9"
+              ],
+              [
+                "r11",
+                "div",
+                "r3",
+                "r10"
+              ],
+              [
+                "r12",
+                "pow",
+                "b2",
+                "t"
+              ],
+              [
+                "r13",
+                "sub",
+                "one",
+                "r12"
+              ],
+              [
+                "r14",
+                "div",
+                "r8",
+                "r13"
+              ],
+              [
+                "r15",
+                "sqrt",
+                "r14"
+              ],
+              [
+                "r16",
+                "add",
+                "r15",
+                "eps"
+              ],
+              [
+                "r17",
+                "div",
+                "r11",
+                "r16"
+              ],
+              [
+                "r18",
+                "mul",
+                "lr012",
+                "r17"
+              ],
+              [
+                "r19",
+                "neg",
+                "r18"
+              ],
+              [
+                "r20",
+                "mul",
+                "wd_small",
+                "w"
+              ],
+              [
+                "r21",
+                "mul",
+                "lr012",
+                "r20"
+              ],
+              [
+                "r22",
+                "sub",
+                "r19",
+                "r21"
+              ]
+            ],
+            [
+              "r22",
+              "r3",
+              "r8"
+            ]
+          ],
+          "search_signature": "17c64eb4d37f8b3e937a7898975021be9eeb182ab0760359cf7ac6521f2932dd",
+          "executed_trace": [
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "beta:b1->b95",
+              "ok"
+            ],
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "decay:20->wd_small",
+              "ok"
+            ],
+            [
+              "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "4cbcdc07ec4024747369cc2d6b735c0b2ede27d20da6d1e23642434bf4b2aa8a",
+              "delta_scale:half",
+              "ok"
+            ]
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "A00": {
+      "editor_hash": "19fd49c276b89d7cd61eb70a294d61719b394382cc6b92137cbcd53c7d09e7bd",
+      "editor_code": [
+        [
+          "PARENT",
+          "latest"
+        ],
+        [
+          "FAMILY",
+          "any"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.025742231646888047,
+      "gains": [
+        0.03601049089058783,
+        0.015473972403188263
+      ],
+      "cases": [
+        {
+          "task": "dev_MaleCNS_Lion",
+          "editor_hash": "19fd49c276b89d7cd61eb70a294d61719b394382cc6b92137cbcd53c7d09e7bd",
+          "editor_code": [
+            [
+              "PARENT",
+              "latest"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.6900669035232603,
+          "best_q": 0.7260773944138481,
+          "gain_q": 0.03601049089058783,
+          "best_rule_hash": "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+              "edit": "lr:lr012->lr_large",
+              "family": "learning_rate",
+              "q": 0.7260773944138481,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "learning_rate"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+              "child": "a73b3da45601dec1fbe8f1a069cacd1629c9aef7574d39949d303272fd57d5d9",
+              "edit": "decay:5->zero",
+              "family": "decay",
+              "q": 0.6442374372663198,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "a73b3da45601dec1fbe8f1a069cacd1629c9aef7574d39949d303272fd57d5d9",
+              "child": "d73ab9c6f84142dfe556a9a61a9c37da19d10e08490ad9a16922e358aafd99eb",
+              "edit": "memory_state:g",
+              "family": "structural",
+              "q": 0.263486777096572,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "sign",
+                "r3"
+              ],
+              [
+                "r5",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r6",
+                "add",
+                "r4",
+                "r5"
+              ],
+              [
+                "r7",
+                "mul",
+                "lr_large",
+                "r6"
+              ],
+              [
+                "r8",
+                "neg",
+                "r7"
+              ],
+              [
+                "r9",
+                "mul",
+                "b99",
+                "m"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "b99"
+              ],
+              [
+                "r11",
+                "mul",
+                "r10",
+                "g"
+              ],
+              [
+                "r12",
+                "add",
+                "r9",
+                "r11"
+              ]
+            ],
+            [
+              "r8",
+              "r12",
+              "v"
+            ]
+          ],
+          "search_signature": "2cb4e08927068d9da09c1e653375f569559c8572b895c6fd21097c09451ac481",
+          "executed_trace": [
+            [
+              "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+              "lr:lr012->lr_large",
+              "ok"
+            ],
+            [
+              "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+              "a73b3da45601dec1fbe8f1a069cacd1629c9aef7574d39949d303272fd57d5d9",
+              "decay:5->zero",
+              "ok"
+            ],
+            [
+              "a73b3da45601dec1fbe8f1a069cacd1629c9aef7574d39949d303272fd57d5d9",
+              "d73ab9c6f84142dfe556a9a61a9c37da19d10e08490ad9a16922e358aafd99eb",
+              "memory_state:g",
+              "ok"
+            ]
+          ]
+        },
+        {
+          "task": "dev_rewired0_AdamW",
+          "editor_hash": "19fd49c276b89d7cd61eb70a294d61719b394382cc6b92137cbcd53c7d09e7bd",
+          "editor_code": [
+            [
+              "PARENT",
+              "latest"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5327178975093554,
+          "best_q": 0.5481918699125437,
+          "gain_q": 0.015473972403188263,
+          "best_rule_hash": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "edit": "decay:20->wd_small",
+              "family": "decay",
+              "q": 0.5481918699125437,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "child": "5e8f30f5018106f627892de70e4031b9821686eb8da02c860bb7a98cb62b82ad",
+              "edit": "memory_state:g",
+              "family": "structural",
+              "q": 0.36312427019008364,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "5e8f30f5018106f627892de70e4031b9821686eb8da02c860bb7a98cb62b82ad",
+              "child": "19feb49e09ee1315aae9ff1577b5269b02ac2b0cad5fd65e14fdeb4e7f1c9bbe",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.22668517704085067,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "mul",
+                "b2",
+                "v"
+              ],
+              [
+                "r5",
+                "sub",
+                "one",
+                "b2"
+              ],
+              [
+                "r6",
+                "square",
+                "g"
+              ],
+              [
+                "r7",
+                "mul",
+                "r5",
+                "r6"
+              ],
+              [
+                "r8",
+                "add",
+                "r4",
+                "r7"
+              ],
+              [
+                "r9",
+                "pow",
+                "b1",
+                "t"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "r9"
+              ],
+              [
+                "r11",
+                "div",
+                "r3",
+                "r10"
+              ],
+              [
+                "r12",
+                "pow",
+                "b2",
+                "t"
+              ],
+              [
+                "r13",
+                "sub",
+                "one",
+                "r12"
+              ],
+              [
+                "r14",
+                "div",
+                "r8",
+                "r13"
+              ],
+              [
+                "r15",
+                "sqrt",
+                "r14"
+              ],
+              [
+                "r16",
+                "add",
+                "r15",
+                "eps"
+              ],
+              [
+                "r17",
+                "div",
+                "r11",
+                "r16"
+              ],
+              [
+                "r18",
+                "mul",
+                "lr012",
+                "r17"
+              ],
+              [
+                "r19",
+                "neg",
+                "r18"
+              ],
+              [
+                "r20",
+                "mul",
+                "wd_small",
+                "w"
+              ],
+              [
+                "r21",
+                "mul",
+                "lr012",
+                "r20"
+              ],
+              [
+                "r22",
+                "sub",
+                "r19",
+                "r21"
+              ]
+            ],
+            [
+              "r22",
+              "r3",
+              "r8"
+            ]
+          ],
+          "search_signature": "2cb4e08927068d9da09c1e653375f569559c8572b895c6fd21097c09451ac481",
+          "executed_trace": [
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "decay:20->wd_small",
+              "ok"
+            ],
+            [
+              "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "5e8f30f5018106f627892de70e4031b9821686eb8da02c860bb7a98cb62b82ad",
+              "memory_state:g",
+              "ok"
+            ],
+            [
+              "5e8f30f5018106f627892de70e4031b9821686eb8da02c860bb7a98cb62b82ad",
+              "19feb49e09ee1315aae9ff1577b5269b02ac2b0cad5fd65e14fdeb4e7f1c9bbe",
+              "beta:b1->b95",
+              "ok"
+            ]
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "R00": {
+      "editor_hash": "671123e712ab80d312521e650c3b54e81bcdd5b38d288ba0b41943676fd56fcc",
+      "editor_code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "any"
+        ],
+        [
+          "PICK",
+          "complexity"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.0,
+      "gains": [
+        0.0,
+        0.0
+      ],
+      "cases": [
+        {
+          "task": "dev_MaleCNS_Lion",
+          "editor_hash": "671123e712ab80d312521e650c3b54e81bcdd5b38d288ba0b41943676fd56fcc",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "complexity"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.6900669035232603,
+          "best_q": 0.6900669035232603,
+          "gain_q": 0.0,
+          "best_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "best_rule_origin": "start",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+              "edit": "memory_state:g",
+              "family": "structural",
+              "q": 0.13917040779027223,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "b893cb03c7d71ee74d630dfcda6b370b277d95d51a346a0c6b4edd56e6b3b7db",
+              "edit": "memory_state:m",
+              "family": "structural",
+              "q": 0.11246952796831822,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "duplicate",
+                    "hash": "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+                    "edit": "memory_state:g"
+                  }
+                ],
+                "attempts": 2,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "b893cb03c7d71ee74d630dfcda6b370b277d95d51a346a0c6b4edd56e6b3b7db",
+              "child": "242582f151091586bea2c14ade3c16917599c0148839f8f6a864769dbdbc84af",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.11246952796831822,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "sign",
+                "r3"
+              ],
+              [
+                "r5",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r6",
+                "add",
+                "r4",
+                "r5"
+              ],
+              [
+                "r7",
+                "mul",
+                "lr012",
+                "r6"
+              ],
+              [
+                "r8",
+                "neg",
+                "r7"
+              ],
+              [
+                "r9",
+                "mul",
+                "b99",
+                "m"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "b99"
+              ],
+              [
+                "r11",
+                "mul",
+                "r10",
+                "g"
+              ],
+              [
+                "r12",
+                "add",
+                "r9",
+                "r11"
+              ]
+            ],
+            [
+              "r8",
+              "r12",
+              "v"
+            ]
+          ],
+          "search_signature": "f664962d44dbd8de28b49bd1f451ce832a1d42862c38229c8ffa72e51a408db4",
+          "executed_trace": [
+            [
+              "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+              "memory_state:g",
+              "ok"
+            ],
+            [
+              "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "b893cb03c7d71ee74d630dfcda6b370b277d95d51a346a0c6b4edd56e6b3b7db",
+              "memory_state:m",
+              "ok"
+            ],
+            [
+              "b893cb03c7d71ee74d630dfcda6b370b277d95d51a346a0c6b4edd56e6b3b7db",
+              "242582f151091586bea2c14ade3c16917599c0148839f8f6a864769dbdbc84af",
+              "beta:b1->b95",
+              "ok"
+            ]
+          ]
+        },
+        {
+          "task": "dev_rewired0_AdamW",
+          "editor_hash": "671123e712ab80d312521e650c3b54e81bcdd5b38d288ba0b41943676fd56fcc",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "complexity"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5327178975093554,
+          "best_q": 0.5327178975093554,
+          "gain_q": 0.0,
+          "best_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "best_rule_origin": "start",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.41877219491369766,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "child": "cc0a7289a87b5223c423b1a86dc550300ac8632cae43aedb4de8c7812f3c135f",
+              "edit": "decay:20->wd_small",
+              "family": "decay",
+              "q": 0.42584822939445166,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "6d78a4122e8d471aa3d602ebbfbd6e20a6667a0e618b020bc083e46266f52ed5",
+                    "edit": "beta:b2->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "9169bfaf067098cb01bcdeffa96972729477f323b9c77c8b1d2edffb05de8262",
+                    "edit": "beta:b2->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "duplicate",
+                    "hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+                    "edit": "beta:b95->b1"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "1b2f50cccc6c0f727169d30a07fcc2ec7eee35d21ef6ff3f6e07b2ff1a2e6639",
+                    "edit": "beta:b95->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 5,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "child": "fe645e04a75195d139ded93d325b6cda09ab29979be3c71032eca42758ae9dd8",
+              "edit": "decay:20->zero",
+              "family": "decay",
+              "q": 0.4386527730822728,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "6d78a4122e8d471aa3d602ebbfbd6e20a6667a0e618b020bc083e46266f52ed5",
+                    "edit": "beta:b2->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "9169bfaf067098cb01bcdeffa96972729477f323b9c77c8b1d2edffb05de8262",
+                    "edit": "beta:b2->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "duplicate",
+                    "hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+                    "edit": "beta:b95->b1"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "1b2f50cccc6c0f727169d30a07fcc2ec7eee35d21ef6ff3f6e07b2ff1a2e6639",
+                    "edit": "beta:b95->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "duplicate",
+                    "hash": "cc0a7289a87b5223c423b1a86dc550300ac8632cae43aedb4de8c7812f3c135f",
+                    "edit": "decay:20->wd_small"
+                  }
+                ],
+                "attempts": 6,
+                "chosen_family": "decay"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "mul",
+                "b2",
+                "v"
+              ],
+              [
+                "r5",
+                "sub",
+                "one",
+                "b2"
+              ],
+              [
+                "r6",
+                "square",
+                "g"
+              ],
+              [
+                "r7",
+                "mul",
+                "r5",
+                "r6"
+              ],
+              [
+                "r8",
+                "add",
+                "r4",
+                "r7"
+              ],
+              [
+                "r9",
+                "pow",
+                "b1",
+                "t"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "r9"
+              ],
+              [
+                "r11",
+                "div",
+                "r3",
+                "r10"
+              ],
+              [
+                "r12",
+                "pow",
+                "b2",
+                "t"
+              ],
+              [
+                "r13",
+                "sub",
+                "one",
+                "r12"
+              ],
+              [
+                "r14",
+                "div",
+                "r8",
+                "r13"
+              ],
+              [
+                "r15",
+                "sqrt",
+                "r14"
+              ],
+              [
+                "r16",
+                "add",
+                "r15",
+                "eps"
+              ],
+              [
+                "r17",
+                "div",
+                "r11",
+                "r16"
+              ],
+              [
+                "r18",
+                "mul",
+                "lr012",
+                "r17"
+              ],
+              [
+                "r19",
+                "neg",
+                "r18"
+              ],
+              [
+                "r20",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r21",
+                "mul",
+                "lr012",
+                "r20"
+              ],
+              [
+                "r22",
+                "sub",
+                "r19",
+                "r21"
+              ]
+            ],
+            [
+              "r22",
+              "r3",
+              "r8"
+            ]
+          ],
+          "search_signature": "f664962d44dbd8de28b49bd1f451ce832a1d42862c38229c8ffa72e51a408db4",
+          "executed_trace": [
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "beta:b1->b95",
+              "ok"
+            ],
+            [
+              "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "cc0a7289a87b5223c423b1a86dc550300ac8632cae43aedb4de8c7812f3c135f",
+              "decay:20->wd_small",
+              "ok"
+            ],
+            [
+              "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "fe645e04a75195d139ded93d325b6cda09ab29979be3c71032eca42758ae9dd8",
+              "decay:20->zero",
+              "ok"
+            ]
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "A01": {
+      "editor_hash": "36f852bc2dd0ae7a10841d285a2b50c9a529a3a99a4305a41b43488b66874dfa",
+      "editor_code": [
+        [
+          "PARENT",
+          "latest"
+        ],
+        [
+          "FAMILY",
+          "balanced"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.0,
+      "gains": [
+        0.0,
+        0.0
+      ],
+      "cases": [
+        {
+          "task": "dev_MaleCNS_Lion",
+          "editor_hash": "36f852bc2dd0ae7a10841d285a2b50c9a529a3a99a4305a41b43488b66874dfa",
+          "editor_code": [
+            [
+              "PARENT",
+              "latest"
+            ],
+            [
+              "FAMILY",
+              "balanced"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.6900669035232603,
+          "best_q": 0.6900669035232603,
+          "gain_q": 0.0,
+          "best_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "best_rule_origin": "start",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.6834249185992278,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+              "child": "c1e006a120cb83cfc0f902c24cecf92a1b2cc731a75bf2f77dbe3acf8bc23280",
+              "edit": "decay:5->wd_small",
+              "family": "decay",
+              "q": 0.6871860956455651,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "c1e006a120cb83cfc0f902c24cecf92a1b2cc731a75bf2f77dbe3acf8bc23280",
+              "child": "ae0d09e9f427da4ce77410e0d2b7fec4fea9b9131f66e9bf9838db3e8dd27c60",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.5250408606977317,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "sign",
+                "r3"
+              ],
+              [
+                "r5",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r6",
+                "add",
+                "r4",
+                "r5"
+              ],
+              [
+                "r7",
+                "mul",
+                "lr012",
+                "r6"
+              ],
+              [
+                "r8",
+                "neg",
+                "r7"
+              ],
+              [
+                "r9",
+                "mul",
+                "b99",
+                "m"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "b99"
+              ],
+              [
+                "r11",
+                "mul",
+                "r10",
+                "g"
+              ],
+              [
+                "r12",
+                "add",
+                "r9",
+                "r11"
+              ]
+            ],
+            [
+              "r8",
+              "r12",
+              "v"
+            ]
+          ],
+          "search_signature": "8ae774a9510fa9baa54a456ea50fad8b9e9dcb3193d4c59ed88ba87b3992d592",
+          "executed_trace": [
+            [
+              "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+              "beta:b1->b95",
+              "ok"
+            ],
+            [
+              "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+              "c1e006a120cb83cfc0f902c24cecf92a1b2cc731a75bf2f77dbe3acf8bc23280",
+              "decay:5->wd_small",
+              "ok"
+            ],
+            [
+              "c1e006a120cb83cfc0f902c24cecf92a1b2cc731a75bf2f77dbe3acf8bc23280",
+              "ae0d09e9f427da4ce77410e0d2b7fec4fea9b9131f66e9bf9838db3e8dd27c60",
+              "delta_scale:half",
+              "ok"
+            ]
+          ]
+        },
+        {
+          "task": "dev_rewired0_AdamW",
+          "editor_hash": "36f852bc2dd0ae7a10841d285a2b50c9a529a3a99a4305a41b43488b66874dfa",
+          "editor_code": [
+            [
+              "PARENT",
+              "latest"
+            ],
+            [
+              "FAMILY",
+              "balanced"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5327178975093554,
+          "best_q": 0.5327178975093554,
+          "gain_q": 0.0,
+          "best_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "best_rule_origin": "start",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.41877219491369766,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "child": "cc0a7289a87b5223c423b1a86dc550300ac8632cae43aedb4de8c7812f3c135f",
+              "edit": "decay:20->wd_small",
+              "family": "decay",
+              "q": 0.42584822939445166,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "cc0a7289a87b5223c423b1a86dc550300ac8632cae43aedb4de8c7812f3c135f",
+              "child": "e94df8c916dea720dbf80912bc5fbe33f6d948ffba1129a3c599cefc97575bcd",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.2092334453569169,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "mul",
+                "b2",
+                "v"
+              ],
+              [
+                "r5",
+                "sub",
+                "one",
+                "b2"
+              ],
+              [
+                "r6",
+                "square",
+                "g"
+              ],
+              [
+                "r7",
+                "mul",
+                "r5",
+                "r6"
+              ],
+              [
+                "r8",
+                "add",
+                "r4",
+                "r7"
+              ],
+              [
+                "r9",
+                "pow",
+                "b1",
+                "t"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "r9"
+              ],
+              [
+                "r11",
+                "div",
+                "r3",
+                "r10"
+              ],
+              [
+                "r12",
+                "pow",
+                "b2",
+                "t"
+              ],
+              [
+                "r13",
+                "sub",
+                "one",
+                "r12"
+              ],
+              [
+                "r14",
+                "div",
+                "r8",
+                "r13"
+              ],
+              [
+                "r15",
+                "sqrt",
+                "r14"
+              ],
+              [
+                "r16",
+                "add",
+                "r15",
+                "eps"
+              ],
+              [
+                "r17",
+                "div",
+                "r11",
+                "r16"
+              ],
+              [
+                "r18",
+                "mul",
+                "lr012",
+                "r17"
+              ],
+              [
+                "r19",
+                "neg",
+                "r18"
+              ],
+              [
+                "r20",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r21",
+                "mul",
+                "lr012",
+                "r20"
+              ],
+              [
+                "r22",
+                "sub",
+                "r19",
+                "r21"
+              ]
+            ],
+            [
+              "r22",
+              "r3",
+              "r8"
+            ]
+          ],
+          "search_signature": "8ae774a9510fa9baa54a456ea50fad8b9e9dcb3193d4c59ed88ba87b3992d592",
+          "executed_trace": [
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "beta:b1->b95",
+              "ok"
+            ],
+            [
+              "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "cc0a7289a87b5223c423b1a86dc550300ac8632cae43aedb4de8c7812f3c135f",
+              "decay:20->wd_small",
+              "ok"
+            ],
+            [
+              "cc0a7289a87b5223c423b1a86dc550300ac8632cae43aedb4de8c7812f3c135f",
+              "e94df8c916dea720dbf80912bc5fbe33f6d948ffba1129a3c599cefc97575bcd",
+              "delta_scale:half",
+              "ok"
+            ]
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "R01": {
+      "editor_hash": "c1b561763a340f2ac4d9a570ea8fdbb4bb39e0879c00f365579397b1ccb4935f",
+      "editor_code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "moment"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.003786815029709567,
+      "gains": [
+        0.007573630059419134,
+        0.0
+      ],
+      "cases": [
+        {
+          "task": "dev_MaleCNS_Lion",
+          "editor_hash": "c1b561763a340f2ac4d9a570ea8fdbb4bb39e0879c00f365579397b1ccb4935f",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "moment"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.6900669035232603,
+          "best_q": 0.6976405335826794,
+          "gain_q": 0.007573630059419134,
+          "best_rule_hash": "1812d63a84437cd2092339878e430fcea8b9ec1f1ca383c9fa4e5d5c0056c0c5",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.6834249185992278,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "9f02207afee19fb2ad2fa4d8b4b1ceb3bce11fb0f1ea76a6a397909afbfb5e46",
+              "edit": "beta:b1->b99",
+              "family": "moment",
+              "q": 0.6497884693351261,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "9f02207afee19fb2ad2fa4d8b4b1ceb3bce11fb0f1ea76a6a397909afbfb5e46",
+              "child": "1812d63a84437cd2092339878e430fcea8b9ec1f1ca383c9fa4e5d5c0056c0c5",
+              "edit": "beta:b99->b95",
+              "family": "moment",
+              "q": 0.6976405335826794,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b95",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b95"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "sign",
+                "r3"
+              ],
+              [
+                "r5",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r6",
+                "add",
+                "r4",
+                "r5"
+              ],
+              [
+                "r7",
+                "mul",
+                "lr012",
+                "r6"
+              ],
+              [
+                "r8",
+                "neg",
+                "r7"
+              ],
+              [
+                "r9",
+                "mul",
+                "b95",
+                "m"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "b95"
+              ],
+              [
+                "r11",
+                "mul",
+                "r10",
+                "g"
+              ],
+              [
+                "r12",
+                "add",
+                "r9",
+                "r11"
+              ]
+            ],
+            [
+              "r8",
+              "r12",
+              "v"
+            ]
+          ],
+          "search_signature": "2f1b8ba6c2b477271cf7804b7c192cb3394bd92ab2752a17991104af6cec194a",
+          "executed_trace": [
+            [
+              "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+              "beta:b1->b95",
+              "ok"
+            ],
+            [
+              "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "9f02207afee19fb2ad2fa4d8b4b1ceb3bce11fb0f1ea76a6a397909afbfb5e46",
+              "beta:b1->b99",
+              "ok"
+            ],
+            [
+              "9f02207afee19fb2ad2fa4d8b4b1ceb3bce11fb0f1ea76a6a397909afbfb5e46",
+              "1812d63a84437cd2092339878e430fcea8b9ec1f1ca383c9fa4e5d5c0056c0c5",
+              "beta:b99->b95",
+              "ok"
+            ]
+          ]
+        },
+        {
+          "task": "dev_rewired0_AdamW",
+          "editor_hash": "c1b561763a340f2ac4d9a570ea8fdbb4bb39e0879c00f365579397b1ccb4935f",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "moment"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5327178975093554,
+          "best_q": 0.5327178975093554,
+          "gain_q": 0.0,
+          "best_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "best_rule_origin": "start",
+          "generated_rules": 1,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+              "edit": "beta:b2->b99",
+              "family": "moment",
+              "q": 0.5070389341201135,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "1b2f50cccc6c0f727169d30a07fcc2ec7eee35d21ef6ff3f6e07b2ff1a2e6639",
+                    "edit": "beta:b1->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "2d0b5c6f995f494e1beafc544f88f87fd046bd9c4cd7e7d5f97980a3b0f31bd6",
+                    "edit": "beta:b2->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 3,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "no_viable_candidate",
+              "parent": "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+              "details": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "5abb4397addb057e45849bec2fe5ce4d7923ff2541eadb21c6d4f87bf8876822",
+                    "edit": "beta:b99->b1",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "9169bfaf067098cb01bcdeffa96972729477f323b9c77c8b1d2edffb05de8262",
+                    "edit": "beta:b1->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "8ab0e78485f82b5e263b3c902e75e8eb323cc940802d302cc401872c1d0902ec",
+                    "edit": "beta:b1->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "2d0b5c6f995f494e1beafc544f88f87fd046bd9c4cd7e7d5f97980a3b0f31bd6",
+                    "edit": "beta:b99->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 4
+              }
+            },
+            {
+              "step": 2,
+              "status": "no_viable_candidate",
+              "parent": "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+              "details": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "2d0b5c6f995f494e1beafc544f88f87fd046bd9c4cd7e7d5f97980a3b0f31bd6",
+                    "edit": "beta:b99->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "5abb4397addb057e45849bec2fe5ce4d7923ff2541eadb21c6d4f87bf8876822",
+                    "edit": "beta:b99->b1",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "8ab0e78485f82b5e263b3c902e75e8eb323cc940802d302cc401872c1d0902ec",
+                    "edit": "beta:b1->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "9169bfaf067098cb01bcdeffa96972729477f323b9c77c8b1d2edffb05de8262",
+                    "edit": "beta:b1->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 4
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "mul",
+                "b2",
+                "v"
+              ],
+              [
+                "r5",
+                "sub",
+                "one",
+                "b2"
+              ],
+              [
+                "r6",
+                "square",
+                "g"
+              ],
+              [
+                "r7",
+                "mul",
+                "r5",
+                "r6"
+              ],
+              [
+                "r8",
+                "add",
+                "r4",
+                "r7"
+              ],
+              [
+                "r9",
+                "pow",
+                "b1",
+                "t"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "r9"
+              ],
+              [
+                "r11",
+                "div",
+                "r3",
+                "r10"
+              ],
+              [
+                "r12",
+                "pow",
+                "b2",
+                "t"
+              ],
+              [
+                "r13",
+                "sub",
+                "one",
+                "r12"
+              ],
+              [
+                "r14",
+                "div",
+                "r8",
+                "r13"
+              ],
+              [
+                "r15",
+                "sqrt",
+                "r14"
+              ],
+              [
+                "r16",
+                "add",
+                "r15",
+                "eps"
+              ],
+              [
+                "r17",
+                "div",
+                "r11",
+                "r16"
+              ],
+              [
+                "r18",
+                "mul",
+                "lr012",
+                "r17"
+              ],
+              [
+                "r19",
+                "neg",
+                "r18"
+              ],
+              [
+                "r20",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r21",
+                "mul",
+                "lr012",
+                "r20"
+              ],
+              [
+                "r22",
+                "sub",
+                "r19",
+                "r21"
+              ]
+            ],
+            [
+              "r22",
+              "r3",
+              "r8"
+            ]
+          ],
+          "search_signature": "2f1b8ba6c2b477271cf7804b7c192cb3394bd92ab2752a17991104af6cec194a",
+          "executed_trace": [
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+              "beta:b2->b99",
+              "ok"
+            ],
+            [
+              "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+              null,
+              null,
+              "no_viable_candidate"
+            ],
+            [
+              "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+              null,
+              null,
+              "no_viable_candidate"
+            ]
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "A02": {
+      "editor_hash": "40f438cc8f638f72cfc6e2547e337a7bcc8a2fbf5fbdf91e6e240190086b0b0b",
+      "editor_code": [
+        [
+          "PARENT",
+          "latest"
+        ],
+        [
+          "FAMILY",
+          "structural"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.0,
+      "gains": [
+        0.0,
+        0.0
+      ],
+      "cases": [
+        {
+          "task": "dev_MaleCNS_Lion",
+          "editor_hash": "40f438cc8f638f72cfc6e2547e337a7bcc8a2fbf5fbdf91e6e240190086b0b0b",
+          "editor_code": [
+            [
+              "PARENT",
+              "latest"
+            ],
+            [
+              "FAMILY",
+              "structural"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.6900669035232603,
+          "best_q": 0.6900669035232603,
+          "gain_q": 0.0,
+          "best_rule_hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+          "best_rule_origin": "start",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "3fe561e60655cf08945c42f1d60e8bd978d83bdfe61702058f11121547c7dfb7",
+              "edit": "softsign:4:eps6",
+              "family": "structural",
+              "q": 0.6673174010750803,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "3fe561e60655cf08945c42f1d60e8bd978d83bdfe61702058f11121547c7dfb7",
+              "child": "7c9cce7cf75b5caeff326a21e1f2e364f1a2dbc96b580cfc6f5e618d25650816",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.4993728000680242,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "7c9cce7cf75b5caeff326a21e1f2e364f1a2dbc96b580cfc6f5e618d25650816",
+              "child": "fdbee15732498ae4e9d6894c2f3a2e96f205c926bbd7c05a9af00ee1388f7eac",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.13011633813993695,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "sign",
+                "r3"
+              ],
+              [
+                "r5",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r6",
+                "add",
+                "r4",
+                "r5"
+              ],
+              [
+                "r7",
+                "mul",
+                "lr012",
+                "r6"
+              ],
+              [
+                "r8",
+                "neg",
+                "r7"
+              ],
+              [
+                "r9",
+                "mul",
+                "b99",
+                "m"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "b99"
+              ],
+              [
+                "r11",
+                "mul",
+                "r10",
+                "g"
+              ],
+              [
+                "r12",
+                "add",
+                "r9",
+                "r11"
+              ]
+            ],
+            [
+              "r8",
+              "r12",
+              "v"
+            ]
+          ],
+          "search_signature": "75f02ce5545888305809905384021a06d6590bbf829ce7f695c7bc01223ce16a",
+          "executed_trace": [
+            [
+              "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "3fe561e60655cf08945c42f1d60e8bd978d83bdfe61702058f11121547c7dfb7",
+              "softsign:4:eps6",
+              "ok"
+            ],
+            [
+              "3fe561e60655cf08945c42f1d60e8bd978d83bdfe61702058f11121547c7dfb7",
+              "7c9cce7cf75b5caeff326a21e1f2e364f1a2dbc96b580cfc6f5e618d25650816",
+              "delta_scale:half",
+              "ok"
+            ],
+            [
+              "7c9cce7cf75b5caeff326a21e1f2e364f1a2dbc96b580cfc6f5e618d25650816",
+              "fdbee15732498ae4e9d6894c2f3a2e96f205c926bbd7c05a9af00ee1388f7eac",
+              "delta_scale:half",
+              "ok"
+            ]
+          ]
+        },
+        {
+          "task": "dev_rewired0_AdamW",
+          "editor_hash": "40f438cc8f638f72cfc6e2547e337a7bcc8a2fbf5fbdf91e6e240190086b0b0b",
+          "editor_code": [
+            [
+              "PARENT",
+              "latest"
+            ],
+            [
+              "FAMILY",
+              "structural"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5327178975093554,
+          "best_q": 0.5327178975093554,
+          "gain_q": 0.0,
+          "best_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "best_rule_origin": "start",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "f1ff70a1b620a640604e6d41c02ceefb0f10fd42026ff853907b1bbe9746f2c5",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.2661511036599634,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "931461ab0bccae96931e342a3fea62c0ec8b0a36c5d197632cfa6b90662cabba",
+                    "edit": "delta_scale:two",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 2,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "f1ff70a1b620a640604e6d41c02ceefb0f10fd42026ff853907b1bbe9746f2c5",
+              "child": "74f3b2a697efe44eec58562ac852eeef36eb11d55800a1e37570f7ef7268eaa3",
+              "edit": "beta:b2->b95",
+              "family": "moment",
+              "q": 0.22252582679134003,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "74f3b2a697efe44eec58562ac852eeef36eb11d55800a1e37570f7ef7268eaa3",
+              "child": "ab54b6f6ac6388047b65ecca549b20b255e6977c76f7931e96d7eb1219ca517e",
+              "edit": "lr:lr012->lr",
+              "family": "learning_rate",
+              "q": 0.04381843930148199,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "learning_rate"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "mul",
+                "b2",
+                "v"
+              ],
+              [
+                "r5",
+                "sub",
+                "one",
+                "b2"
+              ],
+              [
+                "r6",
+                "square",
+                "g"
+              ],
+              [
+                "r7",
+                "mul",
+                "r5",
+                "r6"
+              ],
+              [
+                "r8",
+                "add",
+                "r4",
+                "r7"
+              ],
+              [
+                "r9",
+                "pow",
+                "b1",
+                "t"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "r9"
+              ],
+              [
+                "r11",
+                "div",
+                "r3",
+                "r10"
+              ],
+              [
+                "r12",
+                "pow",
+                "b2",
+                "t"
+              ],
+              [
+                "r13",
+                "sub",
+                "one",
+                "r12"
+              ],
+              [
+                "r14",
+                "div",
+                "r8",
+                "r13"
+              ],
+              [
+                "r15",
+                "sqrt",
+                "r14"
+              ],
+              [
+                "r16",
+                "add",
+                "r15",
+                "eps"
+              ],
+              [
+                "r17",
+                "div",
+                "r11",
+                "r16"
+              ],
+              [
+                "r18",
+                "mul",
+                "lr012",
+                "r17"
+              ],
+              [
+                "r19",
+                "neg",
+                "r18"
+              ],
+              [
+                "r20",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r21",
+                "mul",
+                "lr012",
+                "r20"
+              ],
+              [
+                "r22",
+                "sub",
+                "r19",
+                "r21"
+              ]
+            ],
+            [
+              "r22",
+              "r3",
+              "r8"
+            ]
+          ],
+          "search_signature": "75f02ce5545888305809905384021a06d6590bbf829ce7f695c7bc01223ce16a",
+          "executed_trace": [
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "f1ff70a1b620a640604e6d41c02ceefb0f10fd42026ff853907b1bbe9746f2c5",
+              "delta_scale:half",
+              "ok"
+            ],
+            [
+              "f1ff70a1b620a640604e6d41c02ceefb0f10fd42026ff853907b1bbe9746f2c5",
+              "74f3b2a697efe44eec58562ac852eeef36eb11d55800a1e37570f7ef7268eaa3",
+              "beta:b2->b95",
+              "ok"
+            ],
+            [
+              "74f3b2a697efe44eec58562ac852eeef36eb11d55800a1e37570f7ef7268eaa3",
+              "ab54b6f6ac6388047b65ecca549b20b255e6977c76f7931e96d7eb1219ca517e",
+              "lr:lr012->lr",
+              "ok"
+            ]
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "R02": {
+      "editor_hash": "c272bc1dc95ddda88b0c4e8e1e8f2fbbcafa13de79741b94f67bcfabe5378895",
+      "editor_code": [
+        [
+          "PARENT",
+          "best"
+        ],
+        [
+          "FAMILY",
+          "moment"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.0216427518499982,
+      "gains": [
+        0.0432855036999964,
+        0.0
+      ],
+      "cases": [
+        {
+          "task": "dev_MaleCNS_Lion",
+          "editor_hash": "c272bc1dc95ddda88b0c4e8e1e8f2fbbcafa13de79741b94f67bcfabe5378895",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "moment"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.6900669035232603,
+          "best_q": 0.7333524072232567,
+          "gain_q": 0.0432855036999964,
+          "best_rule_hash": "7cae2b9406de91fc4cda7923230beeb09a30bbce20ddd08338882c8e4e4ae3e6",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "child": "7cae2b9406de91fc4cda7923230beeb09a30bbce20ddd08338882c8e4e4ae3e6",
+              "edit": "beta:b99->b95",
+              "family": "moment",
+              "q": 0.7333524072232567,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "7cae2b9406de91fc4cda7923230beeb09a30bbce20ddd08338882c8e4e4ae3e6",
+              "child": "1812d63a84437cd2092339878e430fcea8b9ec1f1ca383c9fa4e5d5c0056c0c5",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.6976405335826794,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "7cae2b9406de91fc4cda7923230beeb09a30bbce20ddd08338882c8e4e4ae3e6",
+              "child": "2ece38960b0f40634f5ed094e4eb1dd4fa88374722d693a68a4851e61cf6db50",
+              "edit": "beta:b95->b1",
+              "family": "moment",
+              "q": 0.64542432262643,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "duplicate",
+                    "hash": "1812d63a84437cd2092339878e430fcea8b9ec1f1ca383c9fa4e5d5c0056c0c5",
+                    "edit": "beta:b1->b95"
+                  }
+                ],
+                "attempts": 2,
+                "chosen_family": "moment"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "sign",
+                "r3"
+              ],
+              [
+                "r5",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r6",
+                "add",
+                "r4",
+                "r5"
+              ],
+              [
+                "r7",
+                "mul",
+                "lr012",
+                "r6"
+              ],
+              [
+                "r8",
+                "neg",
+                "r7"
+              ],
+              [
+                "r9",
+                "mul",
+                "b95",
+                "m"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "b95"
+              ],
+              [
+                "r11",
+                "mul",
+                "r10",
+                "g"
+              ],
+              [
+                "r12",
+                "add",
+                "r9",
+                "r11"
+              ]
+            ],
+            [
+              "r8",
+              "r12",
+              "v"
+            ]
+          ],
+          "search_signature": "d5a5276d3e67b9979c671f78a9af090ae1700085002a715259899d5d38374a00",
+          "executed_trace": [
+            [
+              "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+              "7cae2b9406de91fc4cda7923230beeb09a30bbce20ddd08338882c8e4e4ae3e6",
+              "beta:b99->b95",
+              "ok"
+            ],
+            [
+              "7cae2b9406de91fc4cda7923230beeb09a30bbce20ddd08338882c8e4e4ae3e6",
+              "1812d63a84437cd2092339878e430fcea8b9ec1f1ca383c9fa4e5d5c0056c0c5",
+              "beta:b1->b95",
+              "ok"
+            ],
+            [
+              "7cae2b9406de91fc4cda7923230beeb09a30bbce20ddd08338882c8e4e4ae3e6",
+              "2ece38960b0f40634f5ed094e4eb1dd4fa88374722d693a68a4851e61cf6db50",
+              "beta:b95->b1",
+              "ok"
+            ]
+          ]
+        },
+        {
+          "task": "dev_rewired0_AdamW",
+          "editor_hash": "c272bc1dc95ddda88b0c4e8e1e8f2fbbcafa13de79741b94f67bcfabe5378895",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "moment"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.5327178975093554,
+          "best_q": 0.5327178975093554,
+          "gain_q": 0.0,
+          "best_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "best_rule_origin": "start",
+          "generated_rules": 2,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.41877219491369766,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "1b2f50cccc6c0f727169d30a07fcc2ec7eee35d21ef6ff3f6e07b2ff1a2e6639",
+                    "edit": "beta:b1->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 2,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+              "edit": "beta:b2->b99",
+              "family": "moment",
+              "q": 0.5070389341201135,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "duplicate",
+                    "hash": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+                    "edit": "beta:b1->b95"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "2d0b5c6f995f494e1beafc544f88f87fd046bd9c4cd7e7d5f97980a3b0f31bd6",
+                    "edit": "beta:b2->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "1b2f50cccc6c0f727169d30a07fcc2ec7eee35d21ef6ff3f6e07b2ff1a2e6639",
+                    "edit": "beta:b1->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 4,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 2,
+              "status": "no_viable_candidate",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "details": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "2d0b5c6f995f494e1beafc544f88f87fd046bd9c4cd7e7d5f97980a3b0f31bd6",
+                    "edit": "beta:b2->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "1b2f50cccc6c0f727169d30a07fcc2ec7eee35d21ef6ff3f6e07b2ff1a2e6639",
+                    "edit": "beta:b1->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "duplicate",
+                    "hash": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+                    "edit": "beta:b1->b95"
+                  },
+                  {
+                    "reason": "duplicate",
+                    "hash": "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+                    "edit": "beta:b2->b99"
+                  }
+                ],
+                "attempts": 4
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "mul",
+                "b2",
+                "v"
+              ],
+              [
+                "r5",
+                "sub",
+                "one",
+                "b2"
+              ],
+              [
+                "r6",
+                "square",
+                "g"
+              ],
+              [
+                "r7",
+                "mul",
+                "r5",
+                "r6"
+              ],
+              [
+                "r8",
+                "add",
+                "r4",
+                "r7"
+              ],
+              [
+                "r9",
+                "pow",
+                "b1",
+                "t"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "r9"
+              ],
+              [
+                "r11",
+                "div",
+                "r3",
+                "r10"
+              ],
+              [
+                "r12",
+                "pow",
+                "b2",
+                "t"
+              ],
+              [
+                "r13",
+                "sub",
+                "one",
+                "r12"
+              ],
+              [
+                "r14",
+                "div",
+                "r8",
+                "r13"
+              ],
+              [
+                "r15",
+                "sqrt",
+                "r14"
+              ],
+              [
+                "r16",
+                "add",
+                "r15",
+                "eps"
+              ],
+              [
+                "r17",
+                "div",
+                "r11",
+                "r16"
+              ],
+              [
+                "r18",
+                "mul",
+                "lr012",
+                "r17"
+              ],
+              [
+                "r19",
+                "neg",
+                "r18"
+              ],
+              [
+                "r20",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r21",
+                "mul",
+                "lr012",
+                "r20"
+              ],
+              [
+                "r22",
+                "sub",
+                "r19",
+                "r21"
+              ]
+            ],
+            [
+              "r22",
+              "r3",
+              "r8"
+            ]
+          ],
+          "search_signature": "d5a5276d3e67b9979c671f78a9af090ae1700085002a715259899d5d38374a00",
+          "executed_trace": [
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "beta:b1->b95",
+              "ok"
+            ],
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+              "beta:b2->b99",
+              "ok"
+            ],
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              null,
+              null,
+              "no_viable_candidate"
+            ]
+          ]
+        }
+      ],
+      "case_count": 2
+    }
+  },
+  "meta_attempts": [],
+  "finalists": {
+    "fixed": "fixed",
+    "static_adaptive": "static_adaptive",
+    "adaptive": "A00",
+    "random": "R02"
+  },
+  "transfer_results": {
+    "fixed": {
+      "editor_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+      "editor_code": [
+        [
+          "PARENT",
+          "uniform"
+        ],
+        [
+          "FAMILY",
+          "any"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.017989758021294544,
+      "gains": [
+        0.011901999562117238,
+        0.02407751648047185
+      ],
+      "cases": [
+        {
+          "task": "fresh_MaleCNS_Lion024",
+          "editor_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.7916347881693334,
+          "best_q": 0.8035367877314507,
+          "gain_q": 0.011901999562117238,
+          "best_rule_hash": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "22d1dd3e0728838d2642a760f7d3bdfd2c01de1e43bafe3ec6a770209b133745",
+              "edit": "softsign:4:eps4",
+              "family": "structural",
+              "q": 0.7210268999880033,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.8035367877314507,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "709d3ca3a81d1e6dfe78b79c2f5ab6586822a94fc56c6d5ec4979ffc2743dce4",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.7421938800046757,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b95",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b95"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "sign",
+                "r3"
+              ],
+              [
+                "r5",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r6",
+                "add",
+                "r4",
+                "r5"
+              ],
+              [
+                "r7",
+                "mul",
+                "lr024",
+                "r6"
+              ],
+              [
+                "r8",
+                "neg",
+                "r7"
+              ],
+              [
+                "r9",
+                "mul",
+                "b99",
+                "m"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "b99"
+              ],
+              [
+                "r11",
+                "mul",
+                "r10",
+                "g"
+              ],
+              [
+                "r12",
+                "add",
+                "r9",
+                "r11"
+              ]
+            ],
+            [
+              "r8",
+              "r12",
+              "v"
+            ]
+          ],
+          "search_signature": "f11be241577291bdf843f4a5800feeb63900f134bbc24691d01025804a059ce7",
+          "executed_trace": [
+            [
+              "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "22d1dd3e0728838d2642a760f7d3bdfd2c01de1e43bafe3ec6a770209b133745",
+              "softsign:4:eps4",
+              "ok"
+            ],
+            [
+              "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+              "beta:b1->b95",
+              "ok"
+            ],
+            [
+              "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "709d3ca3a81d1e6dfe78b79c2f5ab6586822a94fc56c6d5ec4979ffc2743dce4",
+              "delta_scale:half",
+              "ok"
+            ]
+          ]
+        },
+        {
+          "task": "fresh_rewired1_AdamW",
+          "editor_hash": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+          "editor_code": [
+            [
+              "PARENT",
+              "uniform"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.6175636003725995,
+          "best_q": 0.6416411168530713,
+          "gain_q": 0.02407751648047185,
+          "best_rule_hash": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+              "edit": "decay:20->zero",
+              "family": "decay",
+              "q": 0.6416411168530713,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+              "edit": "memory_state:g",
+              "family": "structural",
+              "q": 0.4497141221187798,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "931461ab0bccae96931e342a3fea62c0ec8b0a36c5d197632cfa6b90662cabba",
+                    "edit": "delta_scale:two",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "duplicate",
+                    "hash": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+                    "edit": "decay:20->zero"
+                  }
+                ],
+                "attempts": 3,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "f1ff70a1b620a640604e6d41c02ceefb0f10fd42026ff853907b1bbe9746f2c5",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.37877782472751964,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "mul",
+                "b2",
+                "v"
+              ],
+              [
+                "r5",
+                "sub",
+                "one",
+                "b2"
+              ],
+              [
+                "r6",
+                "square",
+                "g"
+              ],
+              [
+                "r7",
+                "mul",
+                "r5",
+                "r6"
+              ],
+              [
+                "r8",
+                "add",
+                "r4",
+                "r7"
+              ],
+              [
+                "r9",
+                "pow",
+                "b1",
+                "t"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "r9"
+              ],
+              [
+                "r11",
+                "div",
+                "r3",
+                "r10"
+              ],
+              [
+                "r12",
+                "pow",
+                "b2",
+                "t"
+              ],
+              [
+                "r13",
+                "sub",
+                "one",
+                "r12"
+              ],
+              [
+                "r14",
+                "div",
+                "r8",
+                "r13"
+              ],
+              [
+                "r15",
+                "sqrt",
+                "r14"
+              ],
+              [
+                "r16",
+                "add",
+                "r15",
+                "eps"
+              ],
+              [
+                "r17",
+                "div",
+                "r11",
+                "r16"
+              ],
+              [
+                "r18",
+                "mul",
+                "lr012",
+                "r17"
+              ],
+              [
+                "r19",
+                "neg",
+                "r18"
+              ],
+              [
+                "r20",
+                "mul",
+                "zero",
+                "w"
+              ],
+              [
+                "r21",
+                "mul",
+                "lr012",
+                "r20"
+              ],
+              [
+                "r22",
+                "sub",
+                "r19",
+                "r21"
+              ]
+            ],
+            [
+              "r22",
+              "r3",
+              "r8"
+            ]
+          ],
+          "search_signature": "f11be241577291bdf843f4a5800feeb63900f134bbc24691d01025804a059ce7",
+          "executed_trace": [
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+              "decay:20->zero",
+              "ok"
+            ],
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+              "memory_state:g",
+              "ok"
+            ],
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "f1ff70a1b620a640604e6d41c02ceefb0f10fd42026ff853907b1bbe9746f2c5",
+              "delta_scale:half",
+              "ok"
+            ]
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "static_adaptive": {
+      "editor_hash": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+      "editor_code": [
+        [
+          "PARENT",
+          "best"
+        ],
+        [
+          "FAMILY",
+          "balanced"
+        ],
+        [
+          "FILTER",
+          "rare_family"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.016871998657995713,
+      "gains": [
+        0.011901999562117238,
+        0.021841997753874187
+      ],
+      "cases": [
+        {
+          "task": "fresh_MaleCNS_Lion024",
+          "editor_hash": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "balanced"
+            ],
+            [
+              "FILTER",
+              "rare_family"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.7916347881693334,
+          "best_q": 0.8035367877314507,
+          "gain_q": 0.011901999562117238,
+          "best_rule_hash": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.8035367877314507,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+              "child": "c8f6fb958ebdc50952ff1ae95e047fa75a627bd33af646b60eebc24995bbcade",
+              "edit": "decay:5->wd_small",
+              "family": "decay",
+              "q": 0.7816988342571006,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+              "child": "8e01b490dabe0e4e422f970fda29c6b0b5abda776b97bf683f1e95241985acaa",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.7987795603983039,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b95",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b95"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "sign",
+                "r3"
+              ],
+              [
+                "r5",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r6",
+                "add",
+                "r4",
+                "r5"
+              ],
+              [
+                "r7",
+                "mul",
+                "lr024",
+                "r6"
+              ],
+              [
+                "r8",
+                "neg",
+                "r7"
+              ],
+              [
+                "r9",
+                "mul",
+                "b99",
+                "m"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "b99"
+              ],
+              [
+                "r11",
+                "mul",
+                "r10",
+                "g"
+              ],
+              [
+                "r12",
+                "add",
+                "r9",
+                "r11"
+              ]
+            ],
+            [
+              "r8",
+              "r12",
+              "v"
+            ]
+          ],
+          "search_signature": "17c64eb4d37f8b3e937a7898975021be9eeb182ab0760359cf7ac6521f2932dd",
+          "executed_trace": [
+            [
+              "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+              "beta:b1->b95",
+              "ok"
+            ],
+            [
+              "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+              "c8f6fb958ebdc50952ff1ae95e047fa75a627bd33af646b60eebc24995bbcade",
+              "decay:5->wd_small",
+              "ok"
+            ],
+            [
+              "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+              "8e01b490dabe0e4e422f970fda29c6b0b5abda776b97bf683f1e95241985acaa",
+              "delta_scale:half",
+              "ok"
+            ]
+          ]
+        },
+        {
+          "task": "fresh_rewired1_AdamW",
+          "editor_hash": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "balanced"
+            ],
+            [
+              "FILTER",
+              "rare_family"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.6175636003725995,
+          "best_q": 0.6394055981264737,
+          "gain_q": 0.021841997753874187,
+          "best_rule_hash": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.5191722953587256,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "edit": "decay:20->wd_small",
+              "family": "decay",
+              "q": 0.6394055981264737,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "child": "4cbcdc07ec4024747369cc2d6b735c0b2ede27d20da6d1e23642434bf4b2aa8a",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.4004338935603091,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "mul",
+                "b2",
+                "v"
+              ],
+              [
+                "r5",
+                "sub",
+                "one",
+                "b2"
+              ],
+              [
+                "r6",
+                "square",
+                "g"
+              ],
+              [
+                "r7",
+                "mul",
+                "r5",
+                "r6"
+              ],
+              [
+                "r8",
+                "add",
+                "r4",
+                "r7"
+              ],
+              [
+                "r9",
+                "pow",
+                "b1",
+                "t"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "r9"
+              ],
+              [
+                "r11",
+                "div",
+                "r3",
+                "r10"
+              ],
+              [
+                "r12",
+                "pow",
+                "b2",
+                "t"
+              ],
+              [
+                "r13",
+                "sub",
+                "one",
+                "r12"
+              ],
+              [
+                "r14",
+                "div",
+                "r8",
+                "r13"
+              ],
+              [
+                "r15",
+                "sqrt",
+                "r14"
+              ],
+              [
+                "r16",
+                "add",
+                "r15",
+                "eps"
+              ],
+              [
+                "r17",
+                "div",
+                "r11",
+                "r16"
+              ],
+              [
+                "r18",
+                "mul",
+                "lr012",
+                "r17"
+              ],
+              [
+                "r19",
+                "neg",
+                "r18"
+              ],
+              [
+                "r20",
+                "mul",
+                "wd_small",
+                "w"
+              ],
+              [
+                "r21",
+                "mul",
+                "lr012",
+                "r20"
+              ],
+              [
+                "r22",
+                "sub",
+                "r19",
+                "r21"
+              ]
+            ],
+            [
+              "r22",
+              "r3",
+              "r8"
+            ]
+          ],
+          "search_signature": "17c64eb4d37f8b3e937a7898975021be9eeb182ab0760359cf7ac6521f2932dd",
+          "executed_trace": [
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "beta:b1->b95",
+              "ok"
+            ],
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "decay:20->wd_small",
+              "ok"
+            ],
+            [
+              "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+              "4cbcdc07ec4024747369cc2d6b735c0b2ede27d20da6d1e23642434bf4b2aa8a",
+              "delta_scale:half",
+              "ok"
+            ]
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "adaptive": {
+      "editor_hash": "19fd49c276b89d7cd61eb70a294d61719b394382cc6b92137cbcd53c7d09e7bd",
+      "editor_code": [
+        [
+          "PARENT",
+          "latest"
+        ],
+        [
+          "FAMILY",
+          "any"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.012916094927026167,
+      "gains": [
+        0.0017546733735804843,
+        0.02407751648047185
+      ],
+      "cases": [
+        {
+          "task": "fresh_MaleCNS_Lion024",
+          "editor_hash": "19fd49c276b89d7cd61eb70a294d61719b394382cc6b92137cbcd53c7d09e7bd",
+          "editor_code": [
+            [
+              "PARENT",
+              "latest"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.7916347881693334,
+          "best_q": 0.7933894615429139,
+          "gain_q": 0.0017546733735804843,
+          "best_rule_hash": "8d50ab2e8e819aefebabf56ff74daaf5f47355ccf252de8cfb43ce31e7932c77",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "8d50ab2e8e819aefebabf56ff74daaf5f47355ccf252de8cfb43ce31e7932c77",
+              "edit": "softsign:4:eps6",
+              "family": "structural",
+              "q": 0.7933894615429139,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "8d50ab2e8e819aefebabf56ff74daaf5f47355ccf252de8cfb43ce31e7932c77",
+              "child": "955395e5bce982f6b178c790bd048d9ddc0d8837850aba1e0f0ff37817d0a0f3",
+              "edit": "delta_scale:half",
+              "family": "structural",
+              "q": 0.7316256774474696,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "955395e5bce982f6b178c790bd048d9ddc0d8837850aba1e0f0ff37817d0a0f3",
+              "child": "cf5d6bdddc07b87c8b176da41d39d66bb82ff0543b2ac9517e463509646a7570",
+              "edit": "decay:7->zero",
+              "family": "decay",
+              "q": 0.7040930414917261,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "abs",
+                "r3"
+              ],
+              [
+                "r5",
+                "add",
+                "r4",
+                "eps6"
+              ],
+              [
+                "r6",
+                "div",
+                "r3",
+                "r5"
+              ],
+              [
+                "r7",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r8",
+                "add",
+                "r6",
+                "r7"
+              ],
+              [
+                "r9",
+                "mul",
+                "lr024",
+                "r8"
+              ],
+              [
+                "r10",
+                "neg",
+                "r9"
+              ],
+              [
+                "r11",
+                "mul",
+                "b99",
+                "m"
+              ],
+              [
+                "r12",
+                "sub",
+                "one",
+                "b99"
+              ],
+              [
+                "r13",
+                "mul",
+                "r12",
+                "g"
+              ],
+              [
+                "r14",
+                "add",
+                "r11",
+                "r13"
+              ]
+            ],
+            [
+              "r10",
+              "r14",
+              "v"
+            ]
+          ],
+          "search_signature": "2cb4e08927068d9da09c1e653375f569559c8572b895c6fd21097c09451ac481",
+          "executed_trace": [
+            [
+              "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "8d50ab2e8e819aefebabf56ff74daaf5f47355ccf252de8cfb43ce31e7932c77",
+              "softsign:4:eps6",
+              "ok"
+            ],
+            [
+              "8d50ab2e8e819aefebabf56ff74daaf5f47355ccf252de8cfb43ce31e7932c77",
+              "955395e5bce982f6b178c790bd048d9ddc0d8837850aba1e0f0ff37817d0a0f3",
+              "delta_scale:half",
+              "ok"
+            ],
+            [
+              "955395e5bce982f6b178c790bd048d9ddc0d8837850aba1e0f0ff37817d0a0f3",
+              "cf5d6bdddc07b87c8b176da41d39d66bb82ff0543b2ac9517e463509646a7570",
+              "decay:7->zero",
+              "ok"
+            ]
+          ]
+        },
+        {
+          "task": "fresh_rewired1_AdamW",
+          "editor_hash": "19fd49c276b89d7cd61eb70a294d61719b394382cc6b92137cbcd53c7d09e7bd",
+          "editor_code": [
+            [
+              "PARENT",
+              "latest"
+            ],
+            [
+              "FAMILY",
+              "any"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.6175636003725995,
+          "best_q": 0.6416411168530713,
+          "gain_q": 0.02407751648047185,
+          "best_rule_hash": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+              "edit": "decay:20->zero",
+              "family": "decay",
+              "q": 0.6416411168530713,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "decay"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+              "child": "ca9ae6331ce28a82646c185079b286ae74a40c3a6f3301075073b21733573924",
+              "edit": "lr:lr012->lr003",
+              "family": "learning_rate",
+              "q": 0.08424431575016067,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "0a9498b0396f4386922c50fcad0032db1a82d462e31f767b1201a6a74e4e6758",
+                    "edit": "lr:lr012->lr_large",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 2,
+                "chosen_family": "learning_rate"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "ca9ae6331ce28a82646c185079b286ae74a40c3a6f3301075073b21733573924",
+              "child": "fc5176ff32b4969010e2e3d762aca7999975cd0e60aae35beaaf7c88c746d89a",
+              "edit": "restore_sign:20",
+              "family": "structural",
+              "q": -0.004176157135523884,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "structural"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "mul",
+                "b2",
+                "v"
+              ],
+              [
+                "r5",
+                "sub",
+                "one",
+                "b2"
+              ],
+              [
+                "r6",
+                "square",
+                "g"
+              ],
+              [
+                "r7",
+                "mul",
+                "r5",
+                "r6"
+              ],
+              [
+                "r8",
+                "add",
+                "r4",
+                "r7"
+              ],
+              [
+                "r9",
+                "pow",
+                "b1",
+                "t"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "r9"
+              ],
+              [
+                "r11",
+                "div",
+                "r3",
+                "r10"
+              ],
+              [
+                "r12",
+                "pow",
+                "b2",
+                "t"
+              ],
+              [
+                "r13",
+                "sub",
+                "one",
+                "r12"
+              ],
+              [
+                "r14",
+                "div",
+                "r8",
+                "r13"
+              ],
+              [
+                "r15",
+                "sqrt",
+                "r14"
+              ],
+              [
+                "r16",
+                "add",
+                "r15",
+                "eps"
+              ],
+              [
+                "r17",
+                "div",
+                "r11",
+                "r16"
+              ],
+              [
+                "r18",
+                "mul",
+                "lr012",
+                "r17"
+              ],
+              [
+                "r19",
+                "neg",
+                "r18"
+              ],
+              [
+                "r20",
+                "mul",
+                "zero",
+                "w"
+              ],
+              [
+                "r21",
+                "mul",
+                "lr012",
+                "r20"
+              ],
+              [
+                "r22",
+                "sub",
+                "r19",
+                "r21"
+              ]
+            ],
+            [
+              "r22",
+              "r3",
+              "r8"
+            ]
+          ],
+          "search_signature": "2cb4e08927068d9da09c1e653375f569559c8572b895c6fd21097c09451ac481",
+          "executed_trace": [
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+              "decay:20->zero",
+              "ok"
+            ],
+            [
+              "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+              "ca9ae6331ce28a82646c185079b286ae74a40c3a6f3301075073b21733573924",
+              "lr:lr012->lr003",
+              "ok"
+            ],
+            [
+              "ca9ae6331ce28a82646c185079b286ae74a40c3a6f3301075073b21733573924",
+              "fc5176ff32b4969010e2e3d762aca7999975cd0e60aae35beaaf7c88c746d89a",
+              "restore_sign:20",
+              "ok"
+            ]
+          ]
+        }
+      ],
+      "case_count": 2
+    },
+    "random": {
+      "editor_hash": "c272bc1dc95ddda88b0c4e8e1e8f2fbbcafa13de79741b94f67bcfabe5378895",
+      "editor_code": [
+        [
+          "PARENT",
+          "best"
+        ],
+        [
+          "FAMILY",
+          "moment"
+        ],
+        [
+          "PICK",
+          "uniform"
+        ],
+        [
+          "SELF_EDIT",
+          "any"
+        ]
+      ],
+      "score": 0.05027610070439614,
+      "gains": [
+        0.10055220140879229,
+        0.0
+      ],
+      "cases": [
+        {
+          "task": "fresh_MaleCNS_Lion024",
+          "editor_hash": "c272bc1dc95ddda88b0c4e8e1e8f2fbbcafa13de79741b94f67bcfabe5378895",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "moment"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.7916347881693334,
+          "best_q": 0.8921869895781257,
+          "gain_q": 0.10055220140879229,
+          "best_rule_hash": "6463e5bb8b9e8340026ac390a82211b373a61d9e43b1cb9feeeb1720fb236347",
+          "best_rule_origin": "generated",
+          "generated_rules": 3,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "32d70970a5cb62ac81170980e349bc0c57622df6896d0e0c02c268a4458f3fb9",
+              "edit": "beta:b1->b99",
+              "family": "moment",
+              "q": 0.2995701704363464,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "child": "6463e5bb8b9e8340026ac390a82211b373a61d9e43b1cb9feeeb1720fb236347",
+              "edit": "beta:b99->b95",
+              "family": "moment",
+              "q": 0.8921869895781257,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "parent": "6463e5bb8b9e8340026ac390a82211b373a61d9e43b1cb9feeeb1720fb236347",
+              "child": "6863ef6b2019e6620269b683f5aef9f8c273501d804fc9dea46d2e5e37d8110b",
+              "edit": "beta:b95->b1",
+              "family": "moment",
+              "q": 0.7756648569898119,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "duplicate",
+                    "hash": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+                    "edit": "beta:b95->b99"
+                  }
+                ],
+                "attempts": 2,
+                "chosen_family": "moment"
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "sign",
+                "r3"
+              ],
+              [
+                "r5",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r6",
+                "add",
+                "r4",
+                "r5"
+              ],
+              [
+                "r7",
+                "mul",
+                "lr024",
+                "r6"
+              ],
+              [
+                "r8",
+                "neg",
+                "r7"
+              ],
+              [
+                "r9",
+                "mul",
+                "b95",
+                "m"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "b95"
+              ],
+              [
+                "r11",
+                "mul",
+                "r10",
+                "g"
+              ],
+              [
+                "r12",
+                "add",
+                "r9",
+                "r11"
+              ]
+            ],
+            [
+              "r8",
+              "r12",
+              "v"
+            ]
+          ],
+          "search_signature": "d5a5276d3e67b9979c671f78a9af090ae1700085002a715259899d5d38374a00",
+          "executed_trace": [
+            [
+              "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "32d70970a5cb62ac81170980e349bc0c57622df6896d0e0c02c268a4458f3fb9",
+              "beta:b1->b99",
+              "ok"
+            ],
+            [
+              "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+              "6463e5bb8b9e8340026ac390a82211b373a61d9e43b1cb9feeeb1720fb236347",
+              "beta:b99->b95",
+              "ok"
+            ],
+            [
+              "6463e5bb8b9e8340026ac390a82211b373a61d9e43b1cb9feeeb1720fb236347",
+              "6863ef6b2019e6620269b683f5aef9f8c273501d804fc9dea46d2e5e37d8110b",
+              "beta:b95->b1",
+              "ok"
+            ]
+          ]
+        },
+        {
+          "task": "fresh_rewired1_AdamW",
+          "editor_hash": "c272bc1dc95ddda88b0c4e8e1e8f2fbbcafa13de79741b94f67bcfabe5378895",
+          "editor_code": [
+            [
+              "PARENT",
+              "best"
+            ],
+            [
+              "FAMILY",
+              "moment"
+            ],
+            [
+              "PICK",
+              "uniform"
+            ],
+            [
+              "SELF_EDIT",
+              "any"
+            ]
+          ],
+          "initial_q": 0.6175636003725995,
+          "best_q": 0.6175636003725995,
+          "gain_q": 0.0,
+          "best_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "best_rule_origin": "start",
+          "generated_rules": 2,
+          "rule_evaluations_logical": 4,
+          "events": [
+            {
+              "step": 0,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "edit": "beta:b1->b95",
+              "family": "moment",
+              "q": 0.5191722953587256,
+              "diagnostics": {
+                "rejections": [
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "1b2f50cccc6c0f727169d30a07fcc2ec7eee35d21ef6ff3f6e07b2ff1a2e6639",
+                    "edit": "beta:b1->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  }
+                ],
+                "attempts": 2,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "child": "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+              "edit": "beta:b2->b99",
+              "family": "moment",
+              "q": 0.6135813506014294,
+              "diagnostics": {
+                "rejections": [],
+                "attempts": 1,
+                "chosen_family": "moment"
+              }
+            },
+            {
+              "step": 2,
+              "status": "no_viable_candidate",
+              "parent": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "details": {
+                "rejections": [
+                  {
+                    "reason": "duplicate",
+                    "hash": "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+                    "edit": "beta:b2->b99"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "2d0b5c6f995f494e1beafc544f88f87fd046bd9c4cd7e7d5f97980a3b0f31bd6",
+                    "edit": "beta:b2->b95",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "bad_behavior",
+                    "hash": "1b2f50cccc6c0f727169d30a07fcc2ec7eee35d21ef6ff3f6e07b2ff1a2e6639",
+                    "edit": "beta:b1->b99",
+                    "details": "FloatingPointError('nonfinite, state, intermediate or update bound')"
+                  },
+                  {
+                    "reason": "duplicate",
+                    "hash": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+                    "edit": "beta:b1->b95"
+                  }
+                ],
+                "attempts": 4
+              }
+            }
+          ],
+          "best_rule_program": [
+            [
+              [
+                "r0",
+                "mul",
+                "b1",
+                "m"
+              ],
+              [
+                "r1",
+                "sub",
+                "one",
+                "b1"
+              ],
+              [
+                "r2",
+                "mul",
+                "r1",
+                "g"
+              ],
+              [
+                "r3",
+                "add",
+                "r0",
+                "r2"
+              ],
+              [
+                "r4",
+                "mul",
+                "b2",
+                "v"
+              ],
+              [
+                "r5",
+                "sub",
+                "one",
+                "b2"
+              ],
+              [
+                "r6",
+                "square",
+                "g"
+              ],
+              [
+                "r7",
+                "mul",
+                "r5",
+                "r6"
+              ],
+              [
+                "r8",
+                "add",
+                "r4",
+                "r7"
+              ],
+              [
+                "r9",
+                "pow",
+                "b1",
+                "t"
+              ],
+              [
+                "r10",
+                "sub",
+                "one",
+                "r9"
+              ],
+              [
+                "r11",
+                "div",
+                "r3",
+                "r10"
+              ],
+              [
+                "r12",
+                "pow",
+                "b2",
+                "t"
+              ],
+              [
+                "r13",
+                "sub",
+                "one",
+                "r12"
+              ],
+              [
+                "r14",
+                "div",
+                "r8",
+                "r13"
+              ],
+              [
+                "r15",
+                "sqrt",
+                "r14"
+              ],
+              [
+                "r16",
+                "add",
+                "r15",
+                "eps"
+              ],
+              [
+                "r17",
+                "div",
+                "r11",
+                "r16"
+              ],
+              [
+                "r18",
+                "mul",
+                "lr012",
+                "r17"
+              ],
+              [
+                "r19",
+                "neg",
+                "r18"
+              ],
+              [
+                "r20",
+                "mul",
+                "wd",
+                "w"
+              ],
+              [
+                "r21",
+                "mul",
+                "lr012",
+                "r20"
+              ],
+              [
+                "r22",
+                "sub",
+                "r19",
+                "r21"
+              ]
+            ],
+            [
+              "r22",
+              "r3",
+              "r8"
+            ]
+          ],
+          "search_signature": "d5a5276d3e67b9979c671f78a9af090ae1700085002a715259899d5d38374a00",
+          "executed_trace": [
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+              "beta:b1->b95",
+              "ok"
+            ],
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+              "beta:b2->b99",
+              "ok"
+            ],
+            [
+              "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+              null,
+              null,
+              "no_viable_candidate"
+            ]
+          ]
+        }
+      ],
+      "case_count": 2
+    }
+  },
+  "promotion": {
+    "A00": {
+      "accepted": true,
+      "reasons": [],
+      "child_mean_gain": 0.025742231646888047,
+      "parent_mean_gain": 0.018005245445293916,
+      "paired_deltas": [
+        0.0,
+        0.015473972403188263
+      ],
+      "mean_delta": 0.0077369862015941315,
+      "trace_diverged_by_task": [
+        true,
+        true
+      ],
+      "search_signature_changed": true,
+      "control_best_mean_gain": 0.018005245445293916,
+      "threshold": 0.003,
+      "max_allowed_task_regression": 1e-05,
+      "required_to_beat_static_control": true
+    },
+    "R00": {
+      "accepted": false,
+      "reasons": [
+        "parent_delta_below_threshold_or_tie",
+        "paired_task_regression",
+        "does_not_exceed_fixed_adaptive_control"
+      ],
+      "child_mean_gain": 0.0,
+      "parent_mean_gain": 0.018005245445293916,
+      "paired_deltas": [
+        -0.03601049089058783,
+        0.0
+      ],
+      "mean_delta": -0.018005245445293916,
+      "trace_diverged_by_task": [
+        true,
+        true
+      ],
+      "search_signature_changed": true,
+      "control_best_mean_gain": 0.018005245445293916,
+      "threshold": 0.003,
+      "max_allowed_task_regression": 1e-05,
+      "required_to_beat_static_control": true
+    },
+    "A01": {
+      "accepted": false,
+      "reasons": [
+        "parent_delta_below_threshold_or_tie",
+        "paired_task_regression",
+        "does_not_exceed_fixed_adaptive_control"
+      ],
+      "child_mean_gain": 0.0,
+      "parent_mean_gain": 0.025742231646888047,
+      "paired_deltas": [
+        -0.03601049089058783,
+        -0.015473972403188263
+      ],
+      "mean_delta": -0.025742231646888047,
+      "trace_diverged_by_task": [
+        true,
+        true
+      ],
+      "search_signature_changed": true,
+      "control_best_mean_gain": 0.018005245445293916,
+      "threshold": 0.003,
+      "max_allowed_task_regression": 1e-05,
+      "required_to_beat_static_control": true
+    },
+    "R01": {
+      "accepted": false,
+      "reasons": [
+        "parent_delta_below_threshold_or_tie",
+        "paired_task_regression",
+        "does_not_exceed_fixed_adaptive_control"
+      ],
+      "child_mean_gain": 0.003786815029709567,
+      "parent_mean_gain": 0.018005245445293916,
+      "paired_deltas": [
+        -0.028436860831168698,
+        0.0
+      ],
+      "mean_delta": -0.014218430415584349,
+      "trace_diverged_by_task": [
+        true,
+        true
+      ],
+      "search_signature_changed": true,
+      "control_best_mean_gain": 0.018005245445293916,
+      "threshold": 0.003,
+      "max_allowed_task_regression": 1e-05,
+      "required_to_beat_static_control": true
+    },
+    "A02": {
+      "accepted": false,
+      "reasons": [
+        "parent_delta_below_threshold_or_tie",
+        "paired_task_regression",
+        "does_not_exceed_fixed_adaptive_control"
+      ],
+      "child_mean_gain": 0.0,
+      "parent_mean_gain": 0.025742231646888047,
+      "paired_deltas": [
+        -0.03601049089058783,
+        -0.015473972403188263
+      ],
+      "mean_delta": -0.025742231646888047,
+      "trace_diverged_by_task": [
+        true,
+        true
+      ],
+      "search_signature_changed": true,
+      "control_best_mean_gain": 0.018005245445293916,
+      "threshold": 0.003,
+      "max_allowed_task_regression": 1e-05,
+      "required_to_beat_static_control": true
+    },
+    "R02": {
+      "accepted": true,
+      "reasons": [],
+      "child_mean_gain": 0.0216427518499982,
+      "parent_mean_gain": 0.003786815029709567,
+      "paired_deltas": [
+        0.03571187364057726,
+        0.0
+      ],
+      "mean_delta": 0.01785593682028863,
+      "trace_diverged_by_task": [
+        true,
+        true
+      ],
+      "search_signature_changed": true,
+      "control_best_mean_gain": 0.018005245445293916,
+      "threshold": 0.003,
+      "max_allowed_task_regression": 1e-05,
+      "required_to_beat_static_control": true
+    }
+  },
+  "audit_results": {
+    "fixed": {
+      "cases": [
+        {
+          "task": "sealed_fresh_MaleCNS_Lion024",
+          "block": 641,
+          "baseline_rule_hash": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+          "selected_rule_hash": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+          "baseline_q": 0.7828752374649862,
+          "selected_q": 0.7775396627083133,
+          "delta_q": -0.005335574756672901
+        },
+        {
+          "task": "sealed_fresh_rewired1_AdamW",
+          "block": 642,
+          "baseline_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "selected_rule_hash": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+          "baseline_q": 0.28258502410123154,
+          "selected_q": 0.3114075105680042,
+          "delta_q": 0.028822486466772657
+        }
+      ],
+      "mean_q_gain": 0.011743455855049878
+    },
+    "static_adaptive": {
+      "cases": [
+        {
+          "task": "sealed_fresh_MaleCNS_Lion024",
+          "block": 641,
+          "baseline_rule_hash": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+          "selected_rule_hash": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+          "baseline_q": 0.7828752374649862,
+          "selected_q": 0.7775396627083133,
+          "delta_q": -0.005335574756672901
+        },
+        {
+          "task": "sealed_fresh_rewired1_AdamW",
+          "block": 642,
+          "baseline_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "selected_rule_hash": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+          "baseline_q": 0.28258502410123154,
+          "selected_q": 0.2963560404189497,
+          "delta_q": 0.013771016317718154
+        }
+      ],
+      "mean_q_gain": 0.004217720780522627
+    },
+    "adaptive": {
+      "cases": [
+        {
+          "task": "sealed_fresh_MaleCNS_Lion024",
+          "block": 641,
+          "baseline_rule_hash": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+          "selected_rule_hash": "8d50ab2e8e819aefebabf56ff74daaf5f47355ccf252de8cfb43ce31e7932c77",
+          "baseline_q": 0.7828752374649862,
+          "selected_q": 0.7582207420323155,
+          "delta_q": -0.02465449543267073
+        },
+        {
+          "task": "sealed_fresh_rewired1_AdamW",
+          "block": 642,
+          "baseline_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "selected_rule_hash": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+          "baseline_q": 0.28258502410123154,
+          "selected_q": 0.3114075105680042,
+          "delta_q": 0.028822486466772657
+        }
+      ],
+      "mean_q_gain": 0.0020839955170509628
+    },
+    "random": {
+      "cases": [
+        {
+          "task": "sealed_fresh_MaleCNS_Lion024",
+          "block": 641,
+          "baseline_rule_hash": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+          "selected_rule_hash": "6463e5bb8b9e8340026ac390a82211b373a61d9e43b1cb9feeeb1720fb236347",
+          "baseline_q": 0.7828752374649862,
+          "selected_q": 0.8317283159829708,
+          "delta_q": 0.048853078517984594
+        },
+        {
+          "task": "sealed_fresh_rewired1_AdamW",
+          "block": 642,
+          "baseline_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "selected_rule_hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+          "baseline_q": 0.28258502410123154,
+          "selected_q": 0.28258502410123154,
+          "delta_q": 0.0
+        }
+      ],
+      "mean_q_gain": 0.024426539258992297
+    }
+  },
+  "editor_proposal_attempts": [
+    {
+      "arm": "adaptive",
+      "generation": 0,
+      "parent": "fixed",
+      "attempts": [
+        {
+          "edit": "PARENT:uniform->latest",
+          "reason": "proposed_for_evaluation"
+        }
+      ],
+      "proposal_options": 15
+    },
+    {
+      "arm": "random",
+      "generation": 0,
+      "parent": "fixed",
+      "attempts": [
+        {
+          "edit": "PICK:uniform->complexity",
+          "reason": "proposed_for_evaluation"
+        }
+      ],
+      "proposal_options": 15
+    },
+    {
+      "arm": "adaptive",
+      "generation": 1,
+      "parent": "A00",
+      "attempts": [
+        {
+          "edit": "FAMILY:any->balanced",
+          "reason": "proposed_for_evaluation"
+        }
+      ],
+      "proposal_options": 15
+    },
+    {
+      "arm": "random",
+      "generation": 1,
+      "parent": "fixed",
+      "attempts": [
+        {
+          "edit": "FAMILY:any->moment",
+          "reason": "proposed_for_evaluation"
+        }
+      ],
+      "proposal_options": 15
+    },
+    {
+      "arm": "adaptive",
+      "generation": 2,
+      "parent": "A00",
+      "attempts": [
+        {
+          "edit": "FAMILY:any->structural",
+          "reason": "proposed_for_evaluation"
+        }
+      ],
+      "proposal_options": 15
+    },
+    {
+      "arm": "random",
+      "generation": 2,
+      "parent": "R01",
+      "attempts": [
+        {
+          "edit": "PARENT:uniform->best",
+          "reason": "proposed_for_evaluation"
+        }
+      ],
+      "proposal_options": 15
+    }
+  ]
+}

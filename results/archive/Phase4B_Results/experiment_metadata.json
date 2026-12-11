@@ -1,0 +1,14 @@
+{
+  "title": "NeuroForge RSI Phase 4B CPU audit",
+  "seed": 20261112,
+  "repeats": 5,
+  "rounds": 6,
+  "candidate_children": 7,
+  "inner_budget": 5,
+  "lookahead": 3,
+  "probes_per_rep": 2,
+  "runtime_seconds": 19.41814871600002,
+  "warning": "Constrained search-policy self-editing on toy optimization tasks, not a general RSI result or biological experiment.",
+  "interpretation": "Independent unit is outer run; heldout probes are repeated measures. Editable wins only if supported by heldout comparisons against adaptive baseline.",
+  "leakage": "All accepted edits use development suites only. Heldout probes are evaluated after training frozen versions."
+}

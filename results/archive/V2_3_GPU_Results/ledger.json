@@ -1,0 +1,5154 @@
+[
+  {
+    "name": "Lion_lr0.012",
+    "hash": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.2593177814867256,
+    "long_q": 0.7355353696864817,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7026207447052002,
+        "loss": 0.36854124069213867,
+        "accuracy": 0.78125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.3241828382015228,
+        "loss": 0.16914546489715576,
+        "accuracy": 0.953125,
+        "conflict_acc": 0.90625,
+        "both_correct": 0.8125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.06415660679340363,
+        "loss": 0.034674160182476044,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.005711754783987999,
+        "loss": 0.002989969216287136,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.002569084521383047,
+        "loss": 0.0014975868398323655,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.0006364481523633003,
+        "loss": 0.00035412845318205655,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.006423517595976591,
+      "loss": 0.0032441436778753996,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "elapsed_seconds": 11.540393932,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "fixed_rule0",
+    "hash": "d74be15136bdf15663c5a378e92c98536afe3e3bc8fb00cd9dcac988c5287b5e",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 8400,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.5039463044710936,
+    "long_q": 0.8059155762918395,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6253422498703003,
+        "loss": 0.327370822429657,
+        "accuracy": 0.828125,
+        "conflict_acc": 0.65625,
+        "both_correct": 0.375
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.06233419105410576,
+        "loss": 0.034012142568826675,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.010926560498774052,
+        "loss": 0.04633798450231552,
+        "accuracy": 0.984375,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.036642756313085556,
+        "loss": 0.019636189565062523,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.03842947259545326,
+        "loss": 0.02409171313047409,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.03349919617176056,
+        "loss": 0.028768258169293404,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.07260049879550934,
+      "loss": 0.04798823595046997,
+      "accuracy": 0.9921875,
+      "conflict_acc": 0.984375,
+      "both_correct": 0.96875
+    },
+    "elapsed_seconds": 12.080046450999987,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "fixed_rule1",
+    "hash": "82c903623a0fb228e0488d7f9c3de7db77c2a5a8dfcb681f58760beae93d5687",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 8400,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.823174742271064,
+    "long_q": 0.3749220453546134,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.07370760291814804,
+        "loss": 0.06709888577461243,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.1714242547750473,
+        "loss": 0.11589784175157547,
+        "accuracy": 0.9453125,
+        "conflict_acc": 0.921875,
+        "both_correct": 0.84375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.3882941007614136,
+        "loss": 0.23772293329238892,
+        "accuracy": 0.953125,
+        "conflict_acc": 0.90625,
+        "both_correct": 0.8125
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.8768643736839294,
+        "loss": 0.44766998291015625,
+        "accuracy": 0.875,
+        "conflict_acc": 0.75,
+        "both_correct": 0.5
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.3213133215904236,
+        "loss": 0.21593698859214783,
+        "accuracy": 0.8984375,
+        "conflict_acc": 0.828125,
+        "both_correct": 0.65625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.7680224776268005,
+        "loss": 0.5965350866317749,
+        "accuracy": 0.78125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.125
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.872944176197052,
+      "loss": 0.80069899559021,
+      "accuracy": 0.6484375,
+      "conflict_acc": 0.515625,
+      "both_correct": 0.0625
+    },
+    "elapsed_seconds": 11.649548302000028,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "fixed_rule2",
+    "hash": "5919cf99a71c994a51897f36eb749d9419b9afc109e0b16b7c6846097ef800f0",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 8400,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.6615644618220324,
+    "long_q": 0.19948246080110876,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.05797024816274643,
+        "loss": 0.03129224479198456,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.41120103001594543,
+        "loss": 0.24885809421539307,
+        "accuracy": 0.9375,
+        "conflict_acc": 0.90625,
+        "both_correct": 0.8125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.7577329874038696,
+        "loss": 0.41275322437286377,
+        "accuracy": 0.8515625,
+        "conflict_acc": 0.71875,
+        "both_correct": 0.4375
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6065090894699097,
+        "loss": 0.3165842294692993,
+        "accuracy": 0.859375,
+        "conflict_acc": 0.71875,
+        "both_correct": 0.4375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.7091041207313538,
+        "loss": 0.5308302640914917,
+        "accuracy": 0.65625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.7867413759231567,
+        "loss": 0.9649494886398315,
+        "accuracy": 0.5546875,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 1.0802807807922363,
+      "loss": 0.8193063139915466,
+      "accuracy": 0.625,
+      "conflict_acc": 0.5,
+      "both_correct": 0.0
+    },
+    "elapsed_seconds": 12.533182253000007,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "AdamW_lr0.012",
+    "hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 242,
+    "seeds": {
+      "init": 21194242,
+      "train": 23620000,
+      "val": 23720000,
+      "ood": 23820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 13800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.05240177810451829,
+    "long_q": 0.5053511546078391,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7051568031311035,
+        "loss": 0.7435157299041748,
+        "accuracy": 0.3359375,
+        "conflict_acc": 0.40625,
+        "both_correct": 0.0
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6967259645462036,
+        "loss": 0.35240960121154785,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6169241070747375,
+        "loss": 0.3104216456413269,
+        "accuracy": 0.859375,
+        "conflict_acc": 0.71875,
+        "both_correct": 0.46875
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.33773526549339294,
+        "loss": 0.17055413126945496,
+        "accuracy": 0.9296875,
+        "conflict_acc": 0.859375,
+        "both_correct": 0.75
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.20613530278205872,
+        "loss": 0.10528726875782013,
+        "accuracy": 0.9375,
+        "conflict_acc": 0.875,
+        "both_correct": 0.78125
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.11771298199892044,
+        "loss": 0.0598471462726593,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.08195309340953827,
+        "loss": 0.043245576322078705,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.09324920177459717,
+      "loss": 0.053285256028175354,
+      "accuracy": 0.9921875,
+      "conflict_acc": 0.984375,
+      "both_correct": 0.96875
+    },
+    "elapsed_seconds": 12.894492324999987,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "fixed_rule0",
+    "hash": "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+    "graph": "MaleCNS",
+    "block": 242,
+    "seeds": {
+      "init": 21194242,
+      "train": 23620000,
+      "val": 23720000,
+      "ood": 23820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 13800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": -0.005205831598127153,
+    "long_q": 0.40580980429487457,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7051568031311035,
+        "loss": 0.7435157299041748,
+        "accuracy": 0.3359375,
+        "conflict_acc": 0.40625,
+        "both_correct": 0.0
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7101438045501709,
+        "loss": 0.37692955136299133,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6833673715591431,
+        "loss": 0.35923832654953003,
+        "accuracy": 0.7890625,
+        "conflict_acc": 0.578125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.5421113967895508,
+        "loss": 0.279959112405777,
+        "accuracy": 0.875,
+        "conflict_acc": 0.75,
+        "both_correct": 0.53125
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.3554548919200897,
+        "loss": 0.18891656398773193,
+        "accuracy": 0.9140625,
+        "conflict_acc": 0.828125,
+        "both_correct": 0.65625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.13253986835479736,
+        "loss": 0.07138600945472717,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.04755022004246712,
+        "loss": 0.02584104612469673,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.06749971210956573,
+      "loss": 0.0368451289832592,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "elapsed_seconds": 12.252159835999976,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "fixed_rule1",
+    "hash": "00f51e8eefea1ac5f327999b387eebee1f0282112d3117f6719e22cff7dab54d",
+    "graph": "MaleCNS",
+    "block": 242,
+    "seeds": {
+      "init": 21194242,
+      "train": 23620000,
+      "val": 23720000,
+      "ood": 23820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 13800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.002106655738245866,
+    "long_q": 0.19251188034910882,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7051568031311035,
+        "loss": 0.7435157299041748,
+        "accuracy": 0.3359375,
+        "conflict_acc": 0.40625,
+        "both_correct": 0.0
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6959702968597412,
+        "loss": 0.35425087809562683,
+        "accuracy": 0.7265625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6874036192893982,
+        "loss": 0.34668034315109253,
+        "accuracy": 0.7265625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6650286912918091,
+        "loss": 0.3341994881629944,
+        "accuracy": 0.796875,
+        "conflict_acc": 0.59375,
+        "both_correct": 0.1875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.5349308252334595,
+        "loss": 0.2684723138809204,
+        "accuracy": 0.84375,
+        "conflict_acc": 0.6875,
+        "both_correct": 0.375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.4297908544540405,
+        "loss": 0.21559485793113708,
+        "accuracy": 0.90625,
+        "conflict_acc": 0.8125,
+        "both_correct": 0.65625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.34512439370155334,
+        "loss": 0.1729695200920105,
+        "accuracy": 0.9140625,
+        "conflict_acc": 0.828125,
+        "both_correct": 0.65625
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.4802454113960266,
+      "loss": 0.24052569270133972,
+      "accuracy": 0.875,
+      "conflict_acc": 0.75,
+      "both_correct": 0.5
+    },
+    "elapsed_seconds": 12.415966992999984,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "fixed_rule2",
+    "hash": "7e9825c077149864f715cd89626137c50e45cbd8d60f1691dfedf629bf834f38",
+    "graph": "MaleCNS",
+    "block": 242,
+    "seeds": {
+      "init": 21194242,
+      "train": 23620000,
+      "val": 23720000,
+      "ood": 23820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 14400,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.0011293213290552995,
+    "long_q": 0.06990223104025262,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7051568031311035,
+        "loss": 0.7435157299041748,
+        "accuracy": 0.3359375,
+        "conflict_acc": 0.40625,
+        "both_correct": 0.0
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6941643953323364,
+        "loss": 0.3642422556877136,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6905643939971924,
+        "loss": 0.35902220010757446,
+        "accuracy": 0.7578125,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6879888772964478,
+        "loss": 0.35360103845596313,
+        "accuracy": 0.734375,
+        "conflict_acc": 0.46875,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6733584403991699,
+        "loss": 0.3430015444755554,
+        "accuracy": 0.7890625,
+        "conflict_acc": 0.578125,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.5915278196334839,
+        "loss": 0.3033713698387146,
+        "accuracy": 0.8125,
+        "conflict_acc": 0.625,
+        "both_correct": 0.28125
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.5305639505386353,
+        "loss": 0.270114928483963,
+        "accuracy": 0.8359375,
+        "conflict_acc": 0.671875,
+        "both_correct": 0.34375
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.6519025564193726,
+      "loss": 0.3313159644603729,
+      "accuracy": 0.78125,
+      "conflict_acc": 0.5625,
+      "both_correct": 0.125
+    },
+    "elapsed_seconds": 12.259376928000052,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "static_adaptive_rule0",
+    "hash": "1d8594efdb98fc3465b968ebee32482f61b76da33660772a90d1b0157499f165",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.28955160058214113,
+    "long_q": 0.7428715112434527,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.708587646484375,
+        "loss": 0.36728066205978394,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.2763029634952545,
+        "loss": 0.146430104970932,
+        "accuracy": 0.9375,
+        "conflict_acc": 0.875,
+        "both_correct": 0.75
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.039948854595422745,
+        "loss": 0.020754078403115273,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.015465034171938896,
+        "loss": 0.008031485602259636,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.013031271286308765,
+        "loss": 0.011212722398340702,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.016031552106142044,
+        "loss": 0.008387289941310883,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.019145922735333443,
+      "loss": 0.010114272125065327,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "elapsed_seconds": 11.499643364999997,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "static_adaptive_rule1",
+    "hash": "c1e006a120cb83cfc0f902c24cecf92a1b2cc731a75bf2f77dbe3acf8bc23280",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.30755827011880266,
+    "long_q": 0.7282521938593899,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6999760270118713,
+        "loss": 0.3626449704170227,
+        "accuracy": 0.78125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.25995203852653503,
+        "loss": 0.1388699859380722,
+        "accuracy": 0.953125,
+        "conflict_acc": 0.90625,
+        "both_correct": 0.8125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.057195644825696945,
+        "loss": 0.0302728358656168,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.010516844689846039,
+        "loss": 0.0057297358289361,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.04864764213562012,
+        "loss": 0.025081809610128403,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9375
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.053879156708717346,
+        "loss": 0.027226567268371582,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.1951550841331482,
+      "loss": 0.09766252338886261,
+      "accuracy": 0.984375,
+      "conflict_acc": 0.96875,
+      "both_correct": 0.9375
+    },
+    "elapsed_seconds": 11.382510005999961,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "static_adaptive_rule2",
+    "hash": "d8bab08e42ce5d8e809bae41c1ea8b014ad06ff7060f199d3bce6ef10b32635f",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 8400,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": -0.0038793724076851,
+    "long_q": 0.3639453691098812,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6987950205802917,
+        "loss": 0.35561710596084595,
+        "accuracy": 0.78125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6928772926330566,
+        "loss": 0.35009005665779114,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.4998854100704193,
+        "loss": 0.25199079513549805,
+        "accuracy": 0.8359375,
+        "conflict_acc": 0.671875,
+        "both_correct": 0.375
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.30831485986709595,
+        "loss": 0.15620246529579163,
+        "accuracy": 0.90625,
+        "conflict_acc": 0.8125,
+        "both_correct": 0.625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.2417391836643219,
+        "loss": 0.12135595083236694,
+        "accuracy": 0.8984375,
+        "conflict_acc": 0.796875,
+        "both_correct": 0.6875
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.20366507768630981,
+        "loss": 0.1026727557182312,
+        "accuracy": 0.953125,
+        "conflict_acc": 0.90625,
+        "both_correct": 0.8125
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.32549893856048584,
+      "loss": 0.1642746776342392,
+      "accuracy": 0.90625,
+      "conflict_acc": 0.8125,
+      "both_correct": 0.625
+    },
+    "elapsed_seconds": 11.537873074999993,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "static_adaptive_rule0",
+    "hash": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+    "graph": "MaleCNS",
+    "block": 242,
+    "seeds": {
+      "init": 21194242,
+      "train": 23620000,
+      "val": 23720000,
+      "ood": 23820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 13800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.013786384519303696,
+    "long_q": 0.42031383485563034,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7051568031311035,
+        "loss": 0.7435157299041748,
+        "accuracy": 0.3359375,
+        "conflict_acc": 0.40625,
+        "both_correct": 0.0
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7044817209243774,
+        "loss": 0.3584270477294922,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.03125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6627006530761719,
+        "loss": 0.3344104588031769,
+        "accuracy": 0.8359375,
+        "conflict_acc": 0.671875,
+        "both_correct": 0.34375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.41130492091178894,
+        "loss": 0.2069045454263687,
+        "accuracy": 0.875,
+        "conflict_acc": 0.75,
+        "both_correct": 0.53125
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.2971858084201813,
+        "loss": 0.1497611254453659,
+        "accuracy": 0.9296875,
+        "conflict_acc": 0.859375,
+        "both_correct": 0.71875
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.22151833772659302,
+        "loss": 0.11167445778846741,
+        "accuracy": 0.9375,
+        "conflict_acc": 0.875,
+        "both_correct": 0.78125
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.11365554481744766,
+        "loss": 0.05773410573601723,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.12067662179470062,
+      "loss": 0.0630154088139534,
+      "accuracy": 0.9921875,
+      "conflict_acc": 0.984375,
+      "both_correct": 0.96875
+    },
+    "elapsed_seconds": 12.316751299999964,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "static_adaptive_rule1",
+    "hash": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+    "graph": "MaleCNS",
+    "block": 242,
+    "seeds": {
+      "init": 21194242,
+      "train": 23620000,
+      "val": 23720000,
+      "ood": 23820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 13800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.07823279834218322,
+    "long_q": 0.5419388082458871,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7051568031311035,
+        "loss": 0.7435157299041748,
+        "accuracy": 0.3359375,
+        "conflict_acc": 0.40625,
+        "both_correct": 0.0
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6959700584411621,
+        "loss": 0.3517859876155853,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.5818706154823303,
+        "loss": 0.29238247871398926,
+        "accuracy": 0.875,
+        "conflict_acc": 0.75,
+        "both_correct": 0.5625
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.3096807301044464,
+        "loss": 0.15685218572616577,
+        "accuracy": 0.9375,
+        "conflict_acc": 0.875,
+        "both_correct": 0.78125
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.20073315501213074,
+        "loss": 0.1045495867729187,
+        "accuracy": 0.96875,
+        "conflict_acc": 0.9375,
+        "both_correct": 0.875
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.08049963414669037,
+        "loss": 0.041539400815963745,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.036268748342990875,
+        "loss": 0.01904963329434395,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.06275925040245056,
+      "loss": 0.03278374671936035,
+      "accuracy": 0.9921875,
+      "conflict_acc": 0.984375,
+      "both_correct": 0.96875
+    },
+    "elapsed_seconds": 12.179602802999966,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "static_adaptive_rule2",
+    "hash": "4cbcdc07ec4024747369cc2d6b735c0b2ede27d20da6d1e23642434bf4b2aa8a",
+    "graph": "MaleCNS",
+    "block": 242,
+    "seeds": {
+      "init": 21194242,
+      "train": 23620000,
+      "val": 23720000,
+      "ood": 23820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 14400,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.002245402741829494,
+    "long_q": 0.206125919502252,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7051568031311035,
+        "loss": 0.7435157299041748,
+        "accuracy": 0.3359375,
+        "conflict_acc": 0.40625,
+        "both_correct": 0.0
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6961408257484436,
+        "loss": 0.35420334339141846,
+        "accuracy": 0.734375,
+        "conflict_acc": 0.46875,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6870407462120056,
+        "loss": 0.3463553786277771,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.655156135559082,
+        "loss": 0.3290221393108368,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.5162751078605652,
+        "loss": 0.2589290142059326,
+        "accuracy": 0.875,
+        "conflict_acc": 0.75,
+        "both_correct": 0.53125
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.41487592458724976,
+        "loss": 0.2080114483833313,
+        "accuracy": 0.890625,
+        "conflict_acc": 0.78125,
+        "both_correct": 0.59375
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.3321407437324524,
+        "loss": 0.1664641797542572,
+        "accuracy": 0.921875,
+        "conflict_acc": 0.84375,
+        "both_correct": 0.6875
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.45632851123809814,
+      "loss": 0.2285730540752411,
+      "accuracy": 0.875,
+      "conflict_acc": 0.75,
+      "both_correct": 0.5
+    },
+    "elapsed_seconds": 12.751021465999997,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "R00_rule1",
+    "hash": "9f02207afee19fb2ad2fa4d8b4b1ceb3bce11fb0f1ea76a6a397909afbfb5e46",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.14369105059358278,
+    "long_q": 0.6512587606620109,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.717341959476471,
+        "loss": 0.39032649993896484,
+        "accuracy": 0.7578125,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.46975430846214294,
+        "loss": 0.24066901206970215,
+        "accuracy": 0.8671875,
+        "conflict_acc": 0.734375,
+        "both_correct": 0.46875
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.07561063766479492,
+        "loss": 0.03876405954360962,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.13582096993923187,
+        "loss": 0.0725952759385109,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.02424294501543045,
+        "loss": 0.01306125894188881,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.02760322019457817,
+        "loss": 0.014053339138627052,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.01033909060060978,
+      "loss": 0.005603293422609568,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "elapsed_seconds": 11.385240334000002,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "R00_rule2",
+    "hash": "1812d63a84437cd2092339878e430fcea8b9ec1f1ca383c9fa4e5d5c0056c0c5",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.0884293057465374,
+    "long_q": 0.6407874235259956,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7259069681167603,
+        "loss": 0.37517690658569336,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.5377983450889587,
+        "loss": 0.27276745438575745,
+        "accuracy": 0.921875,
+        "conflict_acc": 0.84375,
+        "both_correct": 0.6875
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.18999969959259033,
+        "loss": 0.09646846354007721,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.025091705843806267,
+        "loss": 0.012945050373673439,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.00778172118589282,
+        "loss": 0.004362482111901045,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.007344667799770832,
+        "loss": 0.003810376860201359,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.01914403960108757,
+      "loss": 0.009763240814208984,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "elapsed_seconds": 11.673868186999982,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "R00_rule1",
+    "hash": "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+    "graph": "MaleCNS",
+    "block": 242,
+    "seeds": {
+      "init": 21194242,
+      "train": 23620000,
+      "val": 23720000,
+      "ood": 23820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 13800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.060087983741216155,
+    "long_q": 0.4672823487593557,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7051568031311035,
+        "loss": 0.7435157299041748,
+        "accuracy": 0.3359375,
+        "conflict_acc": 0.40625,
+        "both_correct": 0.0
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6981194019317627,
+        "loss": 0.3530154228210449,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6048753261566162,
+        "loss": 0.30402421951293945,
+        "accuracy": 0.8828125,
+        "conflict_acc": 0.765625,
+        "both_correct": 0.53125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.3738369941711426,
+        "loss": 0.18803265690803528,
+        "accuracy": 0.90625,
+        "conflict_acc": 0.8125,
+        "both_correct": 0.625
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.25400885939598083,
+        "loss": 0.12815998494625092,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.17909947037696838,
+        "loss": 0.0909346416592598,
+        "accuracy": 0.9609375,
+        "conflict_acc": 0.921875,
+        "both_correct": 0.84375
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.10557037591934204,
+        "loss": 0.05362604558467865,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.15306788682937622,
+      "loss": 0.0781729519367218,
+      "accuracy": 0.96875,
+      "conflict_acc": 0.9375,
+      "both_correct": 0.875
+    },
+    "elapsed_seconds": 12.170246870000028,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "A01_rule0",
+    "hash": "53ca54c412e1e5e8bd868559009d27666ad2adb28026eb9b79f3fb786affa955",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 5400,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": -0.04974942416291994,
+    "long_q": 0.20211017476621185,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7201358079910278,
+        "loss": 0.3983639180660248,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7351258993148804,
+        "loss": 0.4003792703151703,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.7050558924674988,
+        "loss": 0.37313851714134216,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.03125
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.5696576237678528,
+        "loss": 0.3013641834259033,
+        "accuracy": 0.859375,
+        "conflict_acc": 0.71875,
+        "both_correct": 0.4375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.3987632989883423,
+        "loss": 0.21233034133911133,
+        "accuracy": 0.9375,
+        "conflict_acc": 0.875,
+        "both_correct": 0.75
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.18959197402000427,
+        "loss": 0.10191355645656586,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9375
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.22351175546646118,
+      "loss": 0.12007032334804535,
+      "accuracy": 0.9609375,
+      "conflict_acc": 0.921875,
+      "both_correct": 0.84375
+    },
+    "elapsed_seconds": 10.680170857000007,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "A01_rule1",
+    "hash": "67cd1abcccb09ff0b21931f8267cc454ddc4d03ef449fe0c4a83742687b1a202",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 5400,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": -0.057470112321115874,
+    "long_q": 0.4751448840875657,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7807027697563171,
+        "loss": 0.43135637044906616,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6852620840072632,
+        "loss": 0.393984317779541,
+        "accuracy": 0.734375,
+        "conflict_acc": 0.46875,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.4615623354911804,
+        "loss": 0.26984700560569763,
+        "accuracy": 0.90625,
+        "conflict_acc": 0.8125,
+        "both_correct": 0.625
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.1548042595386505,
+        "loss": 0.10550665855407715,
+        "accuracy": 0.96875,
+        "conflict_acc": 0.9375,
+        "both_correct": 0.875
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.08676433563232422,
+        "loss": 0.05395727604627609,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.01371527835726738,
+        "loss": 0.007650735788047314,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.042426884174346924,
+      "loss": 0.02555115334689617,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "elapsed_seconds": 10.983376647,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "A01_rule2",
+    "hash": "d73ab9c6f84142dfe556a9a61a9c37da19d10e08490ad9a16922e358aafd99eb",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 5400,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": -0.07172639918607482,
+    "long_q": 0.4819854429682844,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7474430799484253,
+        "loss": 0.43095171451568604,
+        "accuracy": 0.734375,
+        "conflict_acc": 0.46875,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7382851839065552,
+        "loss": 0.4565317928791046,
+        "accuracy": 0.7578125,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.03125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.4507489800453186,
+        "loss": 0.2653287351131439,
+        "accuracy": 0.8671875,
+        "conflict_acc": 0.734375,
+        "both_correct": 0.46875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.18551000952720642,
+        "loss": 0.1735120713710785,
+        "accuracy": 0.90625,
+        "conflict_acc": 0.9375,
+        "both_correct": 0.875
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.02307218499481678,
+        "loss": 0.013144999742507935,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.009302539750933647,
+        "loss": 0.005157898645848036,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.013174008578062057,
+      "loss": 0.008291465230286121,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "elapsed_seconds": 11.397258599999986,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "R01_rule1",
+    "hash": "43e071bd68df1eaddaa727574c5aedfd8d0778173fa359994f768a43e252f398",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.009332850779548596,
+    "long_q": 0.45281870993649254,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7620561122894287,
+        "loss": 0.4721018075942993,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.25
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6113001704216003,
+        "loss": 0.3308680057525635,
+        "accuracy": 0.8125,
+        "conflict_acc": 0.625,
+        "both_correct": 0.25
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.44804513454437256,
+        "loss": 0.23350447416305542,
+        "accuracy": 0.875,
+        "conflict_acc": 0.75,
+        "both_correct": 0.53125
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.3410874009132385,
+        "loss": 0.18332180380821228,
+        "accuracy": 0.9296875,
+        "conflict_acc": 0.859375,
+        "both_correct": 0.71875
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0983276218175888,
+        "loss": 0.06843225657939911,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.014846570789813995,
+        "loss": 0.009256619960069656,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.023861471563577652,
+      "loss": 0.013391795568168163,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "elapsed_seconds": 11.51284494500004,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "A02_rule1",
+    "hash": "9022cd58dd784927afd0d7862842b917c0c504684ebdf00c5db1de4feaf5f12e",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 6600,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": -0.055786058203867395,
+    "long_q": 0.04088582696868848,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7346279621124268,
+        "loss": 0.39718198776245117,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7290022969245911,
+        "loss": 0.3940594494342804,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.7183488607406616,
+        "loss": 0.38760408759117126,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.7062987089157104,
+        "loss": 0.3770844638347626,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.6800695657730103,
+        "loss": 0.3512629270553589,
+        "accuracy": 0.7890625,
+        "conflict_acc": 0.578125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.4204963147640228,
+        "loss": 0.2270815372467041,
+        "accuracy": 0.96875,
+        "conflict_acc": 0.9375,
+        "both_correct": 0.875
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.4597722291946411,
+      "loss": 0.24605032801628113,
+      "accuracy": 0.890625,
+      "conflict_acc": 0.78125,
+      "both_correct": 0.5625
+    },
+    "elapsed_seconds": 11.355220900999996,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "A02_rule2",
+    "hash": "c7ce611639587b6b758fdac4cd56bf27b55a7933b1f5601da15a4d546aaf1e08",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 6600,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": -0.06839260149042481,
+    "long_q": 0.10768885456284694,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7511368989944458,
+        "loss": 0.4085565209388733,
+        "accuracy": 0.7578125,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7299697399139404,
+        "loss": 0.3930783271789551,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.7204698324203491,
+        "loss": 0.3879140019416809,
+        "accuracy": 0.7578125,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.03125
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6923388242721558,
+        "loss": 0.36737656593322754,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.5123763680458069,
+        "loss": 0.26565298438072205,
+        "accuracy": 0.9140625,
+        "conflict_acc": 0.828125,
+        "both_correct": 0.65625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.3047260642051697,
+        "loss": 0.1644948124885559,
+        "accuracy": 0.953125,
+        "conflict_acc": 0.90625,
+        "both_correct": 0.8125
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.30236586928367615,
+      "loss": 0.16133254766464233,
+      "accuracy": 0.953125,
+      "conflict_acc": 0.90625,
+      "both_correct": 0.8125
+    },
+    "elapsed_seconds": 11.262558723999973,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "A02_rule0",
+    "hash": "9d5b76455ef8680a13f7c517bcefa355ade649dfd84a76b223d2f0910ac72b30",
+    "graph": "MaleCNS",
+    "block": 242,
+    "seeds": {
+      "init": 21194242,
+      "train": 23620000,
+      "val": 23720000,
+      "ood": 23820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 13800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.08149870588640529,
+    "long_q": 0.5430677534235,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7051568031311035,
+        "loss": 0.7435157299041748,
+        "accuracy": 0.3359375,
+        "conflict_acc": 0.40625,
+        "both_correct": 0.0
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6958777904510498,
+        "loss": 0.35171204805374146,
+        "accuracy": 0.7578125,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.5774353742599487,
+        "loss": 0.29010406136512756,
+        "accuracy": 0.8984375,
+        "conflict_acc": 0.796875,
+        "both_correct": 0.59375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.30849161744117737,
+        "loss": 0.15626408159732819,
+        "accuracy": 0.953125,
+        "conflict_acc": 0.90625,
+        "both_correct": 0.8125
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.2024337500333786,
+        "loss": 0.10596151649951935,
+        "accuracy": 0.9609375,
+        "conflict_acc": 0.921875,
+        "both_correct": 0.84375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.07940307259559631,
+        "loss": 0.04072251543402672,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.036686185747385025,
+        "loss": 0.019261673092842102,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.062238845974206924,
+      "loss": 0.032502882182598114,
+      "accuracy": 0.9921875,
+      "conflict_acc": 0.984375,
+      "both_correct": 0.96875
+    },
+    "elapsed_seconds": 12.455660661000024,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "A02_rule1",
+    "hash": "7a0f60a963def04331c45e5f1ede7fc0ba6a71094ac7afb12253dda16ddbaddf",
+    "graph": "MaleCNS",
+    "block": 242,
+    "seeds": {
+      "init": 21194242,
+      "train": 23620000,
+      "val": 23720000,
+      "ood": 23820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 13800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": -0.0008076762719497754,
+    "long_q": -0.000609709908919287,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7051568031311035,
+        "loss": 0.7435157299041748,
+        "accuracy": 0.3359375,
+        "conflict_acc": 0.40625,
+        "both_correct": 0.0
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6936587691307068,
+        "loss": 0.4155687093734741,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6937552690505981,
+        "loss": 0.39987999200820923,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6933543682098389,
+        "loss": 0.3915863633155823,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.694053053855896,
+        "loss": 0.3917352855205536,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.6933656930923462,
+        "loss": 0.3865949511528015,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.6932316422462463,
+        "loss": 0.38316255807876587,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.6944007873535156,
+      "loss": 0.3839564621448517,
+      "accuracy": 0.75,
+      "conflict_acc": 0.5,
+      "both_correct": 0.0
+    },
+    "elapsed_seconds": 12.396386492999966,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "A02_rule2",
+    "hash": "4903a8ed1c2978e621540327bfb362fc575761bb1b91acdc4d0d344130c2803a",
+    "graph": "MaleCNS",
+    "block": 242,
+    "seeds": {
+      "init": 21194242,
+      "train": 23620000,
+      "val": 23720000,
+      "ood": 23820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 13800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": -0.0020812937929144404,
+    "long_q": -0.0011648555740166877,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7051568031311035,
+        "loss": 0.7435157299041748,
+        "accuracy": 0.3359375,
+        "conflict_acc": 0.40625,
+        "both_correct": 0.0
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6954387426376343,
+        "loss": 0.4370233416557312,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6937409043312073,
+        "loss": 0.4130076766014099,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6937669515609741,
+        "loss": 0.40639448165893555,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6938213109970093,
+        "loss": 0.4013395309448242,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.6934981346130371,
+        "loss": 0.3946903944015503,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.693461537361145,
+        "loss": 0.3891197443008423,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.694381594657898,
+      "loss": 0.39010629057884216,
+      "accuracy": 0.75,
+      "conflict_acc": 0.5,
+      "both_correct": 0.0
+    },
+    "elapsed_seconds": 12.19138525599999,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "R02_rule0",
+    "hash": "4f8f49ec57fb548ae2d08656334ee63cc10d1376051158561a349deacc1b4bfc",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 9000,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.0042993055497585475,
+    "long_q": 0.5280556599116135,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6936770081520081,
+        "loss": 0.3531434237957001,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6866572499275208,
+        "loss": 0.3465422987937927,
+        "accuracy": 0.7578125,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.28125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.4347609877586365,
+        "loss": 0.2249370813369751,
+        "accuracy": 0.8984375,
+        "conflict_acc": 0.796875,
+        "both_correct": 0.65625
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.1323966085910797,
+        "loss": 0.07002806663513184,
+        "accuracy": 0.9609375,
+        "conflict_acc": 0.921875,
+        "both_correct": 0.875
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.01232294924557209,
+        "loss": 0.007962199859321117,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.0029465286061167717,
+        "loss": 0.001531585119664669,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.004124242812395096,
+      "loss": 0.002274721395224333,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "elapsed_seconds": 11.55337870400001,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "R02_rule1",
+    "hash": "8ff982f096cb02509a261c28292da9addd01e8bf83686dfd31bcba55e7fc36b1",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 9600,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.12632665026656842,
+    "long_q": 0.699860084767044,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7200276851654053,
+        "loss": 0.37369346618652344,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.491140753030777,
+        "loss": 0.26241976022720337,
+        "accuracy": 0.8828125,
+        "conflict_acc": 0.765625,
+        "both_correct": 0.53125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.03319159522652626,
+        "loss": 0.017616314813494682,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.002493517706170678,
+        "loss": 0.0014131090138107538,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0008557499968446791,
+        "loss": 0.00047139707021415234,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.0005375149776227772,
+        "loss": 0.00034143298398703337,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.021305592730641365,
+      "loss": 0.01069526094943285,
+      "accuracy": 0.9921875,
+      "conflict_acc": 0.984375,
+      "both_correct": 0.96875
+    },
+    "elapsed_seconds": 11.634566541000027,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "R02_rule2",
+    "hash": "50a0f5a80ce157178c698085eda92a3aeecc5c9ee1360e29e88dfcf31415535f",
+    "graph": "MaleCNS",
+    "block": 241,
+    "seeds": {
+      "init": 21194241,
+      "train": 23610000,
+      "val": 23710000,
+      "ood": 23810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7200,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": -0.040115729983514425,
+    "long_q": 0.00025079095278535135,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7672632932662964,
+        "loss": 1.0110478401184082,
+        "accuracy": 0.3203125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7326865196228027,
+        "loss": 0.39917969703674316,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7092200517654419,
+        "loss": 0.37910357117652893,
+        "accuracy": 0.7265625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6966930627822876,
+        "loss": 0.36690083146095276,
+        "accuracy": 0.7890625,
+        "conflict_acc": 0.578125,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6952694654464722,
+        "loss": 0.36341190338134766,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.707740306854248,
+        "loss": 0.3671063184738159,
+        "accuracy": 0.734375,
+        "conflict_acc": 0.46875,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.6162306666374207,
+        "loss": 0.31708937883377075,
+        "accuracy": 0.828125,
+        "conflict_acc": 0.65625,
+        "both_correct": 0.34375
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.6764683723449707,
+      "loss": 0.34797459840774536,
+      "accuracy": 0.7890625,
+      "conflict_acc": 0.578125,
+      "both_correct": 0.21875
+    },
+    "elapsed_seconds": 11.622672744000056,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "R02_rule0",
+    "hash": "f1ff70a1b620a640604e6d41c02ceefb0f10fd42026ff853907b1bbe9746f2c5",
+    "graph": "MaleCNS",
+    "block": 242,
+    "seeds": {
+      "init": 21194242,
+      "train": 23620000,
+      "val": 23720000,
+      "ood": 23820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 14400,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.002106655738245866,
+    "long_q": 0.19251188034910882,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7051568031311035,
+        "loss": 0.7435157299041748,
+        "accuracy": 0.3359375,
+        "conflict_acc": 0.40625,
+        "both_correct": 0.0
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6959702968597412,
+        "loss": 0.35425087809562683,
+        "accuracy": 0.7265625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6874036192893982,
+        "loss": 0.34668034315109253,
+        "accuracy": 0.7265625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6650286912918091,
+        "loss": 0.3341994881629944,
+        "accuracy": 0.796875,
+        "conflict_acc": 0.59375,
+        "both_correct": 0.1875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.5349308252334595,
+        "loss": 0.2684723138809204,
+        "accuracy": 0.84375,
+        "conflict_acc": 0.6875,
+        "both_correct": 0.375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.4297908544540405,
+        "loss": 0.21559485793113708,
+        "accuracy": 0.90625,
+        "conflict_acc": 0.8125,
+        "both_correct": 0.65625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.34512439370155334,
+        "loss": 0.1729695200920105,
+        "accuracy": 0.9140625,
+        "conflict_acc": 0.828125,
+        "both_correct": 0.65625
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.4802454113960266,
+      "loss": 0.24052569270133972,
+      "accuracy": 0.875,
+      "conflict_acc": 0.75,
+      "both_correct": 0.5
+    },
+    "elapsed_seconds": 12.229761265999969,
+    "peak_allocated_bytes": 22050816,
+    "phase": "meta_dev"
+  },
+  {
+    "name": "Lion_lr0.024",
+    "hash": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 341,
+    "seeds": {
+      "init": 21194341,
+      "train": 24610000,
+      "val": 24710000,
+      "ood": 24810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.1468556818542779,
+    "long_q": 0.5992655416158984,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6926106214523315,
+        "loss": 0.7084367871284485,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.706345796585083,
+        "loss": 0.3676493465900421,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.4763633608818054,
+        "loss": 0.24223214387893677,
+        "accuracy": 0.859375,
+        "conflict_acc": 0.71875,
+        "both_correct": 0.46875
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.3538004159927368,
+        "loss": 0.1796630322933197,
+        "accuracy": 0.90625,
+        "conflict_acc": 0.8125,
+        "both_correct": 0.625
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.09263429790735245,
+        "loss": 0.04860329627990723,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.014635920524597168,
+        "loss": 0.01010414119809866,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.02282796800136566,
+        "loss": 0.012283929623663425,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.03448740765452385,
+      "loss": 0.01781480759382248,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "elapsed_seconds": 11.774301759999958,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "fixed_rule0",
+    "hash": "009efa589128e9e20ac58259f26ac4f4f5d5ba4b02ddef784d21ef3172836735",
+    "graph": "MaleCNS",
+    "block": 341,
+    "seeds": {
+      "init": 21194341,
+      "train": 24610000,
+      "val": 24710000,
+      "ood": 24810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.1255169774441377,
+    "long_q": 0.6541404316440447,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6926106214523315,
+        "loss": 0.7084367871284485,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7030479907989502,
+        "loss": 0.3652578294277191,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.03125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.5092428922653198,
+        "loss": 0.2663216292858124,
+        "accuracy": 0.8359375,
+        "conflict_acc": 0.671875,
+        "both_correct": 0.34375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.11165793985128403,
+        "loss": 0.05707233399152756,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.028694605454802513,
+        "loss": 0.014829087071120739,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0734056681394577,
+        "loss": 0.03828401863574982,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.01234041154384613,
+        "loss": 0.009479464963078499,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.045739978551864624,
+      "loss": 0.0259291622787714,
+      "accuracy": 0.9921875,
+      "conflict_acc": 0.984375,
+      "both_correct": 0.96875
+    },
+    "elapsed_seconds": 11.0333118100001,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "fixed_rule1",
+    "hash": "3ef58e0790129cab3cbe7c8f411a48a319da31ca41a9bebee78689a3332b2746",
+    "graph": "MaleCNS",
+    "block": 341,
+    "seeds": {
+      "init": 21194341,
+      "train": 24610000,
+      "val": 24710000,
+      "ood": 24810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 8400,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.11272267209850073,
+    "long_q": 0.6620434342884605,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6926106214523315,
+        "loss": 0.7084367871284485,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6973567605018616,
+        "loss": 0.3581574559211731,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.532670795917511,
+        "loss": 0.2681617736816406,
+        "accuracy": 0.890625,
+        "conflict_acc": 0.78125,
+        "both_correct": 0.59375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.14817753434181213,
+        "loss": 0.07973524183034897,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.010246282443404198,
+        "loss": 0.006125141866505146,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.010888113640248775,
+        "loss": 0.005500282160937786,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.006182357203215361,
+        "loss": 0.0032323519699275494,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.018930675461888313,
+      "loss": 0.010037830099463463,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "elapsed_seconds": 11.393615364000084,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "fixed_rule2",
+    "hash": "38f72bb45cbdab642ac1b01cb85385969822032d6b26864f8bfa17e17766354f",
+    "graph": "MaleCNS",
+    "block": 341,
+    "seeds": {
+      "init": 21194341,
+      "train": 24610000,
+      "val": 24710000,
+      "ood": 24810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.5013479596787257,
+    "long_q": 0.7073874257127786,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6926106214523315,
+        "loss": 0.7084367871284485,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6739559173583984,
+        "loss": 0.3518161475658417,
+        "accuracy": 0.796875,
+        "conflict_acc": 0.59375,
+        "both_correct": 0.1875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.017322594299912453,
+        "loss": 0.009372366592288017,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.29619571566581726,
+        "loss": 0.14844824373722076,
+        "accuracy": 0.9453125,
+        "conflict_acc": 0.890625,
+        "both_correct": 0.78125
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.03782704472541809,
+        "loss": 0.043644800782203674,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.09460775554180145,
+        "loss": 0.05702052637934685,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.09703245759010315,
+        "loss": 0.04902604967355728,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9375
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.08454269170761108,
+      "loss": 0.04310855269432068,
+      "accuracy": 0.984375,
+      "conflict_acc": 0.96875,
+      "both_correct": 0.9375
+    },
+    "elapsed_seconds": 11.414522867999949,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "AdamW_lr0.012",
+    "hash": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "rewired_00",
+    "block": 342,
+    "seeds": {
+      "init": 21194342,
+      "train": 24620000,
+      "val": 24720000,
+      "ood": 24820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 13800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.06157915931552216,
+    "long_q": 0.5254533566071112,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.8475024700164795,
+        "loss": 0.7947585582733154,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.34375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6884927749633789,
+        "loss": 0.3477686941623688,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6124347448348999,
+        "loss": 0.30710557103157043,
+        "accuracy": 0.8515625,
+        "conflict_acc": 0.703125,
+        "both_correct": 0.5
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.42877015471458435,
+        "loss": 0.21561932563781738,
+        "accuracy": 0.875,
+        "conflict_acc": 0.75,
+        "both_correct": 0.5
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.16922850906848907,
+        "loss": 0.08597724884748459,
+        "accuracy": 0.9609375,
+        "conflict_acc": 0.921875,
+        "both_correct": 0.84375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.05625135451555252,
+        "loss": 0.0287692341953516,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.018406469374895096,
+        "loss": 0.009777145460247993,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.024371903389692307,
+      "loss": 0.013224714435636997,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "elapsed_seconds": 12.208558976999939,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "fixed_rule0",
+    "hash": "205697a97575a91eeccee74204b7e8dd8001c09afa1ff6128113ce150da5ff93",
+    "graph": "rewired_00",
+    "block": 342,
+    "seeds": {
+      "init": 21194342,
+      "train": 24620000,
+      "val": 24720000,
+      "ood": 24820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 13800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.029742891870692345,
+    "long_q": 0.26352706403253656,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.8475024700164795,
+        "loss": 0.7947585582733154,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.34375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6867731809616089,
+        "loss": 0.3572191894054413,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.3125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6582887768745422,
+        "loss": 0.34257903695106506,
+        "accuracy": 0.84375,
+        "conflict_acc": 0.6875,
+        "both_correct": 0.40625
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6646988391876221,
+        "loss": 0.34857872128486633,
+        "accuracy": 0.78125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.125
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.5714767575263977,
+        "loss": 0.302571177482605,
+        "accuracy": 0.859375,
+        "conflict_acc": 0.71875,
+        "both_correct": 0.4375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.25074684619903564,
+        "loss": 0.1307816207408905,
+        "accuracy": 0.921875,
+        "conflict_acc": 0.84375,
+        "both_correct": 0.78125
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.2309204339981079,
+        "loss": 0.11865957081317902,
+        "accuracy": 0.9453125,
+        "conflict_acc": 0.890625,
+        "both_correct": 0.78125
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.2028571367263794,
+      "loss": 0.10467013716697693,
+      "accuracy": 0.9609375,
+      "conflict_acc": 0.921875,
+      "both_correct": 0.84375
+    },
+    "elapsed_seconds": 12.119843785999933,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "fixed_rule1",
+    "hash": "2aee11b9151caa1f46f51a62bc156dcba35a43a4bde5e2c7887cab83b58b8b37",
+    "graph": "rewired_00",
+    "block": 342,
+    "seeds": {
+      "init": 21194342,
+      "train": 24620000,
+      "val": 24720000,
+      "ood": 24820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 13800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.06996253962315524,
+    "long_q": 0.56205481610767,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.8475024700164795,
+        "loss": 0.7947585582733154,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.34375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6882592439651489,
+        "loss": 0.3474438190460205,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6010464429855347,
+        "loss": 0.30134934186935425,
+        "accuracy": 0.8359375,
+        "conflict_acc": 0.671875,
+        "both_correct": 0.4375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.355388879776001,
+        "loss": 0.17905297875404358,
+        "accuracy": 0.921875,
+        "conflict_acc": 0.84375,
+        "both_correct": 0.6875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.1282740831375122,
+        "loss": 0.06530381739139557,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.03326742351055145,
+        "loss": 0.017396824434399605,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.015126743353903294,
+        "loss": 0.008059641346335411,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.021275928243994713,
+      "loss": 0.011656103655695915,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "elapsed_seconds": 12.447431305999999,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "fixed_rule2",
+    "hash": "fb4f864c681a51673b2f54ab3ab31233ef45dbe048a7d2f55e4c1b8c467dcd52",
+    "graph": "rewired_00",
+    "block": 342,
+    "seeds": {
+      "init": 21194342,
+      "train": 24620000,
+      "val": 24720000,
+      "ood": 24820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 13800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": -0.0287946280251683,
+    "long_q": 0.11784707432955288,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.8475024700164795,
+        "loss": 0.7947585582733154,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.34375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.696861982345581,
+        "loss": 0.3723965883255005,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.729350209236145,
+        "loss": 0.3913465142250061,
+        "accuracy": 0.796875,
+        "conflict_acc": 0.59375,
+        "both_correct": 0.1875
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6894599199295044,
+        "loss": 0.35638320446014404,
+        "accuracy": 0.7109375,
+        "conflict_acc": 0.421875,
+        "both_correct": 0.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.7319886088371277,
+        "loss": 0.38388097286224365,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.5969711542129517,
+        "loss": 0.30588310956954956,
+        "accuracy": 0.8515625,
+        "conflict_acc": 0.703125,
+        "both_correct": 0.40625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.224139004945755,
+        "loss": 0.12216393649578094,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.22875083982944489,
+      "loss": 0.12642250955104828,
+      "accuracy": 0.953125,
+      "conflict_acc": 0.90625,
+      "both_correct": 0.8125
+    },
+    "elapsed_seconds": 12.191260046000025,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "Lion_lr0.024",
+    "hash": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "rewired_01",
+    "block": 343,
+    "seeds": {
+      "init": 21194343,
+      "train": 24630000,
+      "val": 24730000,
+      "ood": 24830000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.49751161121026644,
+    "long_q": 0.7439922373634629,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.687488317489624,
+        "loss": 0.7126158475875854,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.660837709903717,
+        "loss": 0.33971622586250305,
+        "accuracy": 0.78125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.03575911000370979,
+        "loss": 0.018681436777114868,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.0016453319694846869,
+        "loss": 0.005613692104816437,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.0677562803030014,
+        "loss": 0.039443135261535645,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.2501814663410187,
+        "loss": 0.12741988897323608,
+        "accuracy": 0.96875,
+        "conflict_acc": 0.9375,
+        "both_correct": 0.875
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.04852645471692085,
+        "loss": 0.03290819376707077,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9375
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.0629560574889183,
+      "loss": 0.04015954211354256,
+      "accuracy": 0.984375,
+      "conflict_acc": 0.96875,
+      "both_correct": 0.9375
+    },
+    "elapsed_seconds": 11.658223141000008,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "fixed_rule0",
+    "hash": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+    "graph": "rewired_01",
+    "block": 343,
+    "seeds": {
+      "init": 21194343,
+      "train": 24630000,
+      "val": 24730000,
+      "ood": 24830000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.4897307103136661,
+    "long_q": 0.7958645583723643,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.687488317489624,
+        "loss": 0.7126158475875854,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.5787451863288879,
+        "loss": 0.2939014434814453,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.25
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.12863825261592865,
+        "loss": 0.06609677523374557,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.031521108001470566,
+        "loss": 0.02904556132853031,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.01083672046661377,
+        "loss": 0.0063805668614804745,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.07284970581531525,
+        "loss": 0.043122127652168274,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.026384461671113968,
+        "loss": 0.013801836408674717,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.1043284609913826,
+      "loss": 0.05254615843296051,
+      "accuracy": 0.984375,
+      "conflict_acc": 0.96875,
+      "both_correct": 0.9375
+    },
+    "elapsed_seconds": 11.413842549000037,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "fixed_rule1",
+    "hash": "de338380da2a51d3502e9071c933d5b9beb704e07da4fb8782947089d6570073",
+    "graph": "rewired_01",
+    "block": 343,
+    "seeds": {
+      "init": 21194343,
+      "train": 24630000,
+      "val": 24730000,
+      "ood": 24830000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 8400,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.45833608356733635,
+    "long_q": 0.7073508592452533,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.687488317489624,
+        "loss": 0.7126158475875854,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.5616700053215027,
+        "loss": 0.29177284240722656,
+        "accuracy": 0.8203125,
+        "conflict_acc": 0.640625,
+        "both_correct": 0.28125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.1892356276512146,
+        "loss": 0.0990566611289978,
+        "accuracy": 0.9609375,
+        "conflict_acc": 0.921875,
+        "both_correct": 0.84375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.07362118363380432,
+        "loss": 0.037541426718235016,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9375
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.05874251201748848,
+        "loss": 0.051545292139053345,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.1502474993467331,
+        "loss": 0.10106257349252701,
+        "accuracy": 0.953125,
+        "conflict_acc": 0.921875,
+        "both_correct": 0.84375
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.18357673287391663,
+        "loss": 0.12691055238246918,
+        "accuracy": 0.9296875,
+        "conflict_acc": 0.875,
+        "both_correct": 0.75
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.2425433248281479,
+      "loss": 0.1601201444864273,
+      "accuracy": 0.9453125,
+      "conflict_acc": 0.90625,
+      "both_correct": 0.8125
+    },
+    "elapsed_seconds": 11.549353077999967,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "fixed_rule2",
+    "hash": "228b6f004911fb81c63502955ed05931178fbf3e9adffea0561f23d269f0c422",
+    "graph": "rewired_01",
+    "block": 343,
+    "seeds": {
+      "init": 21194343,
+      "train": 24630000,
+      "val": 24730000,
+      "ood": 24830000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 8400,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.6508622448072741,
+    "long_q": 0.7918988664100546,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.687488317489624,
+        "loss": 0.7126158475875854,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.32349294424057007,
+        "loss": 0.17308250069618225,
+        "accuracy": 0.96875,
+        "conflict_acc": 0.9375,
+        "both_correct": 0.875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.16051475703716278,
+        "loss": 0.08360164612531662,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.022227449342608452,
+        "loss": 0.01754106394946575,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.06391989439725876,
+        "loss": 0.03499674052000046,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.13406990468502045,
+        "loss": 0.07680250704288483,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.16124333441257477,
+        "loss": 0.25537484884262085,
+        "accuracy": 0.890625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.4622765779495239,
+      "loss": 0.5685998797416687,
+      "accuracy": 0.75,
+      "conflict_acc": 0.796875,
+      "both_correct": 0.59375
+    },
+    "elapsed_seconds": 11.959219622999967,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "static_adaptive_rule0",
+    "hash": "fd1c078210b8920f7baa0efff773590820de793da8a527e8763b81170860b364",
+    "graph": "MaleCNS",
+    "block": 341,
+    "seeds": {
+      "init": 21194341,
+      "train": 24610000,
+      "val": 24710000,
+      "ood": 24810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.5193389250495803,
+    "long_q": 0.7618069347930867,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6926106214523315,
+        "loss": 0.7084367871284485,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6404924392700195,
+        "loss": 0.33678585290908813,
+        "accuracy": 0.8515625,
+        "conflict_acc": 0.703125,
+        "both_correct": 0.4375
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.025845298543572426,
+        "loss": 0.015723368152976036,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.10739897191524506,
+        "loss": 0.05712645500898361,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.027523335069417953,
+        "loss": 0.01766257733106613,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.1267443597316742,
+        "loss": 0.08676944673061371,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.06261270493268967,
+        "loss": 0.09707312285900116,
+        "accuracy": 0.953125,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9375
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.059213295578956604,
+      "loss": 0.12789210677146912,
+      "accuracy": 0.9453125,
+      "conflict_acc": 0.984375,
+      "both_correct": 0.96875
+    },
+    "elapsed_seconds": 11.874789309999983,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "static_adaptive_rule1",
+    "hash": "c8f6fb958ebdc50952ff1ae95e047fa75a627bd33af646b60eebc24995bbcade",
+    "graph": "MaleCNS",
+    "block": 341,
+    "seeds": {
+      "init": 21194341,
+      "train": 24610000,
+      "val": 24710000,
+      "ood": 24810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.4794813182441716,
+    "long_q": 0.718553926464786,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6926106214523315,
+        "loss": 0.7084367871284485,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6597230434417725,
+        "loss": 0.3390829265117645,
+        "accuracy": 0.8046875,
+        "conflict_acc": 0.609375,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.061869069933891296,
+        "loss": 0.03450237959623337,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.02776050567626953,
+        "loss": 0.016086004674434662,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.1711912453174591,
+        "loss": 0.08898402005434036,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0968249961733818,
+        "loss": 0.05216255784034729,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.15313245356082916,
+        "loss": 0.07674874365329742,
+        "accuracy": 0.96875,
+        "conflict_acc": 0.9375,
+        "both_correct": 0.875
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.2477409839630127,
+      "loss": 0.15071618556976318,
+      "accuracy": 0.9453125,
+      "conflict_acc": 0.921875,
+      "both_correct": 0.84375
+    },
+    "elapsed_seconds": 11.420465427999943,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "static_adaptive_rule2",
+    "hash": "8e01b490dabe0e4e422f970fda29c6b0b5abda776b97bf683f1e95241985acaa",
+    "graph": "MaleCNS",
+    "block": 341,
+    "seeds": {
+      "init": 21194341,
+      "train": 24610000,
+      "val": 24710000,
+      "ood": 24810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 8400,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.08080802356054018,
+    "long_q": 0.6757586273442467,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6926106214523315,
+        "loss": 0.7084367871284485,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6954585313796997,
+        "loss": 0.36544710397720337,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.5788121223449707,
+        "loss": 0.2953740656375885,
+        "accuracy": 0.8984375,
+        "conflict_acc": 0.796875,
+        "both_correct": 0.59375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.029295234009623528,
+        "loss": 0.015310070477426052,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.015162183903157711,
+        "loss": 0.007684704847633839,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.011331981047987938,
+        "loss": 0.005722250323742628,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.018421906977891922,
+        "loss": 0.009421970695257187,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.05468754842877388,
+      "loss": 0.02742980420589447,
+      "accuracy": 0.9921875,
+      "conflict_acc": 0.984375,
+      "both_correct": 0.96875
+    },
+    "elapsed_seconds": 11.710852885999998,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "static_adaptive_rule0",
+    "hash": "babe55eb3558cc5ac1f87281ae74be8f284b8fd797ddd92a5a9fcf0ea33f6c31",
+    "graph": "rewired_00",
+    "block": 342,
+    "seeds": {
+      "init": 21194342,
+      "train": 24620000,
+      "val": 24720000,
+      "ood": 24820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 13800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.01923221515887452,
+    "long_q": 0.3885138982979237,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.8475024700164795,
+        "loss": 0.7947585582733154,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.34375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6975107192993164,
+        "loss": 0.35217899084091187,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.25
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6621221303939819,
+        "loss": 0.33334603905677795,
+        "accuracy": 0.8203125,
+        "conflict_acc": 0.640625,
+        "both_correct": 0.40625
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6355067491531372,
+        "loss": 0.31898072361946106,
+        "accuracy": 0.828125,
+        "conflict_acc": 0.65625,
+        "both_correct": 0.3125
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.3799315094947815,
+        "loss": 0.1944160759449005,
+        "accuracy": 0.8984375,
+        "conflict_acc": 0.796875,
+        "both_correct": 0.59375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.14191138744354248,
+        "loss": 0.07290609180927277,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.026116708293557167,
+        "loss": 0.013604406267404556,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.034685131162405014,
+      "loss": 0.018674254417419434,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "elapsed_seconds": 12.034027698999921,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "static_adaptive_rule2",
+    "hash": "4cbcdc07ec4024747369cc2d6b735c0b2ede27d20da6d1e23642434bf4b2aa8a",
+    "graph": "rewired_00",
+    "block": 342,
+    "seeds": {
+      "init": 21194342,
+      "train": 24620000,
+      "val": 24720000,
+      "ood": 24820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 14400,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.017671128636992828,
+    "long_q": 0.31638940725795694,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.8475024700164795,
+        "loss": 0.7947585582733154,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.34375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6975816488265991,
+        "loss": 0.3544062077999115,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.1875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6642153263092041,
+        "loss": 0.33433523774147034,
+        "accuracy": 0.828125,
+        "conflict_acc": 0.65625,
+        "both_correct": 0.34375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6415021419525146,
+        "loss": 0.3215859532356262,
+        "accuracy": 0.84375,
+        "conflict_acc": 0.6875,
+        "both_correct": 0.375
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.4753250181674957,
+        "loss": 0.23809653520584106,
+        "accuracy": 0.859375,
+        "conflict_acc": 0.71875,
+        "both_correct": 0.46875
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.2597513794898987,
+        "loss": 0.130273699760437,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.10468101501464844,
+        "loss": 0.05286693945527077,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.12892524898052216,
+      "loss": 0.06523559987545013,
+      "accuracy": 0.9921875,
+      "conflict_acc": 0.984375,
+      "both_correct": 0.96875
+    },
+    "elapsed_seconds": 12.289719323999975,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "static_adaptive_rule1",
+    "hash": "c8f6fb958ebdc50952ff1ae95e047fa75a627bd33af646b60eebc24995bbcade",
+    "graph": "rewired_01",
+    "block": 343,
+    "seeds": {
+      "init": 21194343,
+      "train": 24630000,
+      "val": 24730000,
+      "ood": 24830000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.48770568984216633,
+    "long_q": 0.62463949825255,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.687488317489624,
+        "loss": 0.7126158475875854,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.5467112064361572,
+        "loss": 0.28216180205345154,
+        "accuracy": 0.828125,
+        "conflict_acc": 0.65625,
+        "both_correct": 0.375
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.1634795069694519,
+        "loss": 0.08274845778942108,
+        "accuracy": 0.9609375,
+        "conflict_acc": 0.921875,
+        "both_correct": 0.84375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.16415196657180786,
+        "loss": 0.08412246406078339,
+        "accuracy": 0.953125,
+        "conflict_acc": 0.90625,
+        "both_correct": 0.8125
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.21463395655155182,
+        "loss": 0.12176873534917831,
+        "accuracy": 0.9453125,
+        "conflict_acc": 0.890625,
+        "both_correct": 0.78125
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.27435359358787537,
+        "loss": 0.14659930765628815,
+        "accuracy": 0.9140625,
+        "conflict_acc": 0.828125,
+        "both_correct": 0.6875
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.19775021076202393,
+        "loss": 0.10050679743289948,
+        "accuracy": 0.9296875,
+        "conflict_acc": 0.859375,
+        "both_correct": 0.71875
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.43979600071907043,
+      "loss": 0.23163500428199768,
+      "accuracy": 0.8828125,
+      "conflict_acc": 0.78125,
+      "both_correct": 0.5625
+    },
+    "elapsed_seconds": 11.145317364999983,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "static_adaptive_rule2",
+    "hash": "8e01b490dabe0e4e422f970fda29c6b0b5abda776b97bf683f1e95241985acaa",
+    "graph": "rewired_01",
+    "block": 343,
+    "seeds": {
+      "init": 21194343,
+      "train": 24630000,
+      "val": 24730000,
+      "ood": 24830000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 8400,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.24130659740547888,
+    "long_q": 0.7132546865700958,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.687488317489624,
+        "loss": 0.7126158475875854,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7151827812194824,
+        "loss": 0.36483800411224365,
+        "accuracy": 0.7265625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.34375
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.33658960461616516,
+        "loss": 0.16911226511001587,
+        "accuracy": 0.8828125,
+        "conflict_acc": 0.765625,
+        "both_correct": 0.65625
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.0035111040342599154,
+        "loss": 0.0018263629171997309,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.05713587999343872,
+        "loss": 0.02906169183552265,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.058834102004766464,
+        "loss": 0.03235645219683647,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9375
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.02128676138818264,
+        "loss": 0.011699626222252846,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.05640275776386261,
+      "loss": 0.029681455343961716,
+      "accuracy": 0.9921875,
+      "conflict_acc": 0.984375,
+      "both_correct": 0.96875
+    },
+    "elapsed_seconds": 11.334915121000108,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "random_rule0",
+    "hash": "6463e5bb8b9e8340026ac390a82211b373a61d9e43b1cb9feeeb1720fb236347",
+    "graph": "MaleCNS",
+    "block": 341,
+    "seeds": {
+      "init": 21194341,
+      "train": 24610000,
+      "val": 24710000,
+      "ood": 24810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.31406820041492434,
+    "long_q": 0.6903105458919023,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6926106214523315,
+        "loss": 0.7084367871284485,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6825956702232361,
+        "loss": 0.35391390323638916,
+        "accuracy": 0.7890625,
+        "conflict_acc": 0.578125,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.26830771565437317,
+        "loss": 0.1377749741077423,
+        "accuracy": 0.9296875,
+        "conflict_acc": 0.859375,
+        "both_correct": 0.75
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.08850836753845215,
+        "loss": 0.045007750391960144,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9375
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.04024095833301544,
+        "loss": 0.021066967397928238,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.18049266934394836,
+        "loss": 0.09546393156051636,
+        "accuracy": 0.953125,
+        "conflict_acc": 0.90625,
+        "both_correct": 0.8125
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.027816850692033768,
+        "loss": 0.014419515617191792,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.07087792456150055,
+      "loss": 0.03939599543809891,
+      "accuracy": 0.9921875,
+      "conflict_acc": 0.984375,
+      "both_correct": 0.96875
+    },
+    "elapsed_seconds": 11.573902827999973,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "random_rule1",
+    "hash": "6863ef6b2019e6620269b683f5aef9f8c273501d804fc9dea46d2e5e37d8110b",
+    "graph": "MaleCNS",
+    "block": 341,
+    "seeds": {
+      "init": 21194341,
+      "train": 24610000,
+      "val": 24710000,
+      "ood": 24810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.3084991227081789,
+    "long_q": 0.7391245549005907,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6926106214523315,
+        "loss": 0.7084367871284485,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6888378858566284,
+        "loss": 0.35331541299819946,
+        "accuracy": 0.7578125,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.26978588104248047,
+        "loss": 0.14292548596858978,
+        "accuracy": 0.9609375,
+        "conflict_acc": 0.921875,
+        "both_correct": 0.84375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.05916114151477814,
+        "loss": 0.03790179640054703,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.018019184470176697,
+        "loss": 0.011296496726572514,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.04146209731698036,
+        "loss": 0.0227377787232399,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.007684285286813974,
+        "loss": 0.0050522140227258205,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.0051184301264584064,
+      "loss": 0.0037549175322055817,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "elapsed_seconds": 11.462408779999919,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "random_rule2",
+    "hash": "5306bf058e0abfc6afd9a2c2ce395803042cfab966539e655ba04ccf02fcea5c",
+    "graph": "MaleCNS",
+    "block": 341,
+    "seeds": {
+      "init": 21194341,
+      "train": 24610000,
+      "val": 24710000,
+      "ood": 24810000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.4008311260094247,
+    "long_q": 0.6692040516507882,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6926106214523315,
+        "loss": 0.7084367871284485,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.651648998260498,
+        "loss": 0.33853599429130554,
+        "accuracy": 0.78125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.1789754331111908,
+        "loss": 0.0940222218632698,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.027705950662493706,
+        "loss": 0.01551321242004633,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.04231342673301697,
+        "loss": 0.021937943994998932,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.36876749992370605,
+        "loss": 0.18608908355236053,
+        "accuracy": 0.9375,
+        "conflict_acc": 0.875,
+        "both_correct": 0.75
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.10633036494255066,
+        "loss": 0.0825250893831253,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9375
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.1705513298511505,
+      "loss": 0.09921423345804214,
+      "accuracy": 0.984375,
+      "conflict_acc": 0.96875,
+      "both_correct": 0.9375
+    },
+    "elapsed_seconds": 11.58916810200003,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "random_rule0",
+    "hash": "2613011b129d7220c23bb6c0aa333d6c18b3a6041bdd9d5334dce5c0a232f1a8",
+    "graph": "rewired_00",
+    "block": 342,
+    "seeds": {
+      "init": 21194342,
+      "train": 24620000,
+      "val": 24720000,
+      "ood": 24820000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 13800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.06463262529026592,
+    "long_q": 0.525053738794458,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.8475024700164795,
+        "loss": 0.7947585582733154,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.34375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6886202692985535,
+        "loss": 0.34772443771362305,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6080742478370667,
+        "loss": 0.3048858046531677,
+        "accuracy": 0.8515625,
+        "conflict_acc": 0.703125,
+        "both_correct": 0.5
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.41872093081474304,
+        "loss": 0.21019338071346283,
+        "accuracy": 0.8671875,
+        "conflict_acc": 0.734375,
+        "both_correct": 0.46875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.18423083424568176,
+        "loss": 0.09332039952278137,
+        "accuracy": 0.96875,
+        "conflict_acc": 0.9375,
+        "both_correct": 0.875
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.05729367956519127,
+        "loss": 0.029732368886470795,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.018306009471416473,
+        "loss": 0.009747941046953201,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.024319209158420563,
+      "loss": 0.01342868059873581,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "elapsed_seconds": 12.454074485000092,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "random_rule0",
+    "hash": "6463e5bb8b9e8340026ac390a82211b373a61d9e43b1cb9feeeb1720fb236347",
+    "graph": "rewired_01",
+    "block": 343,
+    "seeds": {
+      "init": 21194343,
+      "train": 24630000,
+      "val": 24730000,
+      "ood": 24830000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.2889219935951637,
+    "long_q": 0.6799734366242027,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.687488317489624,
+        "loss": 0.7126158475875854,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.563731849193573,
+        "loss": 0.2911143898963928,
+        "accuracy": 0.78125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.28125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.42203158140182495,
+        "loss": 0.21351280808448792,
+        "accuracy": 0.84375,
+        "conflict_acc": 0.6875,
+        "both_correct": 0.4375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.2687329053878784,
+        "loss": 0.13530290126800537,
+        "accuracy": 0.9375,
+        "conflict_acc": 0.875,
+        "both_correct": 0.75
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.04229525849223137,
+        "loss": 0.02385670691728592,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0186830535531044,
+        "loss": 0.009912126697599888,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.015478412620723248,
+        "loss": 0.007846600376069546,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.02685461938381195,
+      "loss": 0.013513565063476562,
+      "accuracy": 0.9921875,
+      "conflict_acc": 0.984375,
+      "both_correct": 0.96875
+    },
+    "elapsed_seconds": 11.40748428400002,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "random_rule1",
+    "hash": "6863ef6b2019e6620269b683f5aef9f8c273501d804fc9dea46d2e5e37d8110b",
+    "graph": "rewired_01",
+    "block": 343,
+    "seeds": {
+      "init": 21194343,
+      "train": 24630000,
+      "val": 24730000,
+      "ood": 24830000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": 0.09662212927701452,
+    "long_q": 0.38853096981537927,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.687488317489624,
+        "loss": 0.7126158475875854,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6997792720794678,
+        "loss": 0.3630116581916809,
+        "accuracy": 0.7578125,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.5525683760643005,
+        "loss": 0.28122520446777344,
+        "accuracy": 0.828125,
+        "conflict_acc": 0.65625,
+        "both_correct": 0.3125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.5210782289505005,
+        "loss": 0.26084738969802856,
+        "accuracy": 0.8359375,
+        "conflict_acc": 0.671875,
+        "both_correct": 0.34375
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.3813702464103699,
+        "loss": 0.19112640619277954,
+        "accuracy": 0.8984375,
+        "conflict_acc": 0.796875,
+        "both_correct": 0.59375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.21088829636573792,
+        "loss": 0.10829983651638031,
+        "accuracy": 0.9375,
+        "conflict_acc": 0.875,
+        "both_correct": 0.75
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.17734378576278687,
+        "loss": 0.09032990783452988,
+        "accuracy": 0.96875,
+        "conflict_acc": 0.9375,
+        "both_correct": 0.875
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.19537441432476044,
+      "loss": 0.09806255251169205,
+      "accuracy": 0.9609375,
+      "conflict_acc": 0.921875,
+      "both_correct": 0.84375
+    },
+    "elapsed_seconds": 11.405503651000004,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  },
+  {
+    "name": "random_rule2",
+    "hash": "32d70970a5cb62ac81170980e349bc0c57622df6896d0e0c02c268a4458f3fb9",
+    "graph": "rewired_01",
+    "block": 343,
+    "seeds": {
+      "init": 21194343,
+      "train": 24630000,
+      "val": 24730000,
+      "ood": 24830000
+    },
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "train_examples": 38400,
+    "recurrent_example_ticks": 921600,
+    "rule_instruction_invocations": 7800,
+    "active_parameters": 2601,
+    "stored_dense_recurrent_entries": 25600,
+    "validation_examples": 1024,
+    "short_q": -0.06303602984665169,
+    "long_q": -0.028251134184666515,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.687488317489624,
+        "loss": 0.7126158475875854,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7767462730407715,
+        "loss": 0.3890624940395355,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6969345808029175,
+        "loss": 0.4591081738471985,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6968567967414856,
+        "loss": 0.351359486579895,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6931630373001099,
+        "loss": 0.5180707573890686,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.7167930006980896,
+        "loss": 0.37342724204063416,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.6958825588226318,
+        "loss": 0.6777034401893616,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      }
+    ],
+    "ood_dev": {
+      "conflict_loss": 0.6934078931808472,
+      "loss": 0.6849901676177979,
+      "accuracy": 0.75,
+      "conflict_acc": 0.5,
+      "both_correct": 0.0
+    },
+    "elapsed_seconds": 11.552736078000066,
+    "peak_allocated_bytes": 22050816,
+    "phase": "transfer"
+  }
+]

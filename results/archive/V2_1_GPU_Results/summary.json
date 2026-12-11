@@ -1,0 +1,193 @@
+{
+  "complete": true,
+  "completed_trials": 52,
+  "planned_trials": 52,
+  "total_attempted_updates": 26408,
+  "total_completed_updates": 26400,
+  "total_training_seconds": 524.5953091690002,
+  "total_rule_instruction_invocations": 280952,
+  "total_validation_examples": 46080,
+  "numerical_failures": 8,
+  "summary": [
+    {
+      "graph": "MaleCNS",
+      "complete": true,
+      "rules": [
+        {
+          "name": "SGD",
+          "short_q": -0.00921569309431891,
+          "long_q": -0.0020517486066848334,
+          "failures": 0
+        },
+        {
+          "name": "Momentum",
+          "short_q": 0.00800030770283211,
+          "long_q": 0.005185969272225532,
+          "failures": 0
+        },
+        {
+          "name": "Adam",
+          "short_q": 0.002293493390576995,
+          "long_q": 0.28165396019106687,
+          "failures": 0
+        },
+        {
+          "name": "AdamW",
+          "short_q": 0.0019195171162758595,
+          "long_q": 0.26887564744047426,
+          "failures": 0
+        },
+        {
+          "name": "Lion",
+          "short_q": -0.003445976127510686,
+          "long_q": 0.3628583592592393,
+          "failures": 0
+        },
+        {
+          "name": "M01",
+          "short_q": -3.0,
+          "long_q": -3.0,
+          "failures": 2
+        },
+        {
+          "name": "M02",
+          "short_q": -0.05428372525508651,
+          "long_q": -0.02144097950768864,
+          "failures": 0
+        },
+        {
+          "name": "M03",
+          "short_q": -0.028914263456674694,
+          "long_q": -0.060599759444248114,
+          "failures": 0
+        },
+        {
+          "name": "M04",
+          "short_q": -3.0,
+          "long_q": -3.0,
+          "failures": 2
+        },
+        {
+          "name": "M05",
+          "short_q": -0.019950398706717,
+          "long_q": -0.018913135509644352,
+          "failures": 0
+        },
+        {
+          "name": "M06",
+          "short_q": -0.006009850490910795,
+          "long_q": -0.0012876870164517107,
+          "failures": 0
+        },
+        {
+          "name": "M07",
+          "short_q": -0.009827499876931989,
+          "long_q": 0.3140970088525583,
+          "failures": 0
+        }
+      ],
+      "spearman_all": 0.8035087719298246,
+      "spearman_no_failure": 0.6606060606060605,
+      "top_quartile_recall": 0.3333333333333333,
+      "top_k": 3,
+      "cutoff_tie_short": false,
+      "cutoff_tie_long": false,
+      "adam_minus_zero": [
+        0.15171584982200215,
+        0.45321050170339505
+      ],
+      "exploratory_proxy_gate": false
+    },
+    {
+      "graph": "rewired_00",
+      "complete": true,
+      "rules": [
+        {
+          "name": "SGD",
+          "short_q": -0.028511093127389642,
+          "long_q": -0.023632661916790254,
+          "failures": 0
+        },
+        {
+          "name": "Momentum",
+          "short_q": -0.013820765047315664,
+          "long_q": -0.011717940341159916,
+          "failures": 0
+        },
+        {
+          "name": "Adam",
+          "short_q": -0.004774606598919928,
+          "long_q": 0.1746390276467062,
+          "failures": 0
+        },
+        {
+          "name": "AdamW",
+          "short_q": -0.004733825212834164,
+          "long_q": 0.12275593213746716,
+          "failures": 0
+        },
+        {
+          "name": "Lion",
+          "short_q": -0.0023435028419860893,
+          "long_q": 0.4491971913402059,
+          "failures": 0
+        },
+        {
+          "name": "M01",
+          "short_q": -3.0,
+          "long_q": -3.0,
+          "failures": 2
+        },
+        {
+          "name": "M02",
+          "short_q": -0.08891580716583636,
+          "long_q": -0.04553281802255971,
+          "failures": 0
+        },
+        {
+          "name": "M03",
+          "short_q": -0.03700013527614643,
+          "long_q": -0.04804631580114449,
+          "failures": 0
+        },
+        {
+          "name": "M04",
+          "short_q": -3.0,
+          "long_q": -3.0,
+          "failures": 2
+        },
+        {
+          "name": "M05",
+          "short_q": -0.033882476776968096,
+          "long_q": -0.03340460148371438,
+          "failures": 0
+        },
+        {
+          "name": "M06",
+          "short_q": -0.027892622017055557,
+          "long_q": -0.023796912514307933,
+          "failures": 0
+        },
+        {
+          "name": "M07",
+          "short_q": -0.006256968062369195,
+          "long_q": 0.41955273470363447,
+          "failures": 0
+        }
+      ],
+      "spearman_all": 0.9578947368421055,
+      "spearman_no_failure": 0.9272727272727272,
+      "top_quartile_recall": 0.6666666666666666,
+      "top_k": 3,
+      "cutoff_tie_short": false,
+      "cutoff_tie_long": false,
+      "adam_minus_zero": [
+        0.22517570955989452,
+        0.1926560117243109
+      ],
+      "exploratory_proxy_gate": true
+    }
+  ],
+  "proxy_gate_pass": false,
+  "note": "Small exploratory calibration; no tuned baselines, final holdout, RSI, or general topology inference. RuleIR and reference update timings are eight-step preflight timings only."
+}

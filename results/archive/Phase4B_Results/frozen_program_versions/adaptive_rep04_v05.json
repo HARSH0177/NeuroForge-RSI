@@ -1,0 +1,25 @@
+{
+  "search_ops": [
+    "extrapolate",
+    "coordinate",
+    "uniform"
+  ],
+  "sigma": 0.40232188020962767,
+  "explore": 0.28291946000962637,
+  "meta_ops": [
+    "sigma",
+    "explore",
+    "swap",
+    "rotate",
+    "meta_weights",
+    "meta_operator"
+  ],
+  "meta_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

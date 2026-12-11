@@ -1,0 +1,11 @@
+{
+  "version": "2.5C.0",
+  "complete": false,
+  "stage": "holdout",
+  "reason": "soft T4 session limit reached; resume from ZIP",
+  "new_trials_this_invocation": 79,
+  "restored_trials": 79,
+  "physical_neural_trials": 158,
+  "neural_updates": 94800,
+  "resume": "Upload Phase3C original and latest V2.5C partial ZIP together; filenames ignored."
+}

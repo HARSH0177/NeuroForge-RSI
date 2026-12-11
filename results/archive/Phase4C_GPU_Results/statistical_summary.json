@@ -1,0 +1,38 @@
+{
+  "n_paired": 12,
+  "final_editable_minus_adaptive": {
+    "mean": -0.23806885878245035,
+    "bootstrap95": [
+      -1.0399905731280645,
+      0.5946957349777202
+    ]
+  },
+  "version_improvement_difference_editable_minus_adaptive": {
+    "mean": 0.033169190088907875,
+    "bootstrap95": [
+      -0.7915537893772125,
+      0.9313285261392581
+    ]
+  },
+  "final_editable_minus_reset_meta": {
+    "mean": 0.05853947003682455,
+    "bootstrap95": [
+      -0.13237754503885904,
+      0.2930132627487181
+    ]
+  },
+  "wins": 5,
+  "losses": 7,
+  "ties": 0,
+  "final_means": {
+    "adaptive": 7.1174951394399,
+    "editable": 6.879426280657451,
+    "editable_reset_meta": 6.8208868106206255,
+    "fixed": 7.97491995493571
+  },
+  "version0_means": {
+    "adaptive": 7.901513735453288,
+    "editable": 7.630275686581929,
+    "fixed": 7.924594004948934
+  }
+}

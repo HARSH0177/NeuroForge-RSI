@@ -1,0 +1,1249 @@
+{
+  "phase": "V2.1",
+  "scope": "development only; no RSI or final test",
+  "config": {
+    "preset": "GPU calibration",
+    "graphs": [
+      "MaleCNS",
+      "rewired_00"
+    ],
+    "blocks": [
+      0,
+      1
+    ],
+    "short": 200,
+    "long": 600,
+    "grid": 100,
+    "batch": 64,
+    "val_n": 128,
+    "soft_seconds": 1800
+  },
+  "source_sha256": "629f5704891728c6bc835ae1db7153ff08ad99f08064bf4039530252f51c9822",
+  "engine_sha256": "a5357f9c1abdc32ddf3f1f174afe865793c6a6cd4fe4aaffcef142019b47345c",
+  "graph_sha256": {
+    "MaleCNS": "b94173361d2ed92422075d62d4ed23eb696e83ccf179d55fe93e2c90d13f0af1",
+    "rewired_00": "8d21da9fbc6caf59ef67122aad343a26d32ad49467972b88999a53fbee15aa92",
+    "rewired_01": "de51da026c3c1264cdd62a628b498de4f68bf5649ea90a97c850730163f254bd",
+    "rewired_02": "2130881b2997c59e30ab24ae4974a292b65659f8d43065c2ee1327ed9a49b0a6"
+  },
+  "ports": [
+    [
+      9,
+      49,
+      78,
+      146,
+      69,
+      102,
+      149,
+      33
+    ],
+    [
+      34,
+      83
+    ]
+  ],
+  "device": "cuda",
+  "device_name": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "constants": {
+    "zero": 0.0,
+    "one": 1.0,
+    "lr": 0.006,
+    "b1": 0.9,
+    "b2": 0.999,
+    "eps": 1e-08,
+    "wd": 0.01,
+    "lr_small": 0.001,
+    "lr_large": 0.03,
+    "half": 0.5,
+    "b95": 0.95,
+    "b99": 0.99,
+    "eps6": 1e-06,
+    "eps4": 0.0001,
+    "minus_one": -1.0
+  },
+  "programs": [
+    {
+      "name": "SGD",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "lr",
+            "g"
+          ],
+          [
+            "r1",
+            "neg",
+            "r0"
+          ]
+        ],
+        [
+          "r1",
+          "m",
+          "v"
+        ]
+      ],
+      "hash": "604eb7591a9beb132bdde1723a7108416f6d60bd65391459fc15f19741c18566",
+      "parent": null,
+      "edit": "baseline"
+    },
+    {
+      "name": "Momentum",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "add",
+            "r0",
+            "g"
+          ],
+          [
+            "r2",
+            "mul",
+            "lr",
+            "r1"
+          ],
+          [
+            "r3",
+            "neg",
+            "r2"
+          ]
+        ],
+        [
+          "r3",
+          "r1",
+          "v"
+        ]
+      ],
+      "hash": "11a49fd7b984ef82c50a0e4ddef30e6d5bdba878e5e5d9c1d881c363279b3c4d",
+      "parent": null,
+      "edit": "baseline"
+    },
+    {
+      "name": "Adam",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b2",
+            "v"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b2"
+          ],
+          [
+            "r6",
+            "square",
+            "g"
+          ],
+          [
+            "r7",
+            "mul",
+            "r5",
+            "r6"
+          ],
+          [
+            "r8",
+            "add",
+            "r4",
+            "r7"
+          ],
+          [
+            "r9",
+            "pow",
+            "b1",
+            "t"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "r9"
+          ],
+          [
+            "r11",
+            "div",
+            "r3",
+            "r10"
+          ],
+          [
+            "r12",
+            "pow",
+            "b2",
+            "t"
+          ],
+          [
+            "r13",
+            "sub",
+            "one",
+            "r12"
+          ],
+          [
+            "r14",
+            "div",
+            "r8",
+            "r13"
+          ],
+          [
+            "r15",
+            "sqrt",
+            "r14"
+          ],
+          [
+            "r16",
+            "add",
+            "r15",
+            "eps"
+          ],
+          [
+            "r17",
+            "div",
+            "r11",
+            "r16"
+          ],
+          [
+            "r18",
+            "mul",
+            "lr",
+            "r17"
+          ],
+          [
+            "r19",
+            "neg",
+            "r18"
+          ]
+        ],
+        [
+          "r19",
+          "r3",
+          "r8"
+        ]
+      ],
+      "hash": "3cf0f3411cca0c0789e870259f84f878735c8417ddc9eb56db2670c89fb1ad7a",
+      "parent": null,
+      "edit": "baseline"
+    },
+    {
+      "name": "AdamW",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b2",
+            "v"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b2"
+          ],
+          [
+            "r6",
+            "square",
+            "g"
+          ],
+          [
+            "r7",
+            "mul",
+            "r5",
+            "r6"
+          ],
+          [
+            "r8",
+            "add",
+            "r4",
+            "r7"
+          ],
+          [
+            "r9",
+            "pow",
+            "b1",
+            "t"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "r9"
+          ],
+          [
+            "r11",
+            "div",
+            "r3",
+            "r10"
+          ],
+          [
+            "r12",
+            "pow",
+            "b2",
+            "t"
+          ],
+          [
+            "r13",
+            "sub",
+            "one",
+            "r12"
+          ],
+          [
+            "r14",
+            "div",
+            "r8",
+            "r13"
+          ],
+          [
+            "r15",
+            "sqrt",
+            "r14"
+          ],
+          [
+            "r16",
+            "add",
+            "r15",
+            "eps"
+          ],
+          [
+            "r17",
+            "div",
+            "r11",
+            "r16"
+          ],
+          [
+            "r18",
+            "mul",
+            "lr",
+            "r17"
+          ],
+          [
+            "r19",
+            "neg",
+            "r18"
+          ],
+          [
+            "r20",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r21",
+            "mul",
+            "lr",
+            "r20"
+          ],
+          [
+            "r22",
+            "sub",
+            "r19",
+            "r21"
+          ]
+        ],
+        [
+          "r22",
+          "r3",
+          "r8"
+        ]
+      ],
+      "hash": "00f51e8eefea1ac5f327999b387eebee1f0282112d3117f6719e22cff7dab54d",
+      "parent": null,
+      "edit": "baseline"
+    },
+    {
+      "name": "Lion",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "sign",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r6",
+            "add",
+            "r4",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "lr",
+            "r6"
+          ],
+          [
+            "r8",
+            "neg",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r11",
+            "mul",
+            "r10",
+            "g"
+          ],
+          [
+            "r12",
+            "add",
+            "r9",
+            "r11"
+          ]
+        ],
+        [
+          "r8",
+          "r12",
+          "v"
+        ]
+      ],
+      "hash": "85bb7c254135b9375641a1b60f2fbdbcf5a8068a02149d6063c859a682f590cb",
+      "parent": null,
+      "edit": "baseline"
+    },
+    {
+      "name": "M01",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b2",
+            "v"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b2"
+          ],
+          [
+            "r6",
+            "square",
+            "g"
+          ],
+          [
+            "r7",
+            "mul",
+            "r5",
+            "r6"
+          ],
+          [
+            "r8",
+            "add",
+            "r4",
+            "r7"
+          ],
+          [
+            "r9",
+            "pow",
+            "b1",
+            "t"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "r9"
+          ],
+          [
+            "r11",
+            "div",
+            "r3",
+            "r10"
+          ],
+          [
+            "r12",
+            "pow",
+            "b2",
+            "t"
+          ],
+          [
+            "r13",
+            "sub",
+            "b95",
+            "r12"
+          ],
+          [
+            "r14",
+            "div",
+            "r8",
+            "r13"
+          ],
+          [
+            "r15",
+            "sqrt",
+            "r14"
+          ],
+          [
+            "r16",
+            "add",
+            "r15",
+            "eps"
+          ],
+          [
+            "r17",
+            "div",
+            "r11",
+            "r16"
+          ],
+          [
+            "r18",
+            "mul",
+            "lr",
+            "r17"
+          ],
+          [
+            "r19",
+            "neg",
+            "r18"
+          ]
+        ],
+        [
+          "r19",
+          "r3",
+          "r8"
+        ]
+      ],
+      "hash": "25f566d1f6e278b8e55ae72235e7206dcc44ff0573a59217fa996a3a9fd3be74",
+      "parent": "Adam",
+      "edit": "change_literal"
+    },
+    {
+      "name": "M02",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "add",
+            "r0",
+            "g"
+          ],
+          [
+            "r2",
+            "mul",
+            "lr",
+            "r1"
+          ],
+          [
+            "r3",
+            "neg",
+            "r2"
+          ],
+          [
+            "r4",
+            "max",
+            "r3",
+            "lr_small"
+          ]
+        ],
+        [
+          "r4",
+          "r1",
+          "v"
+        ]
+      ],
+      "hash": "e93787b55ad21a9786847684d4d6fa3c9e75cf6e4d86083c32f18aa34d7fa19f",
+      "parent": "Momentum",
+      "edit": "insert"
+    },
+    {
+      "name": "M03",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "neg",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r6",
+            "add",
+            "r4",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "lr",
+            "r6"
+          ],
+          [
+            "r8",
+            "neg",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r11",
+            "mul",
+            "r10",
+            "g"
+          ],
+          [
+            "r12",
+            "add",
+            "r9",
+            "r11"
+          ]
+        ],
+        [
+          "r8",
+          "r12",
+          "v"
+        ]
+      ],
+      "hash": "6fa19f9162355b3e70b6c0d0c49e63efe1453cd2715d7fd8a180ea51ee147010",
+      "parent": "Lion",
+      "edit": "replace_op"
+    },
+    {
+      "name": "M04",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b2",
+            "v"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b2"
+          ],
+          [
+            "r6",
+            "square",
+            "g"
+          ],
+          [
+            "r7",
+            "mul",
+            "r5",
+            "r6"
+          ],
+          [
+            "r8",
+            "add",
+            "r4",
+            "r7"
+          ],
+          [
+            "r9",
+            "pow",
+            "b1",
+            "t"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "r9"
+          ],
+          [
+            "r11",
+            "div",
+            "r3",
+            "r10"
+          ],
+          [
+            "r12",
+            "div",
+            "r11",
+            "eps"
+          ],
+          [
+            "r13",
+            "mul",
+            "lr",
+            "r12"
+          ],
+          [
+            "r14",
+            "neg",
+            "r13"
+          ],
+          [
+            "r15",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r16",
+            "mul",
+            "lr",
+            "r15"
+          ],
+          [
+            "r17",
+            "sub",
+            "r14",
+            "r16"
+          ]
+        ],
+        [
+          "r17",
+          "r3",
+          "r8"
+        ]
+      ],
+      "hash": "a7c1cc04e0f94e01c2d84b6939bb56f2b56cad4c195b80b6a7efcc0048aa922b",
+      "parent": "AdamW",
+      "edit": "delete"
+    },
+    {
+      "name": "M05",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "lr",
+            "lr"
+          ],
+          [
+            "r1",
+            "neg",
+            "r0"
+          ]
+        ],
+        [
+          "r1",
+          "m",
+          "v"
+        ]
+      ],
+      "hash": "6077fad7373dc6d308f99b4d5192e1fed02d7c85d3b182e48fb95cc14743148a",
+      "parent": "SGD",
+      "edit": "rewire_arg"
+    },
+    {
+      "name": "M06",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "mul",
+            "b2",
+            "v"
+          ],
+          [
+            "r5",
+            "sub",
+            "one",
+            "b2"
+          ],
+          [
+            "r6",
+            "square",
+            "g"
+          ],
+          [
+            "r7",
+            "mul",
+            "r5",
+            "r6"
+          ],
+          [
+            "r8",
+            "add",
+            "r4",
+            "r7"
+          ],
+          [
+            "r9",
+            "pow",
+            "b1",
+            "t"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "r9"
+          ],
+          [
+            "r11",
+            "div",
+            "r3",
+            "r10"
+          ],
+          [
+            "r12",
+            "pow",
+            "b2",
+            "t"
+          ],
+          [
+            "r13",
+            "sub",
+            "one",
+            "r12"
+          ],
+          [
+            "r14",
+            "div",
+            "r8",
+            "r13"
+          ],
+          [
+            "r15",
+            "sqrt",
+            "r14"
+          ],
+          [
+            "r16",
+            "add",
+            "r15",
+            "eps"
+          ],
+          [
+            "r17",
+            "div",
+            "r11",
+            "r16"
+          ],
+          [
+            "r18",
+            "mul",
+            "lr",
+            "r17"
+          ],
+          [
+            "r19",
+            "neg",
+            "r18"
+          ]
+        ],
+        [
+          "r19",
+          "r3",
+          "half"
+        ]
+      ],
+      "hash": "a22a361c15d7fa42a75a4c9235015f2240e47555c00972e06ffd350e1d1ccc5e",
+      "parent": "Adam",
+      "edit": "change_output"
+    },
+    {
+      "name": "M07",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "b1",
+            "m"
+          ],
+          [
+            "r1",
+            "sub",
+            "one",
+            "b1"
+          ],
+          [
+            "r2",
+            "mul",
+            "r1",
+            "g"
+          ],
+          [
+            "r3",
+            "add",
+            "r0",
+            "r2"
+          ],
+          [
+            "r4",
+            "sign",
+            "r3"
+          ],
+          [
+            "r5",
+            "mul",
+            "wd",
+            "w"
+          ],
+          [
+            "r6",
+            "add",
+            "r4",
+            "r5"
+          ],
+          [
+            "r7",
+            "mul",
+            "lr",
+            "r6"
+          ],
+          [
+            "r8",
+            "neg",
+            "r7"
+          ],
+          [
+            "r9",
+            "mul",
+            "b99",
+            "m"
+          ],
+          [
+            "r10",
+            "sub",
+            "one",
+            "b99"
+          ],
+          [
+            "r11",
+            "mul",
+            "r10",
+            "g"
+          ],
+          [
+            "r12",
+            "add",
+            "r9",
+            "r11"
+          ],
+          [
+            "r13",
+            "abs",
+            "r12"
+          ]
+        ],
+        [
+          "r8",
+          "r13",
+          "v"
+        ]
+      ],
+      "hash": "efcc35b2ad46e918ab8343c62d82273e71d3ac7e4c01857e6545673911b5d7e6",
+      "parent": "Lion",
+      "edit": "insert"
+    },
+    {
+      "name": "ZeroUpdate_fixture",
+      "program": [
+        [
+          [
+            "r0",
+            "mul",
+            "zero",
+            "g"
+          ]
+        ],
+        [
+          "r0",
+          "m",
+          "v"
+        ]
+      ],
+      "hash": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+      "parent": null,
+      "edit": "sensitivity_fixture"
+    }
+  ],
+  "proposal_attempts": [
+    {
+      "slot": 0,
+      "retry": 0,
+      "parent": "Adam",
+      "edit": "change_literal",
+      "hash": "25f566d1f6e278b8e55ae72235e7206dcc44ff0573a59217fa996a3a9fd3be74",
+      "status": "admitted"
+    },
+    {
+      "slot": 1,
+      "retry": 0,
+      "parent": "Momentum",
+      "edit": "insert",
+      "hash": "e93787b55ad21a9786847684d4d6fa3c9e75cf6e4d86083c32f18aa34d7fa19f",
+      "status": "admitted"
+    },
+    {
+      "slot": 2,
+      "retry": 0,
+      "parent": "Lion",
+      "edit": "replace_op",
+      "hash": "6fa19f9162355b3e70b6c0d0c49e63efe1453cd2715d7fd8a180ea51ee147010",
+      "status": "admitted"
+    },
+    {
+      "slot": 3,
+      "retry": 0,
+      "parent": "AdamW",
+      "edit": "delete",
+      "hash": "a7c1cc04e0f94e01c2d84b6939bb56f2b56cad4c195b80b6a7efcc0048aa922b",
+      "status": "admitted"
+    },
+    {
+      "slot": 4,
+      "retry": 0,
+      "parent": "SGD",
+      "edit": "rewire_arg",
+      "hash": "604eb7591a9beb132bdde1723a7108416f6d60bd65391459fc15f19741c18566",
+      "status": "duplicate"
+    },
+    {
+      "slot": 4,
+      "retry": 1,
+      "parent": "SGD",
+      "edit": "rewire_arg",
+      "hash": "6077fad7373dc6d308f99b4d5192e1fed02d7c85d3b182e48fb95cc14743148a",
+      "status": "admitted"
+    },
+    {
+      "slot": 5,
+      "retry": 0,
+      "parent": "Adam",
+      "edit": "change_output",
+      "hash": "a22a361c15d7fa42a75a4c9235015f2240e47555c00972e06ffd350e1d1ccc5e",
+      "status": "admitted"
+    },
+    {
+      "slot": 6,
+      "retry": 0,
+      "parent": "Lion",
+      "edit": "insert",
+      "hash": "efcc35b2ad46e918ab8343c62d82273e71d3ac7e4c01857e6545673911b5d7e6",
+      "status": "admitted"
+    }
+  ],
+  "seed_blocks": {
+    "0": {
+      "init": 21194000,
+      "train": 21200000,
+      "val": 21300000,
+      "ood": 21400000
+    },
+    "1": {
+      "init": 21194001,
+      "train": 21210000,
+      "val": 21310000,
+      "ood": 21410000
+    }
+  },
+  "signature": "1da41a17a5eeb487fe06d5e7392264354a47e5e20118213074ea804ca9be5e66"
+}

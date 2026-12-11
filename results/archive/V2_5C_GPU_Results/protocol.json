@@ -1,0 +1,72 @@
+{
+  "version": "2.5C.0",
+  "config": {
+    "version": "2.5C.0",
+    "preset": "TESLA T4 FULL HORIZON",
+    "dev_blocks": [
+      3201,
+      3202
+    ],
+    "holdout_blocks": [
+      4201,
+      4202
+    ],
+    "search_seeds": [
+      83017,
+      93113,
+      103213
+    ],
+    "profiles": [
+      "sparse_cues",
+      "interference",
+      "sparse_interference"
+    ],
+    "proposal_budget": 2,
+    "horizon": 600,
+    "grid": 100,
+    "batch": 64,
+    "val_n": 128,
+    "soft_seconds": 1000,
+    "graph": "MaleCNS",
+    "topology_audit": true
+  },
+  "device_type": "cuda",
+  "source_graph_sha256": "629f5704891728c6bc835ae1db7153ff08ad99f08064bf4039530252f51c9822",
+  "source_files_sha256": {
+    "v21_engine.py": "a5357f9c1abdc32ddf3f1f174afe865793c6a6cd4fe4aaffcef142019b47345c",
+    "v22_engine.py": "efd0c4bd050204fe67d7239b2ed30ab0f94e8b1b9b4461a05a97c0012ec3d58b",
+    "v22b_engine.py": "85f9def70c9404bc8d38ec47790ce6e2607a590c9bf817a302c6b1bb813f1be4",
+    "v23_engine.py": "c264f1fd8c4a834b5002b6ed3a9e3171e7af307c68fdd2c98e2c7ff30ca40eea",
+    "v23b_engine.py": "7949882c03f36d5639a8bde4c860b96d147cf651649605d313815e3714df3f4b",
+    "v24_eval.py": "707ac06715a118328c7b6d460804dcf163c69120d718066e8077873fd33e0e79",
+    "v25a_tasks.py": "48d39d5403788da904ca8d5c008f2ff7b6e312b98047a4e45760cb67744d563f",
+    "v25b_engine.py": "b920290a81b29874aae061347400bd28454695f85ba9564328cbca56796edd60",
+    "v25c_engine.py": "291840ce191023ad61f4bd99832482d71060450657db62ce8cf5b76efa659e11"
+  },
+  "frozen_portfolio_hashes": {
+    "fixed": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+    "static_adaptive": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+    "inherited_gen1": "74ab85bbb58e188a422997a8ad899c779032db194ae6cc82a0f5c50260e799dd",
+    "inherited_gen2": "1710b41ec57395e86f10fb44b9c81958060c5c1f61cebb7902cefaa509467f3b"
+  },
+  "frozen_gen2_sha256": "1710b41ec57395e86f10fb44b9c81958060c5c1f61cebb7902cefaa509467f3b",
+  "tuning_grid_rule_hashes": {
+    "Lion_lr012": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "Lion_lr018": "4cc8890b7e8ca77b972a9ca66e52a97a1e7bd2933c9cb91c6123dd84886c1c48",
+    "Lion_lr024": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "Lion_lr_large": "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+    "Lion_lr036": "1a7ba42f3ba3aa4deb0e1fd1625490512f644b3761c8e6add33ea69635fca5f1",
+    "AdamW_lr012": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "AdamW_lr024": "fe266ad34fd5a4d48efe3e8447a00217a4afb75c4e595e1d002fc39e529b8408"
+  },
+  "claim_scope": "Independent-seed first-order capability confirmation only; NO autonomous editor promotion or recursive ignition.",
+  "splits": "V2.5B 1501/2701 examined; V2.5C GPU development 3201/3202 and untouched holdout 4201/4202; CPU 9401/9501.",
+  "candidate_selection": "Each arm selects best development Q among initial Lion .012 and two scored RuleIR proposals; selection cannot inspect holdout.",
+  "conventional_selection": "Best mean development Q from prespecified 5-Lion/2-AdamW grid; same two dev neural seed blocks; never select on holdout.",
+  "primary_comparator": "Stronger dev-selected conventional/fixed/static/random/gen1 control per search seed, selected BEFORE holdout. Generation 2 difference in mean holdout Q.",
+  "proposals": "Two per search seed and editor; full candidate dev horizon. Random arm uses same semantic mutation catalog with independently seeded uniform sampling.",
+  "topology_audit": "Rewired_01 audit on holdout block 4201 for frozen gen2, best conventional, and best non-gen2 editor of first search seed. Exploratory, not pooled.",
+  "physical_cost": "Cache identical RuleIR/network/profile/block trials; log every logical proposal, retry and all physical weight updates.",
+  "caveat": "Only 3 search seeds and 2 shared neural holdout blocks. No significance claim and no recursive promotion gate.",
+  "signature": "d69b93488f2b962f27c5674683aa917019250b4481cfa21430a6000880d6db7f"
+}

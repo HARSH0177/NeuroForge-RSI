@@ -1,0 +1,213 @@
+{
+  "parity": [
+    {
+      "graph": "MaleCNS",
+      "rule": "SGD",
+      "max_abs_weight_diff": 0.0,
+      "updates": 8,
+      "rule_update_seconds": 0.04762649999997848,
+      "reference_update_seconds": 0.038121301999808566
+    },
+    {
+      "graph": "MaleCNS",
+      "rule": "Momentum",
+      "max_abs_weight_diff": 1.1641532182693481e-10,
+      "updates": 8,
+      "rule_update_seconds": 0.012757394000118438,
+      "reference_update_seconds": 0.019706510999867533
+    },
+    {
+      "graph": "MaleCNS",
+      "rule": "Adam",
+      "max_abs_weight_diff": 2.384185791015625e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.06890984800043043,
+      "reference_update_seconds": 0.09134217700011504
+    },
+    {
+      "graph": "MaleCNS",
+      "rule": "AdamW",
+      "max_abs_weight_diff": 1.1920928955078125e-06,
+      "updates": 8,
+      "rule_update_seconds": 0.03183584400039763,
+      "reference_update_seconds": 0.00300621299948034
+    },
+    {
+      "graph": "MaleCNS",
+      "rule": "Lion",
+      "max_abs_weight_diff": 9.5367431640625e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.022625665000077788,
+      "reference_update_seconds": 0.001351911000256223
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "SGD",
+      "max_abs_weight_diff": 7.450580596923828e-09,
+      "updates": 8,
+      "rule_update_seconds": 0.011232773000074303,
+      "reference_update_seconds": 0.0012767799994435336
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "Momentum",
+      "max_abs_weight_diff": 9.313225746154785e-10,
+      "updates": 8,
+      "rule_update_seconds": 0.013002379999988989,
+      "reference_update_seconds": 0.001612754000007044
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "Adam",
+      "max_abs_weight_diff": 3.5762786865234375e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.028178253999612934,
+      "reference_update_seconds": 0.003186454000115191
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "AdamW",
+      "max_abs_weight_diff": 9.5367431640625e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.03457473699995717,
+      "reference_update_seconds": 0.003376020999667162
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "Lion",
+      "max_abs_weight_diff": 9.5367431640625e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.02325301900032173,
+      "reference_update_seconds": 0.0012971729997843795
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "SGD",
+      "max_abs_weight_diff": 5.960464477539063e-08,
+      "updates": 8,
+      "rule_update_seconds": 0.010836046000122224,
+      "reference_update_seconds": 0.001344054999663058
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "Momentum",
+      "max_abs_weight_diff": 3.725290298461914e-09,
+      "updates": 8,
+      "rule_update_seconds": 0.013521476000050825,
+      "reference_update_seconds": 0.0016509230003975972
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "Adam",
+      "max_abs_weight_diff": 4.76837158203125e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.029370011999617418,
+      "reference_update_seconds": 0.003054675000385032
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "AdamW",
+      "max_abs_weight_diff": 9.5367431640625e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.03352987499988558,
+      "reference_update_seconds": 0.003190279000591545
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "Lion",
+      "max_abs_weight_diff": 1.0728836059570312e-06,
+      "updates": 8,
+      "rule_update_seconds": 0.0220680100003392,
+      "reference_update_seconds": 0.001218628999822613
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "SGD",
+      "max_abs_weight_diff": 7.450580596923828e-09,
+      "updates": 8,
+      "rule_update_seconds": 0.011591519999910815,
+      "reference_update_seconds": 0.0014831449996108859
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "Momentum",
+      "max_abs_weight_diff": 1.4901161193847656e-08,
+      "updates": 8,
+      "rule_update_seconds": 0.013172225000516846,
+      "reference_update_seconds": 0.0016082690003713651
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "Adam",
+      "max_abs_weight_diff": 4.76837158203125e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.030503632999625552,
+      "reference_update_seconds": 0.0030885550002039963
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "AdamW",
+      "max_abs_weight_diff": 1.1920928955078125e-06,
+      "updates": 8,
+      "rule_update_seconds": 0.046600709000585994,
+      "reference_update_seconds": 0.00652138800001012
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "Lion",
+      "max_abs_weight_diff": 1.0728836059570312e-06,
+      "updates": 8,
+      "rule_update_seconds": 0.029005790999917735,
+      "reference_update_seconds": 0.0018557809996764263
+    }
+  ],
+  "packed_forward_and_gradient": "passed all four",
+  "stress_tests": "passed",
+  "candidate_count": 12,
+  "proposal_attempts": 7,
+  "seconds": 11.219651367000097,
+  "positive_control": {
+    "known_reachable_1": true,
+    "known_reachable_2": true,
+    "scores": {
+      "broken": {
+        "0": -4.30440195783837,
+        "1": -4.304626405217401,
+        "2": -4.305299747354489
+      },
+      "healthy": {
+        "0": -3.82120153949937,
+        "1": -3.821425986878399,
+        "2": -3.822099329015491
+      },
+      "stronger": {
+        "0": -3.369489241569872,
+        "1": -3.369713138081859,
+        "2": -3.370384827617818
+      }
+    },
+    "guided_two_generation_recovery": [
+      {
+        "generation": 1,
+        "parent_hash": "d5207380fbd377af96897c99ff3879cd344d9da62f73b6048d0b9ef162081ca6",
+        "child_hash": "85bb7c254135b9375641a1b60f2fbdbcf5a8068a02149d6063c859a682f590cb",
+        "child_type": "healthy",
+        "edit": "restore_sign:4",
+        "parent_score": -4.30440195783837,
+        "child_score": -3.82120153949937,
+        "candidates_tested": 5
+      },
+      {
+        "generation": 2,
+        "parent_hash": "85bb7c254135b9375641a1b60f2fbdbcf5a8068a02149d6063c859a682f590cb",
+        "child_hash": "bb23f3d8384bdb2d6b4dd270ce2679d042b8e2a2f7e5105c93fa81e6573d71e1",
+        "child_type": "other",
+        "edit": "lr:lr->lr_large",
+        "parent_score": -3.82120153949937,
+        "child_score": -2.2646803912747777,
+        "candidates_tested": 3
+      }
+    ],
+    "note": "Guided edit-family schedule on an artificial planted-damage quadratic test; not an autonomous discovery or neural improvement claim."
+  }
+}

@@ -1,0 +1,513 @@
+{
+  "version": "2.2b.0",
+  "stage": "complete",
+  "complete": true,
+  "device": "cuda",
+  "preset": "GPU V2.2b full horizon",
+  "completed_trials": 56,
+  "completed_updates": 33600,
+  "attempted_updates": 33600,
+  "training_seconds_sum": 651.3983651870001,
+  "numerical_failures": 0,
+  "generated_programs": 16,
+  "attempts": 26,
+  "rejections": {
+    "admitted": 16,
+    "duplicate_behavioral": 5,
+    "duplicate_structural": 2,
+    "unsafe_behavior": 3
+  },
+  "mutation_kinds": {
+    "structural": 7,
+    "decay": 3,
+    "moment": 3,
+    "learning_rate": 3
+  },
+  "ranking": [
+    {
+      "id": "R00",
+      "q": 0.7805203636744328,
+      "origin": "random",
+      "generation": 1,
+      "action": "delta_scale:two",
+      "parent": "Lion_lr0.012"
+    },
+    {
+      "id": "R03",
+      "q": 0.7789365586474564,
+      "origin": "random",
+      "generation": 3,
+      "action": "beta:b99->b1",
+      "parent": "R01"
+    },
+    {
+      "id": "E07",
+      "q": 0.731033489675328,
+      "origin": "evolution",
+      "generation": 2,
+      "action": "beta:b99->b1",
+      "parent": "E04"
+    },
+    {
+      "id": "E04",
+      "q": 0.7178245892466537,
+      "origin": "evolution",
+      "generation": 1,
+      "action": "lr:lr012->lr_large",
+      "parent": "Lion_lr0.012"
+    },
+    {
+      "id": "R01",
+      "q": 0.7120231710962633,
+      "origin": "random",
+      "generation": 2,
+      "action": "softsign:4:eps6",
+      "parent": "R00"
+    },
+    {
+      "id": "E06",
+      "q": 0.6605781983109809,
+      "origin": "evolution",
+      "generation": 1,
+      "action": "decay:5->wd_small",
+      "parent": "Lion_lr0.012"
+    },
+    {
+      "id": "Lion_lr0.012",
+      "q": 0.6594996614050909,
+      "origin": "tuned_reference",
+      "generation": 0,
+      "action": null,
+      "parent": null
+    },
+    {
+      "id": "E02",
+      "q": 0.6322790968147999,
+      "origin": "evolution",
+      "generation": 3,
+      "action": "decay:7->wd_small",
+      "parent": "E01"
+    },
+    {
+      "id": "E01",
+      "q": 0.611274744046953,
+      "origin": "evolution",
+      "generation": 2,
+      "action": "delta_scale:two",
+      "parent": "E00"
+    },
+    {
+      "id": "R04",
+      "q": 0.4782126624674716,
+      "origin": "random",
+      "generation": 1,
+      "action": "decay:20->zero",
+      "parent": "AdamW_lr0.012"
+    },
+    {
+      "id": "AdamW_lr0.012",
+      "q": 0.4290009607097473,
+      "origin": "tuned_reference",
+      "generation": 0,
+      "action": null,
+      "parent": null
+    },
+    {
+      "id": "E05",
+      "q": 0.4041466485329989,
+      "origin": "evolution",
+      "generation": 2,
+      "action": "memory_state:g",
+      "parent": "E04"
+    },
+    {
+      "id": "Lion_lr0.006",
+      "q": 0.3331790398862697,
+      "origin": "tuned_reference",
+      "generation": 0,
+      "action": null,
+      "parent": null
+    },
+    {
+      "id": "E03",
+      "q": 0.2686065073562113,
+      "origin": "evolution",
+      "generation": 4,
+      "action": "delta_scale:half",
+      "parent": "E02"
+    },
+    {
+      "id": "E00",
+      "q": 0.2528177899067634,
+      "origin": "evolution",
+      "generation": 1,
+      "action": "softsign:4:eps4",
+      "parent": "Lion_lr0.012"
+    },
+    {
+      "id": "AdamW_lr0.006",
+      "q": 0.15728091901833585,
+      "origin": "tuned_reference",
+      "generation": 0,
+      "action": null,
+      "parent": null
+    },
+    {
+      "id": "Lion_lr0.003",
+      "q": 0.10848083108709827,
+      "origin": "tuned_reference",
+      "generation": 0,
+      "action": null,
+      "parent": null
+    },
+    {
+      "id": "R06",
+      "q": 0.0070571691773879675,
+      "origin": "random",
+      "generation": 2,
+      "action": "lr:lr012->lr003",
+      "parent": "R04"
+    },
+    {
+      "id": "AdamW_lr0.003",
+      "q": 0.005796887477809265,
+      "origin": "tuned_reference",
+      "generation": 0,
+      "action": null,
+      "parent": null
+    },
+    {
+      "id": "R07",
+      "q": -0.004213778340400209,
+      "origin": "random",
+      "generation": 3,
+      "action": "lr:lr003->lr012",
+      "parent": "R05"
+    },
+    {
+      "id": "R02",
+      "q": -0.017301471756521414,
+      "origin": "random",
+      "generation": 1,
+      "action": "memory_state:m",
+      "parent": "AdamW_lr0.003"
+    },
+    {
+      "id": "R05",
+      "q": -0.023882409389618164,
+      "origin": "random",
+      "generation": 2,
+      "action": "beta:b1->b95",
+      "parent": "R02"
+    }
+  ],
+  "lineage": [
+    {
+      "child": "E00",
+      "parent": "Lion_lr0.012",
+      "origin": "evolution",
+      "generation": 1,
+      "parent_is_child": false,
+      "parent_q": 0.6594996614050909,
+      "child_q": 0.2528177899067634,
+      "delta_q": -0.40668187149832746,
+      "improved": false,
+      "kind": "structural",
+      "action": "softsign:4:eps4"
+    },
+    {
+      "child": "R00",
+      "parent": "Lion_lr0.012",
+      "origin": "random",
+      "generation": 1,
+      "parent_is_child": false,
+      "parent_q": 0.6594996614050909,
+      "child_q": 0.7805203636744328,
+      "delta_q": 0.12102070226934192,
+      "improved": true,
+      "kind": "structural",
+      "action": "delta_scale:two"
+    },
+    {
+      "child": "E01",
+      "parent": "E00",
+      "origin": "evolution",
+      "generation": 2,
+      "parent_is_child": true,
+      "parent_q": 0.2528177899067634,
+      "child_q": 0.611274744046953,
+      "delta_q": 0.35845695414018963,
+      "improved": true,
+      "kind": "structural",
+      "action": "delta_scale:two"
+    },
+    {
+      "child": "R01",
+      "parent": "R00",
+      "origin": "random",
+      "generation": 2,
+      "parent_is_child": true,
+      "parent_q": 0.7805203636744328,
+      "child_q": 0.7120231710962633,
+      "delta_q": -0.06849719257816944,
+      "improved": false,
+      "kind": "structural",
+      "action": "softsign:4:eps6"
+    },
+    {
+      "child": "E02",
+      "parent": "E01",
+      "origin": "evolution",
+      "generation": 3,
+      "parent_is_child": true,
+      "parent_q": 0.611274744046953,
+      "child_q": 0.6322790968147999,
+      "delta_q": 0.021004352767846846,
+      "improved": true,
+      "kind": "decay",
+      "action": "decay:7->wd_small"
+    },
+    {
+      "child": "R02",
+      "parent": "AdamW_lr0.003",
+      "origin": "random",
+      "generation": 1,
+      "parent_is_child": false,
+      "parent_q": 0.005796887477809265,
+      "child_q": -0.017301471756521414,
+      "delta_q": -0.02309835923433068,
+      "improved": false,
+      "kind": "structural",
+      "action": "memory_state:m"
+    },
+    {
+      "child": "E03",
+      "parent": "E02",
+      "origin": "evolution",
+      "generation": 4,
+      "parent_is_child": true,
+      "parent_q": 0.6322790968147999,
+      "child_q": 0.2686065073562113,
+      "delta_q": -0.3636725894585886,
+      "improved": false,
+      "kind": "structural",
+      "action": "delta_scale:half"
+    },
+    {
+      "child": "R03",
+      "parent": "R01",
+      "origin": "random",
+      "generation": 3,
+      "parent_is_child": true,
+      "parent_q": 0.7120231710962633,
+      "child_q": 0.7789365586474564,
+      "delta_q": 0.06691338755119303,
+      "improved": true,
+      "kind": "moment",
+      "action": "beta:b99->b1"
+    },
+    {
+      "child": "E04",
+      "parent": "Lion_lr0.012",
+      "origin": "evolution",
+      "generation": 1,
+      "parent_is_child": false,
+      "parent_q": 0.6594996614050909,
+      "child_q": 0.7178245892466537,
+      "delta_q": 0.058324927841562846,
+      "improved": true,
+      "kind": "learning_rate",
+      "action": "lr:lr012->lr_large"
+    },
+    {
+      "child": "R04",
+      "parent": "AdamW_lr0.012",
+      "origin": "random",
+      "generation": 1,
+      "parent_is_child": false,
+      "parent_q": 0.4290009607097473,
+      "child_q": 0.4782126624674716,
+      "delta_q": 0.049211701757724324,
+      "improved": true,
+      "kind": "decay",
+      "action": "decay:20->zero"
+    },
+    {
+      "child": "E05",
+      "parent": "E04",
+      "origin": "evolution",
+      "generation": 2,
+      "parent_is_child": true,
+      "parent_q": 0.7178245892466537,
+      "child_q": 0.4041466485329989,
+      "delta_q": -0.3136779407136548,
+      "improved": false,
+      "kind": "structural",
+      "action": "memory_state:g"
+    },
+    {
+      "child": "R05",
+      "parent": "R02",
+      "origin": "random",
+      "generation": 2,
+      "parent_is_child": true,
+      "parent_q": -0.017301471756521414,
+      "child_q": -0.023882409389618164,
+      "delta_q": -0.006580937633096751,
+      "improved": false,
+      "kind": "moment",
+      "action": "beta:b1->b95"
+    },
+    {
+      "child": "E06",
+      "parent": "Lion_lr0.012",
+      "origin": "evolution",
+      "generation": 1,
+      "parent_is_child": false,
+      "parent_q": 0.6594996614050909,
+      "child_q": 0.6605781983109809,
+      "delta_q": 0.001078536905889993,
+      "improved": true,
+      "kind": "decay",
+      "action": "decay:5->wd_small"
+    },
+    {
+      "child": "R06",
+      "parent": "R04",
+      "origin": "random",
+      "generation": 2,
+      "parent_is_child": true,
+      "parent_q": 0.4782126624674716,
+      "child_q": 0.0070571691773879675,
+      "delta_q": -0.47115549329008366,
+      "improved": false,
+      "kind": "learning_rate",
+      "action": "lr:lr012->lr003"
+    },
+    {
+      "child": "E07",
+      "parent": "E04",
+      "origin": "evolution",
+      "generation": 2,
+      "parent_is_child": true,
+      "parent_q": 0.7178245892466537,
+      "child_q": 0.731033489675328,
+      "delta_q": 0.013208900428674286,
+      "improved": true,
+      "kind": "moment",
+      "action": "beta:b99->b1"
+    },
+    {
+      "child": "R07",
+      "parent": "R05",
+      "origin": "random",
+      "generation": 3,
+      "parent_is_child": true,
+      "parent_q": -0.023882409389618164,
+      "child_q": -0.004213778340400209,
+      "delta_q": 0.019668631049217955,
+      "improved": true,
+      "kind": "learning_rate",
+      "action": "lr:lr003->lr012"
+    }
+  ],
+  "inherited_candidate_count": 10,
+  "improved_inherited_count": 5,
+  "positive_control_note": "Separate artificial planted-recovery fixture in preflight.json; not a neural result",
+  "screening": "No early performance cutoff; all viable programs at full horizon",
+  "scientific_status": "First-order discovery only. No EditorIR or RSI claim.",
+  "finalists": {
+    "reference": "Lion_lr0.012",
+    "evolution": "E07",
+    "random": "R00"
+  },
+  "audit": {
+    "reference": {
+      "id": "Lion_lr0.012",
+      "graphs": {
+        "MaleCNS": {
+          "blocks": [
+            131,
+            132
+          ],
+          "q": [
+            0.6704062867424079,
+            0.7258424867148578
+          ],
+          "mean_q": 0.6981243867286329,
+          "failures": 0
+        },
+        "rewired_00": {
+          "blocks": [
+            131,
+            132
+          ],
+          "q": [
+            0.47678334040876125,
+            0.6504104970489193
+          ],
+          "mean_q": 0.5635969187288403,
+          "failures": 0
+        }
+      }
+    },
+    "evolution": {
+      "id": "E07",
+      "graphs": {
+        "MaleCNS": {
+          "blocks": [
+            131,
+            132
+          ],
+          "q": [
+            0.5958150236842483,
+            0.7649493037057964
+          ],
+          "mean_q": 0.6803821636950224,
+          "failures": 0
+        },
+        "rewired_00": {
+          "blocks": [
+            131,
+            132
+          ],
+          "q": [
+            0.5893276979099278,
+            0.699281081911589
+          ],
+          "mean_q": 0.6443043899107583,
+          "failures": 0
+        }
+      }
+    },
+    "random": {
+      "id": "R00",
+      "graphs": {
+        "MaleCNS": {
+          "blocks": [
+            131,
+            132
+          ],
+          "q": [
+            0.7882708621587783,
+            0.8176640249062543
+          ],
+          "mean_q": 0.8029674435325163,
+          "failures": 0
+        },
+        "rewired_00": {
+          "blocks": [
+            131,
+            132
+          ],
+          "q": [
+            0.7329044053500483,
+            0.7120468671368614
+          ],
+          "mean_q": 0.7224756362434548,
+          "failures": 0
+        }
+      }
+    }
+  }
+}

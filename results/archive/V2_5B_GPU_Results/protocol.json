@@ -1,0 +1,48 @@
+{
+  "version": "2.5B.0",
+  "config": {
+    "version": "2.5B.0",
+    "preset": "T4 DIAGNOSTIC \u2014 FULL HORIZON",
+    "profiles": [
+      "sparse_cues",
+      "interference",
+      "sparse_interference"
+    ],
+    "dev_block": 1501,
+    "transfer_block": 2701,
+    "horizon": 600,
+    "grid": 100,
+    "batch": 64,
+    "val_n": 128,
+    "rule_steps": 2,
+    "proposal_seed": 76191,
+    "soft_seconds": 1040,
+    "graph": "MaleCNS"
+  },
+  "device_type": "cuda",
+  "source_graph_sha256": "629f5704891728c6bc835ae1db7153ff08ad99f08064bf4039530252f51c9822",
+  "source_files_sha256": {
+    "v21_engine.py": "a5357f9c1abdc32ddf3f1f174afe865793c6a6cd4fe4aaffcef142019b47345c",
+    "v22_engine.py": "efd0c4bd050204fe67d7239b2ed30ab0f94e8b1b9b4461a05a97c0012ec3d58b",
+    "v22b_engine.py": "85f9def70c9404bc8d38ec47790ce6e2607a590c9bf817a302c6b1bb813f1be4",
+    "v23_engine.py": "c264f1fd8c4a834b5002b6ed3a9e3171e7af307c68fdd2c98e2c7ff30ca40eea",
+    "v23b_engine.py": "7949882c03f36d5639a8bde4c860b96d147cf651649605d313815e3714df3f4b",
+    "v24_eval.py": "707ac06715a118328c7b6d460804dcf163c69120d718066e8077873fd33e0e79",
+    "v25a_tasks.py": "48d39d5403788da904ca8d5c008f2ff7b6e312b98047a4e45760cb67744d563f",
+    "v25b_engine.py": "b920290a81b29874aae061347400bd28454695f85ba9564328cbca56796edd60"
+  },
+  "portfolio_sha256": {
+    "fixed": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+    "static_adaptive": "00067682b25e797a3145882bc0d368884f13274b942e05f668e936f2df587a5e",
+    "parent_best": "74ab85bbb58e188a422997a8ad899c779032db194ae6cc82a0f5c50260e799dd",
+    "learning_rate_family": "9508bd27ebf45fc86e87ca17ee289cba0c16a4ad21bfdc174710e70381e13805",
+    "self_only_negative": "ed59ebf906d491f9cbd6d23687cb238f80237948a72c04349146450c186ff0a3",
+    "inherited_gen1": "74ab85bbb58e188a422997a8ad899c779032db194ae6cc82a0f5c50260e799dd",
+    "inherited_gen2": "1710b41ec57395e86f10fb44b9c81958060c5c1f61cebb7902cefaa509467f3b"
+  },
+  "scope": "Causal EditorIR/proposal-trace and matched-budget RuleIR search diagnostic, NOT a recursive improvement confirmation test.",
+  "partition": "V2.5A inspected 1201/1202; V2.5B GPU dev 1501/transfer 2701; CPU engineering 9401/9501; 2201-2299 untouched.",
+  "selection": "Only dev mean Q selects rules per fixed editor. Transfer never updates editors or proposals.",
+  "screening": "Each viable neural rule obtains all 600 updates on GPU, no learning-score early stop.",
+  "signature": "0854c9fbda6e41cb01097a9671d9406be2513cbba7d09ff439d088307856cd31"
+}

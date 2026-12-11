@@ -1,0 +1,214 @@
+{
+  "parity": [
+    {
+      "graph": "MaleCNS",
+      "rule": "SGD",
+      "max_abs_weight_diff": 0.0,
+      "updates": 8,
+      "rule_update_seconds": 0.05095362099999079,
+      "reference_update_seconds": 0.0420720190000452
+    },
+    {
+      "graph": "MaleCNS",
+      "rule": "Momentum",
+      "max_abs_weight_diff": 1.1641532182693481e-10,
+      "updates": 8,
+      "rule_update_seconds": 0.013280974999986483,
+      "reference_update_seconds": 0.019899884000011525
+    },
+    {
+      "graph": "MaleCNS",
+      "rule": "Adam",
+      "max_abs_weight_diff": 2.384185791015625e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.07510863999999629,
+      "reference_update_seconds": 0.09742424099997038
+    },
+    {
+      "graph": "MaleCNS",
+      "rule": "AdamW",
+      "max_abs_weight_diff": 1.1920928955078125e-06,
+      "updates": 8,
+      "rule_update_seconds": 0.03226630199995384,
+      "reference_update_seconds": 0.0038920879999864155
+    },
+    {
+      "graph": "MaleCNS",
+      "rule": "Lion",
+      "max_abs_weight_diff": 9.5367431640625e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.02232213600001387,
+      "reference_update_seconds": 0.0012870670000211248
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "SGD",
+      "max_abs_weight_diff": 7.450580596923828e-09,
+      "updates": 8,
+      "rule_update_seconds": 0.01131086099999834,
+      "reference_update_seconds": 0.001785979000004545
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "Momentum",
+      "max_abs_weight_diff": 9.313225746154785e-10,
+      "updates": 8,
+      "rule_update_seconds": 0.014453585999973484,
+      "reference_update_seconds": 0.002243445999965843
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "Adam",
+      "max_abs_weight_diff": 3.5762786865234375e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.029189209000037408,
+      "reference_update_seconds": 0.004059704000042075
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "AdamW",
+      "max_abs_weight_diff": 9.5367431640625e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.031564175999989175,
+      "reference_update_seconds": 0.00410255799999959
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "Lion",
+      "max_abs_weight_diff": 9.5367431640625e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.022359448999964116,
+      "reference_update_seconds": 0.0011442429999704018
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "SGD",
+      "max_abs_weight_diff": 5.960464477539063e-08,
+      "updates": 8,
+      "rule_update_seconds": 0.010772736000035366,
+      "reference_update_seconds": 0.0017157700000041132
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "Momentum",
+      "max_abs_weight_diff": 3.725290298461914e-09,
+      "updates": 8,
+      "rule_update_seconds": 0.014987171999962356,
+      "reference_update_seconds": 0.0021421179999947526
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "Adam",
+      "max_abs_weight_diff": 4.76837158203125e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.029694812000002457,
+      "reference_update_seconds": 0.003984874000053651
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "AdamW",
+      "max_abs_weight_diff": 9.5367431640625e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.03194768999998132,
+      "reference_update_seconds": 0.004292427000052612
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "Lion",
+      "max_abs_weight_diff": 1.0728836059570312e-06,
+      "updates": 8,
+      "rule_update_seconds": 0.023067327000092064,
+      "reference_update_seconds": 0.0012307729999747608
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "SGD",
+      "max_abs_weight_diff": 7.450580596923828e-09,
+      "updates": 8,
+      "rule_update_seconds": 0.012419573999949307,
+      "reference_update_seconds": 0.001778972000010981
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "Momentum",
+      "max_abs_weight_diff": 1.4901161193847656e-08,
+      "updates": 8,
+      "rule_update_seconds": 0.013092051999961996,
+      "reference_update_seconds": 0.002198638000010078
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "Adam",
+      "max_abs_weight_diff": 4.76837158203125e-07,
+      "updates": 8,
+      "rule_update_seconds": 0.03184015600001544,
+      "reference_update_seconds": 0.004149886000021752
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "AdamW",
+      "max_abs_weight_diff": 1.1920928955078125e-06,
+      "updates": 8,
+      "rule_update_seconds": 0.03373584699997423,
+      "reference_update_seconds": 0.004307932000017445
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "Lion",
+      "max_abs_weight_diff": 1.0728836059570312e-06,
+      "updates": 8,
+      "rule_update_seconds": 0.021808439000011504,
+      "reference_update_seconds": 0.0012495390000424322
+    }
+  ],
+  "packed_forward_and_gradient": "passed all four",
+  "stress_tests": "passed",
+  "candidate_count": 12,
+  "proposal_attempts": 7,
+  "seconds": 12.188687456999986,
+  "editor_positive_control": {
+    "positive_control": "constructed editor scoring fixture (not neural)",
+    "success": true,
+    "three_valid_beneficial_neighbor_steps": [
+      {
+        "generation": 1,
+        "seed_search_attempts": 7,
+        "edit": "FAMILY:any->learning_rate",
+        "parent": "ba689555023e47837e4812fe6b2005110e33db3214b87db9b91b108c50ad897e",
+        "child": "9508bd27ebf45fc86e87ca17ee289cba0c16a4ad21bfdc174710e70381e13805",
+        "before": 0.0,
+        "after": 0.5
+      },
+      {
+        "generation": 2,
+        "seed_search_attempts": 9,
+        "edit": "ADD_FILTER:rare_family",
+        "parent": "9508bd27ebf45fc86e87ca17ee289cba0c16a4ad21bfdc174710e70381e13805",
+        "child": "3547230ed7e37297fc7ec5ee863a6089208461c38d42df999dac38c4a51b3a0e",
+        "before": 0.5,
+        "after": 0.55
+      },
+      {
+        "generation": 3,
+        "seed_search_attempts": 2,
+        "edit": "PICK:uniform->priority",
+        "parent": "3547230ed7e37297fc7ec5ee863a6089208461c38d42df999dac38c4a51b3a0e",
+        "child": "7d3117f4f99eb403bb583f4efc3b9dcced403e077ca4c266f27335bc8c26c701",
+        "before": 0.55,
+        "after": 0.67
+      }
+    ],
+    "heldout_fixture_baseline": 0.021,
+    "heldout_fixture_final": 0.6910000000000001,
+    "self_edit_dispatch": {
+      "edit": "FAMILY:any->moment",
+      "mode": "any"
+    },
+    "warning": "Guided best-neighbor enumeration, not autonomous self-improvement."
+  },
+  "lion024_reference": {
+    "max_abs_difference": 0.0,
+    "rule_id": "Lion_lr0.024",
+    "note": "Lion .024 vs V2.2b R00 = twice Lion .012 update; float64 state comparisons."
+  }
+}

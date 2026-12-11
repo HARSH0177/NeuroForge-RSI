@@ -1,0 +1,49 @@
+{
+  "n_independent_replicates": 12,
+  "editable_minus_adaptive": {
+    "mean": -0.0006597042083740234,
+    "std": 0.0022852824137416282,
+    "ci95": [
+      -0.0019791126251220703,
+      0.0
+    ]
+  },
+  "editable_minus_fixed": {
+    "mean": -0.022787173589070637,
+    "std": 0.1159481707038406,
+    "ci95": [
+      -0.0968106855948766,
+      0.029212595025698358
+    ]
+  },
+  "difference_in_version_changes": {
+    "mean": 0.0,
+    "std": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "editable_minus_meta_reset": {
+    "mean": 0.0,
+    "std": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "paired_wins": 0,
+  "losses": 1,
+  "ties": 11,
+  "mean_final_scores": {
+    "adaptive": 7.704748074213664,
+    "editable": 7.70408837000529,
+    "editable_reset_meta": 7.70408837000529,
+    "fixed": 7.72687554359436
+  },
+  "mean_initial_scores": {
+    "adaptive": 7.704748074213664,
+    "editable": 7.70408837000529,
+    "fixed": 7.72687554359436
+  }
+}

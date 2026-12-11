@@ -1,0 +1,5058 @@
+[
+  {
+    "family": "recall",
+    "profile": "standard",
+    "rule": "zero",
+    "rule_sha256": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.005328799193494049,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6968408226966858,
+        "loss": 0.747812032699585,
+        "accuracy": 0.3984375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.125
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6968408226966858,
+        "loss": 0.747812032699585,
+        "accuracy": 0.3984375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6968408226966858,
+        "loss": 0.747812032699585,
+        "accuracy": 0.3984375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6968408226966858,
+        "loss": 0.747812032699585,
+        "accuracy": 0.3984375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.125
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6968408226966858,
+        "loss": 0.747812032699585,
+        "accuracy": 0.3984375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.125
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.6968408226966858,
+        "loss": 0.747812032699585,
+        "accuracy": 0.3984375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.125
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.6968408226966858,
+        "loss": 0.747812032699585,
+        "accuracy": 0.3984375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.125
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.7153177857398987,
+      "loss": 0.7273715138435364,
+      "accuracy": 0.4453125,
+      "conflict_acc": 0.453125,
+      "both_correct": 0.125
+    },
+    "time_seconds": 10.288666085999978
+  },
+  {
+    "family": "recall",
+    "profile": "standard",
+    "rule": "zero",
+    "rule_sha256": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.010920643103647487,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7007167935371399,
+        "loss": 0.7061389684677124,
+        "accuracy": 0.4921875,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7007167935371399,
+        "loss": 0.7061389684677124,
+        "accuracy": 0.4921875,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7007167935371399,
+        "loss": 0.7061389684677124,
+        "accuracy": 0.4921875,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.7007167935371399,
+        "loss": 0.7061389684677124,
+        "accuracy": 0.4921875,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.7007167935371399,
+        "loss": 0.7061389684677124,
+        "accuracy": 0.4921875,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.7007167935371399,
+        "loss": 0.7061389684677124,
+        "accuracy": 0.4921875,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.7007167935371399,
+        "loss": 0.7061389684677124,
+        "accuracy": 0.4921875,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.15625
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.695382297039032,
+      "loss": 0.7104426622390747,
+      "accuracy": 0.4296875,
+      "conflict_acc": 0.5,
+      "both_correct": 0.1875
+    },
+    "time_seconds": 11.176247939000007
+  },
+  {
+    "family": "recall",
+    "profile": "standard",
+    "rule": "Lion_lr012",
+    "rule_sha256": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.6087130547225723,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6968408226966858,
+        "loss": 0.747812032699585,
+        "accuracy": 0.3984375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.125
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7038195729255676,
+        "loss": 0.36329516768455505,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.5825002193450928,
+        "loss": 0.29368799924850464,
+        "accuracy": 0.7890625,
+        "conflict_acc": 0.578125,
+        "both_correct": 0.28125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.3083171844482422,
+        "loss": 0.15853644907474518,
+        "accuracy": 0.9375,
+        "conflict_acc": 0.875,
+        "both_correct": 0.75
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.015990683808922768,
+        "loss": 0.008559568785130978,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0028428370133042336,
+        "loss": 0.001632817555218935,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.013846159912645817,
+        "loss": 0.007281976751983166,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.056184250861406326,
+      "loss": 0.028436856344342232,
+      "accuracy": 0.984375,
+      "conflict_acc": 0.96875,
+      "both_correct": 0.9375
+    },
+    "time_seconds": 11.642022247
+  },
+  {
+    "family": "recall",
+    "profile": "standard",
+    "rule": "Lion_lr012",
+    "rule_sha256": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.6227520588072024,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7007167935371399,
+        "loss": 0.7061389684677124,
+        "accuracy": 0.4921875,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6924434900283813,
+        "loss": 0.36083078384399414,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.5593819618225098,
+        "loss": 0.28476911783218384,
+        "accuracy": 0.8828125,
+        "conflict_acc": 0.765625,
+        "both_correct": 0.53125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.2476852536201477,
+        "loss": 0.12670961022377014,
+        "accuracy": 0.9453125,
+        "conflict_acc": 0.890625,
+        "both_correct": 0.78125
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.055462151765823364,
+        "loss": 0.028440935537219048,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0038131463807076216,
+        "loss": 0.0020665419287979603,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.010144077241420746,
+        "loss": 0.005252356640994549,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.14634668827056885,
+      "loss": 0.07324932515621185,
+      "accuracy": 0.9765625,
+      "conflict_acc": 0.953125,
+      "both_correct": 0.90625
+    },
+    "time_seconds": 11.73856615599999
+  },
+  {
+    "family": "recall",
+    "profile": "standard",
+    "rule": "Lion_lr024",
+    "rule_sha256": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.7055896469479681,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6968408226966858,
+        "loss": 0.747812032699585,
+        "accuracy": 0.3984375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.125
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.5943690538406372,
+        "loss": 0.31254667043685913,
+        "accuracy": 0.828125,
+        "conflict_acc": 0.65625,
+        "both_correct": 0.3125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.16897475719451904,
+        "loss": 0.08872102946043015,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.14588388800621033,
+        "loss": 0.07537899166345596,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.22899863123893738,
+        "loss": 0.114665187895298,
+        "accuracy": 0.96875,
+        "conflict_acc": 0.9375,
+        "both_correct": 0.875
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.07573136687278748,
+        "loss": 0.04283662140369415,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9375
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.01046053972095251,
+        "loss": 0.0056462883949279785,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.051086537539958954,
+      "loss": 0.025802286341786385,
+      "accuracy": 0.984375,
+      "conflict_acc": 0.96875,
+      "both_correct": 0.9375
+    },
+    "time_seconds": 11.586862239000027
+  },
+  {
+    "family": "recall",
+    "profile": "standard",
+    "rule": "Lion_lr024",
+    "rule_sha256": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.7662947875812472,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7007167935371399,
+        "loss": 0.7061389684677124,
+        "accuracy": 0.4921875,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6620917916297913,
+        "loss": 0.34547293186187744,
+        "accuracy": 0.7890625,
+        "conflict_acc": 0.578125,
+        "both_correct": 0.1875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.08300943672657013,
+        "loss": 0.0434931255877018,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.11433357745409012,
+        "loss": 0.057472456246614456,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.033127184957265854,
+        "loss": 0.017280716449022293,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.03977759927511215,
+        "loss": 0.019993863999843597,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.039613064378499985,
+        "loss": 0.01983843557536602,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.47333985567092896,
+      "loss": 0.23671108484268188,
+      "accuracy": 0.9375,
+      "conflict_acc": 0.875,
+      "both_correct": 0.78125
+    },
+    "time_seconds": 11.641636151
+  },
+  {
+    "family": "recall",
+    "profile": "standard",
+    "rule": "AdamW_lr012",
+    "rule_sha256": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.530220088668947,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6968408226966858,
+        "loss": 0.747812032699585,
+        "accuracy": 0.3984375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.125
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6816726922988892,
+        "loss": 0.3462059497833252,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.1875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6920164823532104,
+        "loss": 0.34792399406433105,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.03125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.42010942101478577,
+        "loss": 0.21138674020767212,
+        "accuracy": 0.9296875,
+        "conflict_acc": 0.859375,
+        "both_correct": 0.71875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.09153147786855698,
+        "loss": 0.048880770802497864,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.04090554267168045,
+        "loss": 0.02188727632164955,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.027524109929800034,
+        "loss": 0.01454151514917612,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.03277464210987091,
+      "loss": 0.017614297568798065,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 12.343555088000016
+  },
+  {
+    "family": "recall",
+    "profile": "standard",
+    "rule": "AdamW_lr012",
+    "rule_sha256": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.3329984060378035,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7007167935371399,
+        "loss": 0.7061389684677124,
+        "accuracy": 0.4921875,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6923888325691223,
+        "loss": 0.35139545798301697,
+        "accuracy": 0.7265625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.1875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6883657574653625,
+        "loss": 0.346943199634552,
+        "accuracy": 0.8203125,
+        "conflict_acc": 0.640625,
+        "both_correct": 0.3125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6155605912208557,
+        "loss": 0.3088672459125519,
+        "accuracy": 0.8515625,
+        "conflict_acc": 0.703125,
+        "both_correct": 0.40625
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.4500526189804077,
+        "loss": 0.23050177097320557,
+        "accuracy": 0.90625,
+        "conflict_acc": 0.8125,
+        "both_correct": 0.625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.2340060919523239,
+        "loss": 0.11904511600732803,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.09360775351524353,
+        "loss": 0.048108603805303574,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.11838856339454651,
+      "loss": 0.06190688535571098,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 12.381742376999966
+  },
+  {
+    "family": "recall",
+    "profile": "sparse_cues",
+    "rule": "zero",
+    "rule_sha256": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.005027996041464311,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6896620392799377,
+        "loss": 0.7228028178215027,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6896620392799377,
+        "loss": 0.7228028178215027,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.375
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6896620392799377,
+        "loss": 0.7228028178215027,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6896620392799377,
+        "loss": 0.7228028178215027,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.375
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6896620392799377,
+        "loss": 0.7228028178215027,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.6896620392799377,
+        "loss": 0.7228028178215027,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.375
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.6896620392799377,
+        "loss": 0.7228028178215027,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.375
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.71063232421875,
+      "loss": 0.719043493270874,
+      "accuracy": 0.4453125,
+      "conflict_acc": 0.484375,
+      "both_correct": 0.1875
+    },
+    "time_seconds": 10.863486513999987
+  },
+  {
+    "family": "recall",
+    "profile": "sparse_cues",
+    "rule": "zero",
+    "rule_sha256": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.011159269031719488,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7008821964263916,
+        "loss": 0.7017651796340942,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7008821964263916,
+        "loss": 0.7017651796340942,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7008821964263916,
+        "loss": 0.7017651796340942,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.7008821964263916,
+        "loss": 0.7017651796340942,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.7008821964263916,
+        "loss": 0.7017651796340942,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.7008821964263916,
+        "loss": 0.7017651796340942,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.7008821964263916,
+        "loss": 0.7017651796340942,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.6946818828582764,
+      "loss": 0.7045062780380249,
+      "accuracy": 0.46875,
+      "conflict_acc": 0.53125,
+      "both_correct": 0.25
+    },
+    "time_seconds": 10.674494652000021
+  },
+  {
+    "family": "recall",
+    "profile": "sparse_cues",
+    "rule": "Lion_lr012",
+    "rule_sha256": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.2092951548818296,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6896620392799377,
+        "loss": 0.7228028178215027,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6911847591400146,
+        "loss": 0.36038875579833984,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7207404375076294,
+        "loss": 0.3690328001976013,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.03125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.7012275457382202,
+        "loss": 0.3555704951286316,
+        "accuracy": 0.734375,
+        "conflict_acc": 0.46875,
+        "both_correct": 0.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.7052176594734192,
+        "loss": 0.3591746687889099,
+        "accuracy": 0.703125,
+        "conflict_acc": 0.40625,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.37329283356666565,
+        "loss": 0.1893303245306015,
+        "accuracy": 0.921875,
+        "conflict_acc": 0.84375,
+        "both_correct": 0.6875
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.096785768866539,
+        "loss": 0.049673691391944885,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.24702109396457672,
+      "loss": 0.12437983602285385,
+      "accuracy": 0.953125,
+      "conflict_acc": 0.90625,
+      "both_correct": 0.875
+    },
+    "time_seconds": 11.500903460000018
+  },
+  {
+    "family": "recall",
+    "profile": "sparse_cues",
+    "rule": "Lion_lr012",
+    "rule_sha256": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.15914458393360742,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7008821964263916,
+        "loss": 0.7017651796340942,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7152394652366638,
+        "loss": 0.3667440414428711,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6944890022277832,
+        "loss": 0.3545502722263336,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6924721598625183,
+        "loss": 0.3510730266571045,
+        "accuracy": 0.78125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6929174661636353,
+        "loss": 0.35071802139282227,
+        "accuracy": 0.7578125,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.517133891582489,
+        "loss": 0.2632220983505249,
+        "accuracy": 0.890625,
+        "conflict_acc": 0.78125,
+        "both_correct": 0.59375
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.18476738035678864,
+        "loss": 0.09465017914772034,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.3580862283706665,
+      "loss": 0.18513111770153046,
+      "accuracy": 0.9375,
+      "conflict_acc": 0.875,
+      "both_correct": 0.75
+    },
+    "time_seconds": 12.490979211000024
+  },
+  {
+    "family": "recall",
+    "profile": "sparse_cues",
+    "rule": "Lion_lr024",
+    "rule_sha256": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.5920897088275234,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6896620392799377,
+        "loss": 0.7228028178215027,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7029058337211609,
+        "loss": 0.3654323220252991,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7384822964668274,
+        "loss": 0.3795059323310852,
+        "accuracy": 0.7265625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.1579650640487671,
+        "loss": 0.0832720398902893,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.018214508891105652,
+        "loss": 0.009730714373290539,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.023769311606884003,
+        "loss": 0.012948796153068542,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.05511419475078583,
+        "loss": 0.02807333692908287,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9375
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.19978858530521393,
+      "loss": 0.09997711330652237,
+      "accuracy": 0.9375,
+      "conflict_acc": 0.875,
+      "both_correct": 0.75
+    },
+    "time_seconds": 11.449082376000035
+  },
+  {
+    "family": "recall",
+    "profile": "sparse_cues",
+    "rule": "Lion_lr024",
+    "rule_sha256": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.6615093469808244,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7008821964263916,
+        "loss": 0.7017651796340942,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7093544006347656,
+        "loss": 0.3684346675872803,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.5940803289413452,
+        "loss": 0.3010513186454773,
+        "accuracy": 0.875,
+        "conflict_acc": 0.75,
+        "both_correct": 0.5
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.04853346198797226,
+        "loss": 0.024942737072706223,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.008633858524262905,
+        "loss": 0.0056803119368851185,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.021713636815547943,
+        "loss": 0.013099247589707375,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.02542736381292343,
+        "loss": 0.015007329173386097,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.36126038432121277,
+      "loss": 0.19551941752433777,
+      "accuracy": 0.9375,
+      "conflict_acc": 0.890625,
+      "both_correct": 0.8125
+    },
+    "time_seconds": 12.138729323999996
+  },
+  {
+    "family": "recall",
+    "profile": "sparse_cues",
+    "rule": "AdamW_lr012",
+    "rule_sha256": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.012135342234803836,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6896620392799377,
+        "loss": 0.7228028178215027,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6819047331809998,
+        "loss": 0.3662080466747284,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.1875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7011629939079285,
+        "loss": 0.3583354353904724,
+        "accuracy": 0.7265625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6939017176628113,
+        "loss": 0.35237807035446167,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.1875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.7208002209663391,
+        "loss": 0.36514997482299805,
+        "accuracy": 0.7265625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.7115930914878845,
+        "loss": 0.35964304208755493,
+        "accuracy": 0.703125,
+        "conflict_acc": 0.40625,
+        "both_correct": 0.03125
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.6999897956848145,
+        "loss": 0.353942334651947,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.09375
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.6989351511001587,
+      "loss": 0.3533998429775238,
+      "accuracy": 0.78125,
+      "conflict_acc": 0.5625,
+      "both_correct": 0.15625
+    },
+    "time_seconds": 12.416936773999964
+  },
+  {
+    "family": "recall",
+    "profile": "sparse_cues",
+    "rule": "AdamW_lr012",
+    "rule_sha256": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.0005377638333081691,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7008821964263916,
+        "loss": 0.7017651796340942,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6956225633621216,
+        "loss": 0.3604699373245239,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6913059949874878,
+        "loss": 0.3525289297103882,
+        "accuracy": 0.7109375,
+        "conflict_acc": 0.421875,
+        "both_correct": 0.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6946518421173096,
+        "loss": 0.3528175354003906,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.25
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6924567222595215,
+        "loss": 0.35095077753067017,
+        "accuracy": 0.7890625,
+        "conflict_acc": 0.578125,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.689953625202179,
+        "loss": 0.3487100899219513,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.6971288323402405,
+        "loss": 0.35204142332077026,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.125
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.7000336647033691,
+      "loss": 0.35366249084472656,
+      "accuracy": 0.7265625,
+      "conflict_acc": 0.453125,
+      "both_correct": 0.03125
+    },
+    "time_seconds": 12.469493883999974
+  },
+  {
+    "family": "recall",
+    "profile": "interference",
+    "rule": "zero",
+    "rule_sha256": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.00568101966246104,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6970849633216858,
+        "loss": 0.7364031076431274,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6970849633216858,
+        "loss": 0.7364031076431274,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6970849633216858,
+        "loss": 0.7364031076431274,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6970849633216858,
+        "loss": 0.7364031076431274,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6970849633216858,
+        "loss": 0.7364031076431274,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.6970849633216858,
+        "loss": 0.7364031076431274,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.6970849633216858,
+        "loss": 0.7364031076431274,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.7173014283180237,
+      "loss": 0.7230055332183838,
+      "accuracy": 0.46875,
+      "conflict_acc": 0.5,
+      "both_correct": 0.15625
+    },
+    "time_seconds": 11.89239225199998
+  },
+  {
+    "family": "recall",
+    "profile": "interference",
+    "rule": "zero",
+    "rule_sha256": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.0077112748558965105,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6984922289848328,
+        "loss": 0.706084132194519,
+        "accuracy": 0.4609375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6984922289848328,
+        "loss": 0.706084132194519,
+        "accuracy": 0.4609375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6984922289848328,
+        "loss": 0.706084132194519,
+        "accuracy": 0.4609375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6984922289848328,
+        "loss": 0.706084132194519,
+        "accuracy": 0.4609375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6984922289848328,
+        "loss": 0.706084132194519,
+        "accuracy": 0.4609375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.6984922289848328,
+        "loss": 0.706084132194519,
+        "accuracy": 0.4609375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.6984922289848328,
+        "loss": 0.706084132194519,
+        "accuracy": 0.4609375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.09375
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.6910413503646851,
+      "loss": 0.6972152590751648,
+      "accuracy": 0.5078125,
+      "conflict_acc": 0.515625,
+      "both_correct": 0.21875
+    },
+    "time_seconds": 11.84103896199997
+  },
+  {
+    "family": "recall",
+    "profile": "interference",
+    "rule": "Lion_lr012",
+    "rule_sha256": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.5373852901079083,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6970849633216858,
+        "loss": 0.7364031076431274,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7016183733940125,
+        "loss": 0.37077707052230835,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6224132776260376,
+        "loss": 0.329561710357666,
+        "accuracy": 0.8359375,
+        "conflict_acc": 0.671875,
+        "both_correct": 0.4375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.37179630994796753,
+        "loss": 0.19547030329704285,
+        "accuracy": 0.90625,
+        "conflict_acc": 0.8125,
+        "both_correct": 0.65625
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.17952865362167358,
+        "loss": 0.11108957976102829,
+        "accuracy": 0.9375,
+        "conflict_acc": 0.90625,
+        "both_correct": 0.84375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.034693844616413116,
+        "loss": 0.0190693698823452,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.013910031877458096,
+        "loss": 0.007894730195403099,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.1864047646522522,
+      "loss": 0.09418615698814392,
+      "accuracy": 0.9609375,
+      "conflict_acc": 0.921875,
+      "both_correct": 0.84375
+    },
+    "time_seconds": 12.86872069200001
+  },
+  {
+    "family": "recall",
+    "profile": "interference",
+    "rule": "Lion_lr012",
+    "rule_sha256": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.49207939272878853,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6984922289848328,
+        "loss": 0.706084132194519,
+        "accuracy": 0.4609375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7185988426208496,
+        "loss": 0.38074493408203125,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.1875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.5946953296661377,
+        "loss": 0.3068995475769043,
+        "accuracy": 0.84375,
+        "conflict_acc": 0.6875,
+        "both_correct": 0.40625
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.3833300471305847,
+        "loss": 0.20105105638504028,
+        "accuracy": 0.890625,
+        "conflict_acc": 0.78125,
+        "both_correct": 0.59375
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.330314040184021,
+        "loss": 0.1987920105457306,
+        "accuracy": 0.953125,
+        "conflict_acc": 0.90625,
+        "both_correct": 0.8125
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.07018783688545227,
+        "loss": 0.03618486970663071,
+        "accuracy": 0.9921875,
+        "conflict_acc": 0.984375,
+        "both_correct": 0.96875
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.015256324782967567,
+        "loss": 0.008214463479816914,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.1156177744269371,
+      "loss": 0.05890391021966934,
+      "accuracy": 0.9765625,
+      "conflict_acc": 0.953125,
+      "both_correct": 0.90625
+    },
+    "time_seconds": 13.017246471000021
+  },
+  {
+    "family": "recall",
+    "profile": "interference",
+    "rule": "Lion_lr024",
+    "rule_sha256": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.5157020558540335,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6970849633216858,
+        "loss": 0.7364031076431274,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7136155962944031,
+        "loss": 0.38008737564086914,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.25
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6910911798477173,
+        "loss": 0.3657197952270508,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.3125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.35979992151260376,
+        "loss": 0.1995764672756195,
+        "accuracy": 0.8828125,
+        "conflict_acc": 0.765625,
+        "both_correct": 0.53125
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.16256245970726013,
+        "loss": 0.13158512115478516,
+        "accuracy": 0.953125,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.90625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.02779044210910797,
+        "loss": 0.03212317079305649,
+        "accuracy": 0.9921875,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.059278927743434906,
+        "loss": 0.04356222599744797,
+        "accuracy": 0.9921875,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.4307173788547516,
+      "loss": 0.343770295381546,
+      "accuracy": 0.8828125,
+      "conflict_acc": 0.84375,
+      "both_correct": 0.6875
+    },
+    "time_seconds": 13.014187413999935
+  },
+  {
+    "family": "recall",
+    "profile": "interference",
+    "rule": "Lion_lr024",
+    "rule_sha256": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.6203108637778836,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6984922289848328,
+        "loss": 0.706084132194519,
+        "accuracy": 0.4609375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7011313438415527,
+        "loss": 0.37739384174346924,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.3338152766227722,
+        "loss": 0.174058735370636,
+        "accuracy": 0.9375,
+        "conflict_acc": 0.875,
+        "both_correct": 0.8125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.19603177905082703,
+        "loss": 0.09864211082458496,
+        "accuracy": 0.96875,
+        "conflict_acc": 0.9375,
+        "both_correct": 0.875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.020383181050419807,
+        "loss": 0.011426080018281937,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.2816440463066101,
+        "loss": 0.14163264632225037,
+        "accuracy": 0.9296875,
+        "conflict_acc": 0.859375,
+        "both_correct": 0.75
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.046077098697423935,
+        "loss": 0.026419157162308693,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.8296583890914917,
+      "loss": 0.4242762327194214,
+      "accuracy": 0.8828125,
+      "conflict_acc": 0.765625,
+      "both_correct": 0.5625
+    },
+    "time_seconds": 13.021286379999992
+  },
+  {
+    "family": "recall",
+    "profile": "interference",
+    "rule": "AdamW_lr012",
+    "rule_sha256": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.042671895461673715,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6970849633216858,
+        "loss": 0.7364031076431274,
+        "accuracy": 0.421875,
+        "conflict_acc": 0.5,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6974157094955444,
+        "loss": 0.36901646852493286,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7049278020858765,
+        "loss": 0.37704887986183167,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6966832876205444,
+        "loss": 0.36437952518463135,
+        "accuracy": 0.7578125,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.25
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.7243442535400391,
+        "loss": 0.3752266466617584,
+        "accuracy": 0.71875,
+        "conflict_acc": 0.4375,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.6780157089233398,
+        "loss": 0.3517846465110779,
+        "accuracy": 0.78125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.28125
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.48002889752388,
+        "loss": 0.24129684269428253,
+        "accuracy": 0.8984375,
+        "conflict_acc": 0.796875,
+        "both_correct": 0.59375
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.6286572813987732,
+      "loss": 0.3192046284675598,
+      "accuracy": 0.8359375,
+      "conflict_acc": 0.671875,
+      "both_correct": 0.40625
+    },
+    "time_seconds": 13.731746206000025
+  },
+  {
+    "family": "recall",
+    "profile": "interference",
+    "rule": "AdamW_lr012",
+    "rule_sha256": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.01872432172710148,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6984922289848328,
+        "loss": 0.706084132194519,
+        "accuracy": 0.4609375,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7232246398925781,
+        "loss": 0.3808673620223999,
+        "accuracy": 0.78125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.25
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7155422568321228,
+        "loss": 0.3779935836791992,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.7142400741577148,
+        "loss": 0.3740186095237732,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.7051095962524414,
+        "loss": 0.36781689524650574,
+        "accuracy": 0.734375,
+        "conflict_acc": 0.46875,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.6530455946922302,
+        "loss": 0.3414328098297119,
+        "accuracy": 0.8125,
+        "conflict_acc": 0.625,
+        "both_correct": 0.34375
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.5698486566543579,
+        "loss": 0.29775169491767883,
+        "accuracy": 0.8203125,
+        "conflict_acc": 0.640625,
+        "both_correct": 0.375
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.6489125490188599,
+      "loss": 0.34138476848602295,
+      "accuracy": 0.8046875,
+      "conflict_acc": 0.609375,
+      "both_correct": 0.375
+    },
+    "time_seconds": 13.750223455999958
+  },
+  {
+    "family": "recall",
+    "profile": "sparse_interference",
+    "rule": "zero",
+    "rule_sha256": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.00282945582415961,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6911859512329102,
+        "loss": 0.7197964191436768,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6911859512329102,
+        "loss": 0.7197964191436768,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6911859512329102,
+        "loss": 0.7197964191436768,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6911859512329102,
+        "loss": 0.7197964191436768,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6911859512329102,
+        "loss": 0.7197964191436768,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.6911859512329102,
+        "loss": 0.7197964191436768,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.6911859512329102,
+        "loss": 0.7197964191436768,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.714148998260498,
+      "loss": 0.7152721881866455,
+      "accuracy": 0.46875,
+      "conflict_acc": 0.453125,
+      "both_correct": 0.125
+    },
+    "time_seconds": 12.156969152999977
+  },
+  {
+    "family": "recall",
+    "profile": "sparse_interference",
+    "rule": "zero",
+    "rule_sha256": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.007105809933533935,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6980725526809692,
+        "loss": 0.7025137543678284,
+        "accuracy": 0.46875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6980725526809692,
+        "loss": 0.7025137543678284,
+        "accuracy": 0.46875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6980725526809692,
+        "loss": 0.7025137543678284,
+        "accuracy": 0.46875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6980725526809692,
+        "loss": 0.7025137543678284,
+        "accuracy": 0.46875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6980725526809692,
+        "loss": 0.7025137543678284,
+        "accuracy": 0.46875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.6980725526809692,
+        "loss": 0.7025137543678284,
+        "accuracy": 0.46875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.6980725526809692,
+        "loss": 0.7025137543678284,
+        "accuracy": 0.46875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.0625
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.6927551031112671,
+      "loss": 0.697533369064331,
+      "accuracy": 0.4921875,
+      "conflict_acc": 0.5,
+      "both_correct": 0.125
+    },
+    "time_seconds": 11.873782335999977
+  },
+  {
+    "family": "recall",
+    "profile": "sparse_interference",
+    "rule": "Lion_lr012",
+    "rule_sha256": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.03913415333560244,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6911859512329102,
+        "loss": 0.7197964191436768,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.8060505390167236,
+        "loss": 0.508213222026825,
+        "accuracy": 0.7265625,
+        "conflict_acc": 0.5,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7115285396575928,
+        "loss": 0.420745849609375,
+        "accuracy": 0.734375,
+        "conflict_acc": 0.46875,
+        "both_correct": 0.03125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.7054568529129028,
+        "loss": 0.35621580481529236,
+        "accuracy": 0.7578125,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.25
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.7093133330345154,
+        "loss": 0.35625341534614563,
+        "accuracy": 0.734375,
+        "conflict_acc": 0.46875,
+        "both_correct": 0.03125
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.6939343810081482,
+        "loss": 0.39185962080955505,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.6953538060188293,
+        "loss": 0.34826332330703735,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.0625
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.701128363609314,
+      "loss": 0.35106682777404785,
+      "accuracy": 0.7265625,
+      "conflict_acc": 0.453125,
+      "both_correct": 0.09375
+    },
+    "time_seconds": 12.965179130000024
+  },
+  {
+    "family": "recall",
+    "profile": "sparse_interference",
+    "rule": "Lion_lr012",
+    "rule_sha256": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.02989160503180921,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6980725526809692,
+        "loss": 0.7025137543678284,
+        "accuracy": 0.46875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7640751004219055,
+        "loss": 0.4680177867412567,
+        "accuracy": 0.7109375,
+        "conflict_acc": 0.421875,
+        "both_correct": 0.125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7231572270393372,
+        "loss": 0.41713082790374756,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.703438401222229,
+        "loss": 0.36273428797721863,
+        "accuracy": 0.7578125,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.1875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6977492570877075,
+        "loss": 0.3500366806983948,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.6968718767166138,
+        "loss": 0.3493967056274414,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.6979069113731384,
+        "loss": 0.34955042600631714,
+        "accuracy": 0.7578125,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.0625
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.698134183883667,
+      "loss": 0.3496352732181549,
+      "accuracy": 0.7578125,
+      "conflict_acc": 0.515625,
+      "both_correct": 0.25
+    },
+    "time_seconds": 12.93079922100003
+  },
+  {
+    "family": "recall",
+    "profile": "sparse_interference",
+    "rule": "Lion_lr024",
+    "rule_sha256": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.07610487133494526,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6911859512329102,
+        "loss": 0.7197964191436768,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.8215745687484741,
+        "loss": 0.522118330001831,
+        "accuracy": 0.71875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7062816023826599,
+        "loss": 0.3591349720954895,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.125
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6847052574157715,
+        "loss": 0.3436799645423889,
+        "accuracy": 0.7734375,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6819025874137878,
+        "loss": 0.4294516146183014,
+        "accuracy": 0.7890625,
+        "conflict_acc": 0.65625,
+        "both_correct": 0.375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.5334851741790771,
+        "loss": 0.3443639278411865,
+        "accuracy": 0.828125,
+        "conflict_acc": 0.6875,
+        "both_correct": 0.375
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.4144226312637329,
+        "loss": 0.2558589279651642,
+        "accuracy": 0.890625,
+        "conflict_acc": 0.8125,
+        "both_correct": 0.625
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.43034711480140686,
+      "loss": 0.34744423627853394,
+      "accuracy": 0.8515625,
+      "conflict_acc": 0.796875,
+      "both_correct": 0.65625
+    },
+    "time_seconds": 12.730476601999953
+  },
+  {
+    "family": "recall",
+    "profile": "sparse_interference",
+    "rule": "Lion_lr024",
+    "rule_sha256": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.2137525152355665,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6980725526809692,
+        "loss": 0.7025137543678284,
+        "accuracy": 0.46875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7447653412818909,
+        "loss": 0.46955806016921997,
+        "accuracy": 0.71875,
+        "conflict_acc": 0.4375,
+        "both_correct": 0.15625
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.700518786907196,
+        "loss": 0.3590507507324219,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6363451480865479,
+        "loss": 0.31942254304885864,
+        "accuracy": 0.8046875,
+        "conflict_acc": 0.609375,
+        "both_correct": 0.25
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.5989515781402588,
+        "loss": 0.3012382984161377,
+        "accuracy": 0.828125,
+        "conflict_acc": 0.65625,
+        "both_correct": 0.40625
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.44063863158226013,
+        "loss": 0.22135639190673828,
+        "accuracy": 0.875,
+        "conflict_acc": 0.75,
+        "both_correct": 0.5
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.14869187772274017,
+        "loss": 0.10053639113903046,
+        "accuracy": 0.96875,
+        "conflict_acc": 0.9375,
+        "both_correct": 0.875
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.6368041038513184,
+      "loss": 0.371162086725235,
+      "accuracy": 0.9140625,
+      "conflict_acc": 0.828125,
+      "both_correct": 0.65625
+    },
+    "time_seconds": 12.943272868000008
+  },
+  {
+    "family": "recall",
+    "profile": "sparse_interference",
+    "rule": "AdamW_lr012",
+    "rule_sha256": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.037538885261861665,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6911859512329102,
+        "loss": 0.7197964191436768,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7537332773208618,
+        "loss": 0.44393134117126465,
+        "accuracy": 0.734375,
+        "conflict_acc": 0.46875,
+        "both_correct": 0.125
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7302525043487549,
+        "loss": 0.45421046018600464,
+        "accuracy": 0.71875,
+        "conflict_acc": 0.4375,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.7103394269943237,
+        "loss": 0.4688330292701721,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.1875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.7151767015457153,
+        "loss": 0.402940571308136,
+        "accuracy": 0.7265625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.09375
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.7118940353393555,
+        "loss": 0.37601688504219055,
+        "accuracy": 0.71875,
+        "conflict_acc": 0.4375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.693606972694397,
+        "loss": 0.35395729541778564,
+        "accuracy": 0.7265625,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.15625
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.6983752250671387,
+      "loss": 0.35126185417175293,
+      "accuracy": 0.765625,
+      "conflict_acc": 0.53125,
+      "both_correct": 0.09375
+    },
+    "time_seconds": 13.628670155999998
+  },
+  {
+    "family": "recall",
+    "profile": "sparse_interference",
+    "rule": "AdamW_lr012",
+    "rule_sha256": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.05291118188015709,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6980725526809692,
+        "loss": 0.7025137543678284,
+        "accuracy": 0.46875,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.0625
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7612307071685791,
+        "loss": 0.4601290225982666,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7285852432250977,
+        "loss": 0.44845616817474365,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.727066695690155,
+        "loss": 0.45530635118484497,
+        "accuracy": 0.75,
+        "conflict_acc": 0.5,
+        "both_correct": 0.21875
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.719475269317627,
+        "loss": 0.44689828157424927,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.7192541360855103,
+        "loss": 0.42993777990341187,
+        "accuracy": 0.765625,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.25
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.7233224511146545,
+        "loss": 0.42105555534362793,
+        "accuracy": 0.7578125,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.125
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.6968848705291748,
+      "loss": 0.4267595410346985,
+      "accuracy": 0.75,
+      "conflict_acc": 0.5,
+      "both_correct": 0.15625
+    },
+    "time_seconds": 13.605076113999985
+  },
+  {
+    "family": "xor",
+    "profile": "standard",
+    "rule": "zero",
+    "rule_sha256": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.005576878671692986,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6892815828323364,
+        "loss": 0.7029219269752502,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6892815828323364,
+        "loss": 0.7029219269752502,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6892815828323364,
+        "loss": 0.7029219269752502,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6892815828323364,
+        "loss": 0.7029219269752502,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6892815828323364,
+        "loss": 0.7029219269752502,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.6892815828323364,
+        "loss": 0.7029219269752502,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.6892815828323364,
+        "loss": 0.7029219269752502,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.2666666805744171
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.701970100402832,
+      "loss": 0.6989791989326477,
+      "accuracy": 0.5078125,
+      "conflict_acc": 0.4375,
+      "both_correct": 0.22580644488334656
+    },
+    "time_seconds": 10.65685229899998
+  },
+  {
+    "family": "xor",
+    "profile": "standard",
+    "rule": "zero",
+    "rule_sha256": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.018227240034228487,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7057813405990601,
+        "loss": 0.6984411478042603,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.17142857611179352
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7057813405990601,
+        "loss": 0.6984411478042603,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.17142857611179352
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7057813405990601,
+        "loss": 0.6984411478042603,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.17142857611179352
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.7057813405990601,
+        "loss": 0.6984411478042603,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.17142857611179352
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.7057813405990601,
+        "loss": 0.6984411478042603,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.17142857611179352
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.7057813405990601,
+        "loss": 0.6984411478042603,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.17142857611179352
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.7057813405990601,
+        "loss": 0.6984411478042603,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.17142857611179352
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.6918141841888428,
+      "loss": 0.6976299285888672,
+      "accuracy": 0.5078125,
+      "conflict_acc": 0.515625,
+      "both_correct": 0.24137930572032928
+    },
+    "time_seconds": 10.562353273000099
+  },
+  {
+    "family": "xor",
+    "profile": "standard",
+    "rule": "Lion_lr012",
+    "rule_sha256": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.9604776032980558,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6892815828323364,
+        "loss": 0.7029219269752502,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.1610121726989746,
+        "loss": 0.17010341584682465,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.002295873360708356,
+        "loss": 0.0020883148536086082,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.000641702557913959,
+        "loss": 0.0005916664376854897,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.000258445565123111,
+        "loss": 0.0002173858811147511,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 9.589220280759037e-05,
+        "loss": 9.729912562761456e-05,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 6.494067201856524e-05,
+        "loss": 7.161781832110137e-05,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.00046723903506062925,
+      "loss": 0.00033185959910042584,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 11.914990051000018
+  },
+  {
+    "family": "xor",
+    "profile": "standard",
+    "rule": "Lion_lr012",
+    "rule_sha256": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.9960257063473811,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7057813405990601,
+        "loss": 0.6984411478042603,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.17142857611179352
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.015530398115515709,
+        "loss": 0.014980587176978588,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.00013692100765183568,
+        "loss": 0.0001269620843231678,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.0001696509134490043,
+        "loss": 0.00027003727154806256,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.00039945077151060104,
+        "loss": 0.0003604206722229719,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.00022144665126688778,
+        "loss": 0.0013571861200034618,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 7.075518078636378e-05,
+        "loss": 7.026441744528711e-05,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 8.442041144007817e-05,
+      "loss": 8.419547521043569e-05,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 11.587110705999976
+  },
+  {
+    "family": "xor",
+    "profile": "standard",
+    "rule": "Lion_lr024",
+    "rule_sha256": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.994579920095448,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6892815828323364,
+        "loss": 0.7029219269752502,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.0012501772725954652,
+        "loss": 0.0013135524932295084,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.017167257145047188,
+        "loss": 0.008939553052186966,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.0013971405569463968,
+        "loss": 0.0013391764368861914,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.0005869115702807903,
+        "loss": 0.0006048826035112143,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0004658474354073405,
+        "loss": 0.00042895099613815546,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.0016741446452215314,
+        "loss": 0.001647846307605505,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.06326469033956528,
+      "loss": 0.148349329829216,
+      "accuracy": 0.9453125,
+      "conflict_acc": 0.96875,
+      "both_correct": 0.8709677457809448
+    },
+    "time_seconds": 11.454686025
+  },
+  {
+    "family": "xor",
+    "profile": "standard",
+    "rule": "Lion_lr024",
+    "rule_sha256": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.9982928543007084,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7057813405990601,
+        "loss": 0.6984411478042603,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.17142857611179352
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.0008023212430998683,
+        "loss": 0.0008580185240134597,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.002082033781334758,
+        "loss": 0.0020532114431262016,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.00132853165268898,
+        "loss": 0.0012458721175789833,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.00043205026304349303,
+        "loss": 0.00042093131924048066,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.000456334266345948,
+        "loss": 0.0003481628664303571,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.001998548163101077,
+        "loss": 0.002794106025248766,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.011765900067985058,
+      "loss": 0.011762255802750587,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 11.732954842000026
+  },
+  {
+    "family": "xor",
+    "profile": "standard",
+    "rule": "AdamW_lr012",
+    "rule_sha256": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.9586957956269593,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6892815828323364,
+        "loss": 0.7029219269752502,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.1662605106830597,
+        "loss": 0.1631542444229126,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.0026045620907098055,
+        "loss": 0.0026384107768535614,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.0011854195035994053,
+        "loss": 0.0012033054372295737,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.0007499743369407952,
+        "loss": 0.0007619570824317634,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0005448827287182212,
+        "loss": 0.0005558003322221339,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.0004340074956417084,
+        "loss": 0.00044372407137416303,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.00032525270944461226,
+      "loss": 0.00032597436802461743,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 12.552050914000006
+  },
+  {
+    "family": "xor",
+    "profile": "standard",
+    "rule": "AdamW_lr012",
+    "rule_sha256": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.9929282649875457,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7057813405990601,
+        "loss": 0.6984411478042603,
+        "accuracy": 0.484375,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.17142857611179352
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.02513977885246277,
+        "loss": 0.024112125858664513,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.0019605865236371756,
+        "loss": 0.001932496321387589,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.000905947235878557,
+        "loss": 0.000894600641913712,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.0005920502007938921,
+        "loss": 0.0005857403157278895,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.00044468650594353676,
+        "loss": 0.0004437551833689213,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.00036746979458257556,
+        "loss": 0.000367461092537269,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.00027722440427169204,
+      "loss": 0.00027081058942712843,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 12.416802792999988
+  },
+  {
+    "family": "xor",
+    "profile": "sparse_cues",
+    "rule": "zero",
+    "rule_sha256": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.0008139106430435916,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6937113404273987,
+        "loss": 0.7002745866775513,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.10000000894069672
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6937113404273987,
+        "loss": 0.7002745866775513,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.10000000894069672
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6937113404273987,
+        "loss": 0.7002745866775513,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.10000000894069672
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6937113404273987,
+        "loss": 0.7002745866775513,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.10000000894069672
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6937113404273987,
+        "loss": 0.7002745866775513,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.10000000894069672
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.6937113404273987,
+        "loss": 0.7002745866775513,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.10000000894069672
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.6937113404273987,
+        "loss": 0.7002745866775513,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.10000000894069672
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.7017306089401245,
+      "loss": 0.6940359473228455,
+      "accuracy": 0.5,
+      "conflict_acc": 0.4375,
+      "both_correct": 0.22580644488334656
+    },
+    "time_seconds": 10.779112742000052
+  },
+  {
+    "family": "xor",
+    "profile": "sparse_cues",
+    "rule": "zero",
+    "rule_sha256": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.01405941247321918,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7028924226760864,
+        "loss": 0.6984490156173706,
+        "accuracy": 0.5,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7028924226760864,
+        "loss": 0.6984490156173706,
+        "accuracy": 0.5,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7028924226760864,
+        "loss": 0.6984490156173706,
+        "accuracy": 0.5,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.7028924226760864,
+        "loss": 0.6984490156173706,
+        "accuracy": 0.5,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.7028924226760864,
+        "loss": 0.6984490156173706,
+        "accuracy": 0.5,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.7028924226760864,
+        "loss": 0.6984490156173706,
+        "accuracy": 0.5,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.7028924226760864,
+        "loss": 0.6984490156173706,
+        "accuracy": 0.5,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.1428571492433548
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.6961681842803955,
+      "loss": 0.699784517288208,
+      "accuracy": 0.5078125,
+      "conflict_acc": 0.5,
+      "both_correct": 0.17241379618644714
+    },
+    "time_seconds": 10.239848378999909
+  },
+  {
+    "family": "xor",
+    "profile": "sparse_cues",
+    "rule": "Lion_lr012",
+    "rule_sha256": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.7915051363719484,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6937113404273987,
+        "loss": 0.7002745866775513,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.10000000894069672
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6946342587471008,
+        "loss": 0.6883771419525146,
+        "accuracy": 0.53125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.20000001788139343
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.17003633081912994,
+        "loss": 0.17023561894893646,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.001933100400492549,
+        "loss": 0.0019429120002314448,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.00020789564587175846,
+        "loss": 0.0002038859238382429,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.00017172671505250037,
+        "loss": 0.00016678887186571956,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.00012244898243807256,
+        "loss": 0.0001513883180450648,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 8.966619498096406e-05,
+      "loss": 0.00023427087580785155,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 11.62127008799996
+  },
+  {
+    "family": "xor",
+    "profile": "sparse_cues",
+    "rule": "Lion_lr012",
+    "rule_sha256": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.8028054051017338,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7028924226760864,
+        "loss": 0.6984490156173706,
+        "accuracy": 0.5,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6956000328063965,
+        "loss": 0.6926215887069702,
+        "accuracy": 0.4609375,
+        "conflict_acc": 0.421875,
+        "both_correct": 0.11428571492433548
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.12256453186273575,
+        "loss": 0.11836835741996765,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.0015713892644271255,
+        "loss": 0.0017036024946719408,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.00016726316243875772,
+        "loss": 0.00016392252291552722,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.00011198389256605878,
+        "loss": 0.00010895755985984579,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 9.406386379851028e-05,
+        "loss": 9.183921793010086e-05,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.0009018707787618041,
+      "loss": 0.0007358059519901872,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 11.679947283000047
+  },
+  {
+    "family": "xor",
+    "profile": "sparse_cues",
+    "rule": "Lion_lr024",
+    "rule_sha256": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.8684246678208821,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6937113404273987,
+        "loss": 0.7002745866775513,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.10000000894069672
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.5036957859992981,
+        "loss": 0.48479360342025757,
+        "accuracy": 0.8203125,
+        "conflict_acc": 0.796875,
+        "both_correct": 0.5666667222976685
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.0006077290163375437,
+        "loss": 0.0006100470200181007,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.04232116788625717,
+        "loss": 0.021256400272250175,
+        "accuracy": 0.984375,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9666666984558105
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.0003698681539390236,
+        "loss": 0.0003600879281293601,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0001300243311561644,
+        "loss": 0.00014111044583842158,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 8.184780017472804e-05,
+        "loss": 7.876462768763304e-05,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.0002722173521760851,
+      "loss": 0.020851705223321915,
+      "accuracy": 0.9921875,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 12.25436761800006
+  },
+  {
+    "family": "xor",
+    "profile": "sparse_cues",
+    "rule": "Lion_lr024",
+    "rule_sha256": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.9021406536253176,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7028924226760864,
+        "loss": 0.6984490156173706,
+        "accuracy": 0.5,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.40497297048568726,
+        "loss": 0.40263089537620544,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.0006399429403245449,
+        "loss": 0.0007374442648142576,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.00045603743637911975,
+        "loss": 0.0005413757171481848,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.0005433699116110802,
+        "loss": 0.0006517159636132419,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.00010463303624419495,
+        "loss": 0.00011203638860024512,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.000268626376055181,
+        "loss": 0.0004913954762741923,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.007719735614955425,
+      "loss": 0.007423400413244963,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 11.664270901000009
+  },
+  {
+    "family": "xor",
+    "profile": "sparse_cues",
+    "rule": "AdamW_lr012",
+    "rule_sha256": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.6962660198531283,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6937113404273987,
+        "loss": 0.7002745866775513,
+        "accuracy": 0.453125,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.10000000894069672
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.699531078338623,
+        "loss": 0.6934127807617188,
+        "accuracy": 0.5,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.23333334922790527
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.5402841567993164,
+        "loss": 0.5188807249069214,
+        "accuracy": 0.796875,
+        "conflict_acc": 0.75,
+        "both_correct": 0.5333333611488342
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.01189237367361784,
+        "loss": 0.012351575307548046,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.006965057458728552,
+        "loss": 0.007067461032420397,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.003158668987452984,
+        "loss": 0.0031274124048650265,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.001362776616588235,
+        "loss": 0.0013415926368907094,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.0006582533242180943,
+      "loss": 0.0006313621997833252,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 12.39490798099996
+  },
+  {
+    "family": "xor",
+    "profile": "sparse_cues",
+    "rule": "AdamW_lr012",
+    "rule_sha256": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.6525136398557985,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7028924226760864,
+        "loss": 0.6984490156173706,
+        "accuracy": 0.5,
+        "conflict_acc": 0.515625,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6967017650604248,
+        "loss": 0.6941184997558594,
+        "accuracy": 0.5,
+        "conflict_acc": 0.453125,
+        "both_correct": 0.22857142984867096
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.69085294008255,
+        "loss": 0.6904157400131226,
+        "accuracy": 0.65625,
+        "conflict_acc": 0.640625,
+        "both_correct": 0.48571428656578064
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.040300652384757996,
+        "loss": 0.04044843092560768,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.010233161970973015,
+        "loss": 0.010506275109946728,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0048932768404483795,
+        "loss": 0.004978973884135485,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.0021733485627919436,
+        "loss": 0.002159503987058997,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.0015505615156143904,
+      "loss": 0.0015475882682949305,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 12.557213424999986
+  },
+  {
+    "family": "xor",
+    "profile": "interference",
+    "rule": "zero",
+    "rule_sha256": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.003267845096879496,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.695412278175354,
+        "loss": 0.7077367901802063,
+        "accuracy": 0.515625,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.30000001192092896
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.695412278175354,
+        "loss": 0.7077367901802063,
+        "accuracy": 0.515625,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.30000001192092896
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.695412278175354,
+        "loss": 0.7077367901802063,
+        "accuracy": 0.515625,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.30000001192092896
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.695412278175354,
+        "loss": 0.7077367901802063,
+        "accuracy": 0.515625,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.30000001192092896
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.695412278175354,
+        "loss": 0.7077367901802063,
+        "accuracy": 0.515625,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.30000001192092896
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.695412278175354,
+        "loss": 0.7077367901802063,
+        "accuracy": 0.515625,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.30000001192092896
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.695412278175354,
+        "loss": 0.7077367901802063,
+        "accuracy": 0.515625,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.30000001192092896
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.7001067996025085,
+      "loss": 0.6957050561904907,
+      "accuracy": 0.546875,
+      "conflict_acc": 0.46875,
+      "both_correct": 0.22580644488334656
+    },
+    "time_seconds": 11.947989658999973
+  },
+  {
+    "family": "xor",
+    "profile": "interference",
+    "rule": "zero",
+    "rule_sha256": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.0132581453028493,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7023370265960693,
+        "loss": 0.6988099813461304,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.20000000298023224
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7023370265960693,
+        "loss": 0.6988099813461304,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.20000000298023224
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7023370265960693,
+        "loss": 0.6988099813461304,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.20000000298023224
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.7023370265960693,
+        "loss": 0.6988099813461304,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.20000000298023224
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.7023370265960693,
+        "loss": 0.6988099813461304,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.20000000298023224
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.7023370265960693,
+        "loss": 0.6988099813461304,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.20000000298023224
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.7023370265960693,
+        "loss": 0.6988099813461304,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.20000000298023224
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.6971232891082764,
+      "loss": 0.6922203302383423,
+      "accuracy": 0.5546875,
+      "conflict_acc": 0.53125,
+      "both_correct": 0.27586206793785095
+    },
+    "time_seconds": 11.780958559000055
+  },
+  {
+    "family": "xor",
+    "profile": "interference",
+    "rule": "Lion_lr012",
+    "rule_sha256": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.6026457824930245,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.695412278175354,
+        "loss": 0.7077367901802063,
+        "accuracy": 0.515625,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.30000001192092896
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.0017354388255625963,
+        "loss": 0.001811752445064485,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 1.6481037139892578,
+        "loss": 1.8510595560073853,
+        "accuracy": 0.7421875,
+        "conflict_acc": 0.765625,
+        "both_correct": 0.6333333849906921
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.0016384581103920937,
+        "loss": 0.0018888791091740131,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.0007591218454763293,
+        "loss": 0.0007656487869098783,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.00015518779400736094,
+        "loss": 0.0005048040766268969,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.00015781272668391466,
+        "loss": 0.00020590629719663411,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.00047930979053489864,
+      "loss": 0.0003170781710650772,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 12.86753654000006
+  },
+  {
+    "family": "xor",
+    "profile": "interference",
+    "rule": "Lion_lr012",
+    "rule_sha256": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.9572524386894526,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7023370265960693,
+        "loss": 0.6988099813461304,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.20000000298023224
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.17325662076473236,
+        "loss": 0.1287149339914322,
+        "accuracy": 0.9609375,
+        "conflict_acc": 0.9375,
+        "both_correct": 0.9142857193946838
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.001438282197341323,
+        "loss": 0.0008777494658716023,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.0013164581032469869,
+        "loss": 0.0007788426009938121,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.0007405778742395341,
+        "loss": 0.0006891972152516246,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0003700908273458481,
+        "loss": 0.0002717343741096556,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.000660079822409898,
+        "loss": 0.0005122542497701943,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.004043729044497013,
+      "loss": 0.0022917669266462326,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 12.813359092999917
+  },
+  {
+    "family": "xor",
+    "profile": "interference",
+    "rule": "Lion_lr024",
+    "rule_sha256": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.9993806008824507,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.695412278175354,
+        "loss": 0.7077367901802063,
+        "accuracy": 0.515625,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.30000001192092896
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.0005260148900561035,
+        "loss": 0.0005062114796601236,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 9.263923857361078e-05,
+        "loss": 8.999270357890055e-05,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.0015830608317628503,
+        "loss": 0.003985454328358173,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 6.361995474435389e-05,
+        "loss": 6.355199730023742e-05,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.00016563422104809433,
+        "loss": 0.00014761587954126298,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.00014503937563858926,
+        "loss": 0.00013434112770482898,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.0008161767618730664,
+      "loss": 0.0005586084444075823,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 12.750643548000085
+  },
+  {
+    "family": "xor",
+    "profile": "interference",
+    "rule": "Lion_lr024",
+    "rule_sha256": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.991119497765791,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7023370265960693,
+        "loss": 0.6988099813461304,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.20000000298023224
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.002426763530820608,
+        "loss": 0.03781946003437042,
+        "accuracy": 0.9921875,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.003370323684066534,
+        "loss": 0.025430496782064438,
+        "accuracy": 0.9921875,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.0007549595320597291,
+        "loss": 0.002506707329303026,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.028858598321676254,
+        "loss": 0.021270863711833954,
+        "accuracy": 0.9765625,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9428571462631226
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0008267087396234274,
+        "loss": 0.0009645092068240047,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.0006956167053431273,
+        "loss": 0.0005971690989099443,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.11204829066991806,
+      "loss": 0.058260735124349594,
+      "accuracy": 0.9921875,
+      "conflict_acc": 0.984375,
+      "both_correct": 0.9655172228813171
+    },
+    "time_seconds": 12.695349607000026
+  },
+  {
+    "family": "xor",
+    "profile": "interference",
+    "rule": "AdamW_lr012",
+    "rule_sha256": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.995454632864152,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.695412278175354,
+        "loss": 0.7077367901802063,
+        "accuracy": 0.515625,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.30000001192092896
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.015081867575645447,
+        "loss": 0.015714161098003387,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.0016466598026454449,
+        "loss": 0.0016944196540862322,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.0008154428214766085,
+        "loss": 0.0008378204656764865,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.0005687233642674983,
+        "loss": 0.0005822356906719506,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0004367354267742485,
+        "loss": 0.00044712546514347196,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.0003542214981280267,
+        "loss": 0.00036327491397969425,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.00012909798533655703,
+      "loss": 0.0001348629011772573,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 13.647735023999985
+  },
+  {
+    "family": "xor",
+    "profile": "interference",
+    "rule": "AdamW_lr012",
+    "rule_sha256": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.9780535640108974,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7023370265960693,
+        "loss": 0.6988099813461304,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.20000000298023224
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.08793942630290985,
+        "loss": 0.07897010445594788,
+        "accuracy": 0.96875,
+        "conflict_acc": 0.953125,
+        "both_correct": 0.9142857193946838
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.0013832466211169958,
+        "loss": 0.001302515622228384,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.0007094746688380837,
+        "loss": 0.0006875959224998951,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.0004922030493617058,
+        "loss": 0.0004916655598208308,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0004033669538330287,
+        "loss": 0.00040273478953167796,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.00034494377905502915,
+        "loss": 0.0003483194741420448,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.00019584287656471133,
+      "loss": 0.00035524723352864385,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 13.569306043999973
+  },
+  {
+    "family": "xor",
+    "profile": "sparse_interference",
+    "rule": "zero",
+    "rule_sha256": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.0016622150684244552,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6942993402481079,
+        "loss": 0.7031844854354858,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6942993402481079,
+        "loss": 0.7031844854354858,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.6942993402481079,
+        "loss": 0.7031844854354858,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6942993402481079,
+        "loss": 0.7031844854354858,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.6942993402481079,
+        "loss": 0.7031844854354858,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.6942993402481079,
+        "loss": 0.7031844854354858,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.6942993402481079,
+        "loss": 0.7031844854354858,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.2666666805744171
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.7002193927764893,
+      "loss": 0.6926240921020508,
+      "accuracy": 0.5234375,
+      "conflict_acc": 0.46875,
+      "both_correct": 0.25806450843811035
+    },
+    "time_seconds": 11.882707640000035
+  },
+  {
+    "family": "xor",
+    "profile": "sparse_interference",
+    "rule": "zero",
+    "rule_sha256": "b05554f243a1921947aa4e23ac4af707828dd186466bf5bf9044413f772dafd4",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": -0.010876701536352007,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7006863355636597,
+        "loss": 0.6994096040725708,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7006863355636597,
+        "loss": 0.6994096040725708,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.7006863355636597,
+        "loss": 0.6994096040725708,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.7006863355636597,
+        "loss": 0.6994096040725708,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.7006863355636597,
+        "loss": 0.6994096040725708,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.7006863355636597,
+        "loss": 0.6994096040725708,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.7006863355636597,
+        "loss": 0.6994096040725708,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.1428571492433548
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.6983062028884888,
+      "loss": 0.6971920728683472,
+      "accuracy": 0.515625,
+      "conflict_acc": 0.515625,
+      "both_correct": 0.24137930572032928
+    },
+    "time_seconds": 12.001022365999916
+  },
+  {
+    "family": "xor",
+    "profile": "sparse_interference",
+    "rule": "Lion_lr012",
+    "rule_sha256": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.7800473390253231,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6942993402481079,
+        "loss": 0.7031844854354858,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7010239362716675,
+        "loss": 0.6944157481193542,
+        "accuracy": 0.4921875,
+        "conflict_acc": 0.46875,
+        "both_correct": 0.1666666716337204
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.20683500170707703,
+        "loss": 0.21259242296218872,
+        "accuracy": 0.96875,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9333333969116211
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.005544139072299004,
+        "loss": 0.004979837220162153,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.0009239792125299573,
+        "loss": 0.0010079815983772278,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.00021008774638175964,
+        "loss": 0.0002848178264684975,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.00022025685757398605,
+        "loss": 0.0002496787055861205,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.00015111567336134613,
+      "loss": 0.00015113162226043642,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 13.202769893999971
+  },
+  {
+    "family": "xor",
+    "profile": "sparse_interference",
+    "rule": "Lion_lr012",
+    "rule_sha256": "40708a92396d9e371364db90eb58d09d8240b122212884597b7d7ec38db2e9da",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.7858866902251082,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7006863355636597,
+        "loss": 0.6994096040725708,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7079411149024963,
+        "loss": 0.6955435872077942,
+        "accuracy": 0.4296875,
+        "conflict_acc": 0.296875,
+        "both_correct": 0.08571428805589676
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.1772037297487259,
+        "loss": 0.18848009407520294,
+        "accuracy": 0.9609375,
+        "conflict_acc": 0.96875,
+        "both_correct": 0.9714285731315613
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.004522600676864386,
+        "loss": 0.004582792054861784,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.0003998049069195986,
+        "loss": 0.0003867988707497716,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.00021604368521366268,
+        "loss": 0.0002174504625145346,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.00018892802472691983,
+        "loss": 0.0003882417222484946,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.002287150826305151,
+      "loss": 0.003326425328850746,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 13.172422887000039
+  },
+  {
+    "family": "xor",
+    "profile": "sparse_interference",
+    "rule": "Lion_lr024",
+    "rule_sha256": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.8340894839004716,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6942993402481079,
+        "loss": 0.7031844854354858,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.672934889793396,
+        "loss": 0.6588472127914429,
+        "accuracy": 0.6015625,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.005642254836857319,
+        "loss": 0.005443810485303402,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.009342673234641552,
+        "loss": 0.00512396264821291,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.0004442812642082572,
+        "loss": 0.0003915987617801875,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0015113544650375843,
+        "loss": 0.0008269046666100621,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.00012698516366072,
+        "loss": 0.00010272806684952229,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 4.9763046263251454e-05,
+      "loss": 5.074086584500037e-05,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 13.643180099999995
+  },
+  {
+    "family": "xor",
+    "profile": "sparse_interference",
+    "rule": "Lion_lr024",
+    "rule_sha256": "43547314d812fa38674c999e61010e1db88e161a50e6682f26c59475fac96c78",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.861652426137054,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7006863355636597,
+        "loss": 0.6994096040725708,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.56407630443573,
+        "loss": 0.5121908187866211,
+        "accuracy": 0.8125,
+        "conflict_acc": 0.765625,
+        "both_correct": 0.6571428775787354
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.007940191775560379,
+        "loss": 0.007730263285338879,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.0009030111250467598,
+        "loss": 0.013802901841700077,
+        "accuracy": 0.9921875,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.000663157319650054,
+        "loss": 0.00042205009958706796,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0016394752310588956,
+        "loss": 0.0027021048590540886,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.00014924467541277409,
+        "loss": 0.00016809761291369796,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.0015141706680878997,
+      "loss": 0.0030715730972588062,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 13.503675826999938
+  },
+  {
+    "family": "xor",
+    "profile": "sparse_interference",
+    "rule": "AdamW_lr012",
+    "rule_sha256": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 1201,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.6621624147079177,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.6942993402481079,
+        "loss": 0.7031844854354858,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.53125,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.6995581388473511,
+        "loss": 0.6939842104911804,
+        "accuracy": 0.5078125,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.2666666805744171
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.683945894241333,
+        "loss": 0.6652653217315674,
+        "accuracy": 0.6484375,
+        "conflict_acc": 0.5625,
+        "both_correct": 0.36666667461395264
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.012131204828619957,
+        "loss": 0.012635480612516403,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.004667960107326508,
+        "loss": 0.004802323877811432,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.0027257450856268406,
+        "loss": 0.0027295402251183987,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.001998075284063816,
+        "loss": 0.001956033054739237,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.00024913199013099074,
+      "loss": 0.00024296241463162005,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 14.510925993
+  },
+  {
+    "family": "xor",
+    "profile": "sparse_interference",
+    "rule": "AdamW_lr012",
+    "rule_sha256": "c660a3053338c5ec77cfb9f299d26d21004e0247aac0912a5ec0b441dca33411",
+    "graph": "MaleCNS",
+    "block": 1202,
+    "status": "ok",
+    "reason": null,
+    "attempted_updates": 600,
+    "completed_updates": 600,
+    "Q": 0.5017931694651026,
+    "curve": [
+      {
+        "step": 0,
+        "conflict_loss": 0.7006863355636597,
+        "loss": 0.6994096040725708,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.484375,
+        "both_correct": 0.1428571492433548
+      },
+      {
+        "step": 100,
+        "conflict_loss": 0.7017972469329834,
+        "loss": 0.6953699588775635,
+        "accuracy": 0.4765625,
+        "conflict_acc": 0.390625,
+        "both_correct": 0.20000000298023224
+      },
+      {
+        "step": 200,
+        "conflict_loss": 0.689964771270752,
+        "loss": 0.6912928819656372,
+        "accuracy": 0.546875,
+        "conflict_acc": 0.546875,
+        "both_correct": 0.3142857253551483
+      },
+      {
+        "step": 300,
+        "conflict_loss": 0.6485918164253235,
+        "loss": 0.6314532160758972,
+        "accuracy": 0.703125,
+        "conflict_acc": 0.640625,
+        "both_correct": 0.4285714328289032
+      },
+      {
+        "step": 400,
+        "conflict_loss": 0.01740545779466629,
+        "loss": 0.01679501309990883,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 500,
+        "conflict_loss": 0.009021969512104988,
+        "loss": 0.00864735059440136,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      },
+      {
+        "step": 600,
+        "conflict_loss": 0.005202697589993477,
+        "loss": 0.0048791151493787766,
+        "accuracy": 1.0,
+        "conflict_acc": 1.0,
+        "both_correct": 1.0
+      }
+    ],
+    "ood": {
+      "conflict_loss": 0.0007062642253004014,
+      "loss": 0.000726030208170414,
+      "accuracy": 1.0,
+      "conflict_acc": 1.0,
+      "both_correct": 1.0
+    },
+    "time_seconds": 14.75931743000001
+  }
+]

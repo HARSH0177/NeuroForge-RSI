@@ -1,0 +1,99 @@
+{
+  "scope": "V2.0 interpreter engineering smoke; no optimizer discovery, no RSI, no final scores",
+  "archive_sha256": "629f5704891728c6bc835ae1db7153ff08ad99f08064bf4039530252f51c9822",
+  "torch": "2.10.0+cpu",
+  "device": "cpu",
+  "graph_count": 4,
+  "nodes": 160,
+  "edges_per_graph": 2601,
+  "invalid_program_tests": "passed",
+  "nonfinite_test": "passed",
+  "runs": [
+    {
+      "graph": "MaleCNS",
+      "rule": "SGD",
+      "updates": 8,
+      "max_abs_weight_difference": 0.0,
+      "pass": true
+    },
+    {
+      "graph": "MaleCNS",
+      "rule": "Momentum",
+      "updates": 8,
+      "max_abs_weight_difference": 9.313225746154785e-10,
+      "pass": true
+    },
+    {
+      "graph": "MaleCNS",
+      "rule": "Adam",
+      "updates": 8,
+      "max_abs_weight_difference": 3.5762786865234375e-07,
+      "pass": true
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "SGD",
+      "updates": 8,
+      "max_abs_weight_difference": 0.0,
+      "pass": true
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "Momentum",
+      "updates": 8,
+      "max_abs_weight_difference": 1.4901161193847656e-08,
+      "pass": true
+    },
+    {
+      "graph": "rewired_00",
+      "rule": "Adam",
+      "updates": 8,
+      "max_abs_weight_difference": 3.5762786865234375e-07,
+      "pass": true
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "SGD",
+      "updates": 8,
+      "max_abs_weight_difference": 2.3283064365386963e-10,
+      "pass": true
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "Momentum",
+      "updates": 8,
+      "max_abs_weight_difference": 7.450580596923828e-09,
+      "pass": true
+    },
+    {
+      "graph": "rewired_01",
+      "rule": "Adam",
+      "updates": 8,
+      "max_abs_weight_difference": 3.5762786865234375e-07,
+      "pass": true
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "SGD",
+      "updates": 8,
+      "max_abs_weight_difference": 0.0,
+      "pass": true
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "Momentum",
+      "updates": 8,
+      "max_abs_weight_difference": 7.450580596923828e-09,
+      "pass": true
+    },
+    {
+      "graph": "rewired_02",
+      "rule": "Adam",
+      "updates": 8,
+      "max_abs_weight_difference": 2.384185791015625e-07,
+      "pass": true
+    }
+  ],
+  "max_abs_weight_difference": 3.5762786865234375e-07,
+  "wall_seconds": 2.094766108999977
+}
