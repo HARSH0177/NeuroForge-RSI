@@ -1,0 +1,9 @@
+cff-version: "1.2.0"
+message: "If you use NeuroForge-RSI in your research, please cite this software."
+type: software
+title: "NeuroForge-RSI"
+authors:
+  - given-names: Harsh
+    family-names: Ambule
+repository-code: "https://github.com/HARSH0177/NeuroForge-RSI"
+license: MIT
