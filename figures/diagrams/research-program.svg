@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="1379" viewBox="0 0 1500 1379" role="img" aria-labelledby="title desc"><title id="title">NeuroForge-RSI: the end-to-end research program</title><desc id="desc">Can changing a search policy improve its ability to produce the next generation of search policies?</desc><rect width="100%" height="100%" fill="#fffefa"/><text x="48" y="62" font-family="Georgia, serif" font-size="39" fill="#16343c" font-weight="500">NeuroForge-RSI: the end-to-end research program</text>
+<text x="50" y="100" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#243d43" font-weight="400">Can changing a search policy improve its ability to produce the next generation of search policies?</text>
+<path d="M48 132H1452" stroke="#aabad0"/>
+<text x="50" y="172" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#14585c" font-weight="700">From fly wiring to optimizer search</text>
+<text x="1230" y="170" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#14585c" font-weight="700">Archived evidence</text>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/Phase3_Pilot_Results/circuit_metadata.json" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/Phase3_Pilot_Results/circuit_metadata.json" target="_blank"><title>Circuit selection — open source record</title><rect x="48" y="196" width="317.25" height="140" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="65" y="228" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Circuit selection</text>
+<text x="65" y="258" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Phase 1–2: select a DNge104</text>
+<text x="65" y="282" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">neighborhood in MaleCNS v1.0.</text>
+<text x="65" y="306" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">160 neurons; 2,601 directed edges.</text>
+</a>
+<path d="M370.25 266h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/TrackA_Phase3C_GPU_Results/manifest.json" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/TrackA_Phase3C_GPU_Results/manifest.json" target="_blank"><title>Recurrent testbed — open source record</title><rect x="410.25" y="196" width="317.25" height="140" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="427.25" y="228" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Recurrent testbed</text>
+<text x="427.25" y="258" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Phase 3 / Track A: compare the</text>
+<text x="427.25" y="282" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">masked graph and controls on</text>
+<text x="427.25" y="306" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">synthetic memory tasks.</text>
+</a>
+<path d="M732.5 266h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/docs/results.md" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/docs/results.md" target="_blank"><title>Rules and editors — open source record</title><rect x="772.5" y="196" width="317.25" height="140" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="789.5" y="228" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Rules and editors</text>
+<text x="789.5" y="258" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Phase 4–4E: test editable policies.</text>
+<text x="789.5" y="282" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">V2.0–2.2b: validate RuleIR and</text>
+<text x="789.5" y="306" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">search for optimizer programs.</text>
+</a>
+<path d="M1094.75 266h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/V2_5C_GPU_Results/v23_engine.py" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/V2_5C_GPU_Results/v23_engine.py" target="_blank"><title>Run an edited policy — open source record</title><rect x="1134.75" y="196" width="317.25" height="140" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="1151.75" y="228" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Run an edited policy</text>
+<text x="1151.75" y="258" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">V2.3/3b: EditorIR selects a parent,</text>
+<text x="1151.75" y="282" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">proposes a RuleIR edit and records</text>
+<text x="1151.75" y="306" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">the resulting search behavior.</text>
+</a>
+<text x="51" y="366" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#14585c" font-weight="400">Arrows follow the research sequence across releases. The anatomical mask constrains which recurrent weights can be trained.</text>
+<path d="M48 406H1452" stroke="#aabad0"/>
+<text x="50" y="446" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#14585c" font-weight="700">What the GPU comparisons established</text>
+<text x="1230" y="444" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#14585c" font-weight="700">Archived evidence</text>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_4_GPU_Results/aggregate.json" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_4_GPU_Results/aggregate.json" target="_blank"><title>V2.4 · Fresh-start search — open source record</title><rect x="48" y="470" width="317.25" height="140" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="65" y="502" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">V2.4 · Fresh-start search</text>
+<text x="65" y="532" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Adaptive and fixed tied in 3/3</text>
+<text x="65" y="556" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">replications. Outer search costs</text>
+<text x="65" y="580" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">were incompletely matched.</text>
+</a>
+<path d="M370.25 540h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_5A_GPU_Results/summary.json" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_5A_GPU_Results/summary.json" target="_blank"><title>V2.5A · Calibrate tasks — open source record</title><rect x="410.25" y="470" width="317.25" height="140" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="427.25" y="502" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">V2.5A · Calibrate tasks</text>
+<text x="427.25" y="532" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Combined-stress recall separates</text>
+<text x="427.25" y="556" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">controls. Final XOR accuracy</text>
+<text x="427.25" y="580" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">saturates in the trained arms.</text>
+</a>
+<path d="M732.5 540h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_5B_GPU_Results/summary.json" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_5B_GPU_Results/summary.json" target="_blank"><title>V2.5B · Trace inheritance — open source record</title><rect x="772.5" y="470" width="317.25" height="140" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="789.5" y="502" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">V2.5B · Trace inheritance</text>
+<text x="789.5" y="532" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Two ungated edits changed search.</text>
+<text x="789.5" y="556" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Gen 2 selected Lion 0.030;</text>
+<text x="789.5" y="580" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">transfer used one fresh block.</text>
+</a>
+<path d="M1094.75 540h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/v25c-primary.csv" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/v25c-primary.csv" target="_blank"><title>V2.5C · Freeze and test — open source record</title><rect x="1134.75" y="470" width="317.25" height="140" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="1151.75" y="502" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">V2.5C · Freeze and test</text>
+<text x="1151.75" y="532" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Gen 2 won 1/3 proposal seeds.</text>
+<text x="1151.75" y="556" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Mean gap vs Lion: −0.16875 Q.</text>
+<text x="1151.75" y="580" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Wider checkpoint remained partial.</text>
+</a>
+<text x="51" y="640" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#14585c" font-weight="400">The primary comparison used two shared neural holdout blocks. These trials establish no repeatable gain in discovery capability.</text>
+<path d="M48 680H1452" stroke="#aabad0"/>
+<text x="50" y="720" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#14585c" font-weight="700">Parallel CPU prototype</text>
+<text x="1230" y="718" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#14585c" font-weight="700">Archived evidence</text>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/cpu/neuroforge_ps/generate.py" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/cpu/neuroforge_ps/generate.py" target="_blank"><title>Generate update programs — open source record</title><rect x="48" y="744" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="65" y="776" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Generate update programs</text>
+<text x="65" y="806" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Mutate and recombine expression trees;</text>
+<text x="65" y="830" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">check numerical behavior against references.</text>
+</a>
+<path d="M491 802h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/cpu/neuroforge_ps/demo.py" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/cpu/neuroforge_ps/demo.py" target="_blank"><title>Select on development — open source record</title><rect x="531" y="744" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="548" y="776" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Select on development</text>
+<text x="548" y="806" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Score quadratic and logistic tasks. Rank 24</text>
+<text x="548" y="830" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">generated candidates alongside eight references.</text>
+</a>
+<path d="M974 802h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/prototype_results.json" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/prototype_results.json" target="_blank"><title>Score on fresh seeds — open source record</title><rect x="1014" y="744" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="1031" y="776" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Score on fresh seeds</text>
+<text x="1031" y="806" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Best generated: 0.5885 Q. RMSprop: 0.6727 Q.</text>
+<text x="1031" y="830" font-family="Arial, Helvetica, sans-serif" font-size="16.06" fill="#243d43" font-weight="400">This branch supplies reusable tests and a search engine.</text>
+</a>
+<text x="51" y="890" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#14585c" font-weight="400">The CPU prototype uses its own tasks and metric. Its scores are interpreted within that branch.</text>
+<path d="M48 930H1452" stroke="#aabad0"/>
+<text x="50" y="970" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#704317" font-weight="700">Proposed evaluation of second-order improvement</text>
+<text x="1230" y="968" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#704317" font-weight="700">Design in progress</text>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/docs/research-postmortem-and-proposal.pdf#page=18" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/docs/research-postmortem-and-proposal.pdf#page=18" target="_blank"><title>Precommit and calibrate — open source record</title><rect x="48" y="994" width="317.25" height="140" rx="9" fill="#fbf4e9" stroke="#b68c55" stroke-dasharray="6 4"/>
+<text x="65" y="1026" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#704317" font-weight="700">Precommit and calibrate</text>
+<text x="65" y="1056" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Freeze task splits, known effects,</text>
+<text x="65" y="1080" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">budgets and decision rules. Test</text>
+<text x="65" y="1104" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">positive, null and deceptive cases.</text>
+</a>
+<path d="M370.25 1064h30m-6 -5 6 5 -6 5" stroke="#704317" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/docs/research-postmortem-and-proposal.pdf#page=14" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/docs/research-postmortem-and-proposal.pdf#page=14" target="_blank"><title>Run paired discovery — open source record</title><rect x="410.25" y="994" width="317.25" height="140" rx="9" fill="#fbf4e9" stroke="#b68c55" stroke-dasharray="6 4"/>
+<text x="427.25" y="1026" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#704317" font-weight="700">Run paired discovery</text>
+<text x="427.25" y="1056" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Give parent E0, edited E1 and</text>
+<text x="427.25" y="1080" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">controls matched tasks and costs.</text>
+<text x="427.25" y="1104" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Log proposals, retries and failures.</text>
+</a>
+<path d="M732.5 1064h30m-6 -5 6 5 -6 5" stroke="#704317" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/docs/research-postmortem-and-proposal.pdf#page=19" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/docs/research-postmortem-and-proposal.pdf#page=19" target="_blank"><title>Gate, then freeze — open source record</title><rect x="772.5" y="994" width="317.25" height="140" rx="9" fill="#fbf4e9" stroke="#b68c55" stroke-dasharray="6 4"/>
+<text x="789.5" y="1026" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#704317" font-weight="700">Gate, then freeze</text>
+<text x="789.5" y="1056" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Use a separate promotion split.</text>
+<text x="789.5" y="1080" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Freeze eligible policies and hashes.</text>
+<text x="789.5" y="1104" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Retain rejected edits in the ledger.</text>
+</a>
+<path d="M1094.75 1064h30m-6 -5 6 5 -6 5" stroke="#704317" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/docs/research-postmortem-and-proposal.pdf#page=17" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/docs/research-postmortem-and-proposal.pdf#page=17" target="_blank"><title>Generate successors — open source record</title><rect x="1134.75" y="994" width="317.25" height="140" rx="9" fill="#fbf4e9" stroke="#b68c55" stroke-dasharray="6 4"/>
+<text x="1151.75" y="1026" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#704317" font-weight="700">Generate successors</text>
+<text x="1151.75" y="1056" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">On fresh meta-tasks, give E0 and</text>
+<text x="1151.75" y="1080" font-family="Arial, Helvetica, sans-serif" font-size="17.83" fill="#243d43" font-weight="400">E1 the same edit space and budget.</text>
+<text x="1151.75" y="1104" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Each nominates a child improver.</text>
+</a>
+<path d="M1293.375 1134 v10 H206.625 v13 m-5 -6 5 6 5 -6" stroke="#704317" fill="none" stroke-width="1.5"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/docs/research-postmortem-and-proposal.pdf#page=19" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/docs/research-postmortem-and-proposal.pdf#page=19" target="_blank"><title>One-time sealed evaluation — open source record</title><rect x="48" y="1161" width="438" height="116" rx="9" fill="#fbf4e9" stroke="#b68c55" stroke-dasharray="6 4"/>
+<text x="65" y="1193" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#704317" font-weight="700">One-time sealed evaluation</text>
+<text x="65" y="1223" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Both children search for algorithms on untouched</text>
+<text x="65" y="1247" font-family="Arial, Helvetica, sans-serif" font-size="17.2" fill="#243d43" font-weight="400">discovery tasks. An external scorer measures quality.</text>
+</a>
+<path d="M491 1219h30m-6 -5 6 5 -6 5" stroke="#704317" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/docs/research-postmortem-and-proposal.pdf#page=17" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/docs/research-postmortem-and-proposal.pdf#page=17" target="_blank"><title>Estimate the child contrast — open source record</title><rect x="531" y="1161" width="438" height="116" rx="9" fill="#fbf4e9" stroke="#b68c55" stroke-dasharray="6 4"/>
+<text x="548" y="1193" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#704317" font-weight="700">Estimate the child contrast</text>
+<text x="548" y="1223" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Compare future discovery quality of the E1 child</text>
+<text x="548" y="1247" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">and E0 child at equal budget across paired runs.</text>
+</a>
+<path d="M974 1219h30m-6 -5 6 5 -6 5" stroke="#704317" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/docs/research-postmortem-and-proposal.pdf#page=18" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/docs/research-postmortem-and-proposal.pdf#page=18" target="_blank"><title>Audit the evaluation protocols — open source record</title><rect x="1014" y="1161" width="438" height="116" rx="9" fill="#fbf4e9" stroke="#b68c55" stroke-dasharray="6 4"/>
+<text x="1031" y="1193" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#704317" font-weight="700">Audit the evaluation protocols</text>
+<text x="1031" y="1223" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Compare P0–P3 on the same frozen runs. Report</text>
+<text x="1031" y="1247" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">false positives, power, uncertainty and all-in cost.</text>
+</a>
+<text x="51" y="1307" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#704317" font-weight="400">Proposed endpoint: test whether the edited parent produces a more capable successor. A sustained-recursion claim requires repeated independent successes.</text>
+<text x="50" y="1353" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52686c" font-weight="400">Source records are linked from each box.  •  NeuroForge-RSI research record and prospective design</text></svg>

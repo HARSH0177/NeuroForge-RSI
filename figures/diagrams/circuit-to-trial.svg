@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="664" viewBox="0 0 1500 664" role="img" aria-labelledby="title desc"><title id="title">How fly wiring enters a neural trial</title><desc id="desc">Biological measurements determine connectivity. Task inputs, training, optimizer state and scoring are engineered.</desc><rect width="100%" height="100%" fill="#fffefa"/><text x="48" y="62" font-family="Georgia, serif" font-size="39" fill="#16343c" font-weight="500">How fly wiring enters a neural trial</text>
+<text x="50" y="100" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#243d43" font-weight="400">Biological measurements determine connectivity. Task inputs, training, optimizer state and scoring are engineered.</text>
+<path d="M48 132H1452" stroke="#aabad0"/>
+<text x="50" y="172" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#14585c" font-weight="700">Extract the circuit and its controls</text>
+<text x="1230" y="170" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#14585c" font-weight="700">Archived evidence</text>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/Phase3_Pilot_Results/circuit_metadata.json" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/Phase3_Pilot_Results/circuit_metadata.json" target="_blank"><title>Select a neighborhood — open source record</title><rect x="48" y="196" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="65" y="228" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Select a neighborhood</text>
+<text x="65" y="258" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Start from DNge104 body IDs 12781 and 556329.</text>
+<text x="65" y="282" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Rank direct neighbors and retain 160 neurons.</text>
+</a>
+<path d="M491 254h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/notebooks/NeuroForge_RSI_Phase2_Circuit_Audit_v2.ipynb" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/notebooks/NeuroForge_RSI_Phase2_Circuit_Audit_v2.ipynb" target="_blank"><title>Build the directed mask — open source record</title><rect x="531" y="196" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="548" y="228" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Build the directed mask</text>
+<text x="548" y="258" font-family="Arial, Helvetica, sans-serif" font-size="17.74" fill="#243d43" font-weight="400">Rows receive; columns send. The extraction retains</text>
+<text x="548" y="282" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">2,601 connections representing 31,744 synapses.</text>
+</a>
+<path d="M974 254h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/Phase3_Pilot_Results/circuit_metadata.json" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/Phase3_Pilot_Results/circuit_metadata.json" target="_blank"><title>Make three rewired controls — open source record</title><rect x="1014" y="196" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="1031" y="228" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Make three rewired controls</text>
+<text x="1031" y="258" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Edge swaps preserve each neuron’s unweighted</text>
+<text x="1031" y="282" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">in-degree and out-degree. Edge identities change.</text>
+</a>
+<text x="51" y="342" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#14585c" font-weight="400">The late GPU engine reads the binary mask. Anatomical synapse counts are distinct from learned numerical weights.</text>
+<path d="M48 382H1452" stroke="#aabad0"/>
+<text x="50" y="422" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#14585c" font-weight="700">Run the masked model</text>
+<text x="1230" y="420" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#14585c" font-weight="700">Archived evidence</text>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/V2_5C_GPU_Results/v21_engine.py" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/V2_5C_GPU_Results/v21_engine.py" target="_blank"><title>Choose graph and ports — open source record</title><rect x="48" y="446" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="65" y="478" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Choose graph and ports</text>
+<text x="65" y="508" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Load a mask and synthetic port indices from the</text>
+<text x="65" y="532" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Phase 3C source. Initialize recurrent weights.</text>
+</a>
+<path d="M491 504h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/V2_5C_GPU_Results/v25b_engine.py" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/V2_5C_GPU_Results/v25b_engine.py" target="_blank"><title>Train using a candidate rule — open source record</title><rect x="531" y="446" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="548" y="478" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Train using a candidate rule</text>
+<text x="548" y="508" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Generate a task batch, compute loss and gradient.</text>
+<text x="548" y="532" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Rule.step returns the updated weights and states.</text>
+</a>
+<path d="M974 504h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/V2_5C_GPU_Results/v21_engine.py" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/V2_5C_GPU_Results/v21_engine.py" target="_blank"><title>Measure a trial — open source record</title><rect x="1014" y="446" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="1031" y="478" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Measure a trial</text>
+<text x="1031" y="508" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Collect validation curves and OOD metrics.</text>
+<text x="1031" y="532" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Compute Q from post-initial conflict-loss samples.</text>
+</a>
+<text x="51" y="592" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#14585c" font-weight="400">V2.5C’s primary comparison uses MaleCNS. Its separately planned topology audit was incomplete in the recovered checkpoint.</text>
+<text x="50" y="638" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52686c" font-weight="400">Source records are linked from each box.  •  NeuroForge-RSI research record and prospective design</text></svg>

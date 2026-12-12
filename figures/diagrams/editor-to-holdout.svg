@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="664" viewBox="0 0 1500 664" role="img" aria-labelledby="title desc"><title id="title">From an inherited editor to a holdout result</title><desc id="desc">Editor identity, selected optimizer identity and the protected neural trial are separate records.</desc><rect width="100%" height="100%" fill="#fffefa"/><text x="48" y="62" font-family="Georgia, serif" font-size="39" fill="#16343c" font-weight="500">From an inherited editor to a holdout result</text>
+<text x="50" y="100" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#243d43" font-weight="400">Editor identity, selected optimizer identity and the protected neural trial are separate records.</text>
+<path d="M48 132H1452" stroke="#aabad0"/>
+<text x="50" y="172" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#14585c" font-weight="700">V2.5B · The recorded lineage</text>
+<text x="1230" y="170" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#14585c" font-weight="700">Archived evidence</text>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_5B_GPU_Results/behavior_report.json" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_5B_GPU_Results/behavior_report.json" target="_blank"><title>Fixed editor — open source record</title><rect x="48" y="196" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="65" y="228" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Fixed editor</text>
+<text x="65" y="258" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Starting parent selection: uniform.</text>
+<text x="65" y="282" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Store the editor hash and proposal trace.</text>
+</a>
+<path d="M491 254h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_5B_GPU_Results/behavior_report.json" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_5B_GPU_Results/behavior_report.json" target="_blank"><title>Generation 1 — open source record</title><rect x="531" y="196" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="548" y="228" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Generation 1</text>
+<text x="548" y="258" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Change parent selection from uniform to best.</text>
+<text x="548" y="282" font-family="Arial, Helvetica, sans-serif" font-size="17.4" fill="#243d43" font-weight="400">This inheritance step used no neural promotion gate.</text>
+</a>
+<path d="M974 254h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_5B_GPU_Results/searches.json" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_5B_GPU_Results/searches.json" target="_blank"><title>Generation 2 — open source record</title><rect x="1014" y="196" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="1031" y="228" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Generation 2</text>
+<text x="1031" y="258" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Add the rare-family filter. A later rule proposal</text>
+<text x="1031" y="282" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">changes the learning rate to the Lion 0.030 setting.</text>
+</a>
+<text x="51" y="342" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#14585c" font-weight="400">The behavior fixture used synthetic archive scores. The separate transfer result came from neural trials.</text>
+<path d="M48 382H1452" stroke="#aabad0"/>
+<text x="50" y="422" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#14585c" font-weight="700">V2.5C · Development and holdout boundary</text>
+<text x="1230" y="420" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#14585c" font-weight="700">Archived evidence</text>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_5C_GPU_Results/protocol.json" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_5C_GPU_Results/protocol.json" target="_blank"><title>Score development candidates — open source record</title><rect x="48" y="446" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="65" y="478" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Score development candidates</text>
+<text x="65" y="508" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Use blocks 3201/3202 and three profiles. Compare</text>
+<text x="65" y="532" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">each search arm with the prespecified tuning grid.</text>
+</a>
+<path d="M491 504h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_5C_GPU_Results/searches.json" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_5C_GPU_Results/searches.json" target="_blank"><title>Freeze selections per search seed — open source record</title><rect x="531" y="446" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="548" y="478" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Freeze selections per search seed</text>
+<text x="548" y="508" font-family="Arial, Helvetica, sans-serif" font-size="17.32" fill="#243d43" font-weight="400">Record each selected RuleIR hash and the strongest</text>
+<text x="548" y="532" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">eligible comparator before consulting holdout.</text>
+</a>
+<path d="M974 504h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/v25c-primary.csv" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/v25c-primary.csv" target="_blank"><title>Pair six holdout cells per arm — open source record</title><rect x="1014" y="446" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="1031" y="478" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Pair six holdout cells per arm</text>
+<text x="1031" y="508" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Blocks 4201/4202 × three profiles. Mean contrasts:</text>
+<text x="1031" y="532" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">−0.29938, +0.09251, −0.29938 Q by search seed.</text>
+</a>
+<text x="51" y="592" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#14585c" font-weight="400">The three search seeds reuse the same two neural holdout blocks. Holdout scores do not feed back to the editor.</text>
+<text x="50" y="638" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52686c" font-weight="400">Source records are linked from each box.  •  NeuroForge-RSI research record and prospective design</text></svg>

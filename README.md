@@ -4,6 +4,18 @@ An experimental codebase for symbolic optimizer discovery and for testing whethe
 
 **The archived experiments do not establish repeatable recursive improvement.** V2.4's adaptive and fixed editors tied in all three fresh-start replications. In V2.5C, the frozen Gen 2 editor beat the development-selected tuned Lion baseline on one of three proposal seeds, with an average difference of **−0.16875 Q** across seeds. The primary endpoint is recoverable from the partial checkpoint.
 
+## Research map and fly circuit
+
+![End-to-end NeuroForge research map](figures/diagrams/research-program.svg)
+
+Teal boxes show archived research. Dashed amber boxes show the proposed successor evaluation, which is in development. Follow the implementation in the [circuit-to-trial diagram](figures/diagrams/circuit-to-trial.svg), [editor lineage and holdout diagram](figures/diagrams/editor-to-holdout.svg), and [checkpoint-to-figure diagram](figures/diagrams/checkpoint-to-figure.svg).
+
+![DNge104 seed neurons inside the fly brain and ventral nerve cord](figures/diagrams/MaleCNS-anatomical-atlas.png)
+
+The anatomical figure shows the DNge104 pair used to select a 160-neuron neighborhood. The model uses its binary mask of 2,601 directed connections. [Wiring detail](figures/diagrams/MaleCNS-wiring-detail.png) · [Paired anatomy and wiring view](figures/diagrams/NeuroForge-MaleCNS-circuit.png) · [Three views of the broader CNS](figures/diagrams/MaleCNS-three-views.svg)
+
+MaleCNS data are credited to FlyEM at HHMI Janelia, the University of Cambridge, the MRC Laboratory of Molecular Biology and Google Research. The anatomical figures project atlas surfaces and skeletons; the three-view figure traces gallery images. [Dataset and CC BY attribution](https://male-cns.janelia.org/download/) · [Original gallery](https://male-cns.janelia.org/media/) · [Archived model wiring](data/NeuroForge_RSI_TrackA_Phase3C_GPU_Results.zip)
+
 ## How it works
 
 ```mermaid

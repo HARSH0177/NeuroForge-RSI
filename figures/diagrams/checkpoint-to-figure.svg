@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="664" viewBox="0 0 1500 664" role="img" aria-labelledby="title desc"><title id="title">How an archived GPU trial becomes a figure</title><desc id="desc">V2.5C records preserve the link between the development-selected rule and the reported holdout comparison.</desc><rect width="100%" height="100%" fill="#fffefa"/><text x="48" y="62" font-family="Georgia, serif" font-size="39" fill="#16343c" font-weight="500">How an archived GPU trial becomes a figure</text>
+<text x="50" y="100" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#243d43" font-weight="400">V2.5C records preserve the link between the development-selected rule and the reported holdout comparison.</text>
+<path d="M48 132H1452" stroke="#aabad0"/>
+<text x="50" y="172" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#14585c" font-weight="700">Resume and validate</text>
+<text x="1230" y="170" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#14585c" font-weight="700">Archived evidence</text>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/V2_5C_GPU_Results/v25c_engine.py" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/V2_5C_GPU_Results/v25c_engine.py" target="_blank"><title>Load the checkpoint — open source record</title><rect x="48" y="196" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="65" y="228" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Load the checkpoint</text>
+<text x="65" y="258" font-family="Arial, Helvetica, sans-serif" font-size="17.44" fill="#243d43" font-weight="400">Read the ZIP, expected protocol and source digests.</text>
+<text x="65" y="282" font-family="Arial, Helvetica, sans-serif" font-size="17.44" fill="#243d43" font-weight="400">Verify protocol equality and embedded code hashes.</text>
+</a>
+<path d="M491 254h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/V2_5C_GPU_Results/v25c_engine.py" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/V2_5C_GPU_Results/v25c_engine.py" target="_blank"><title>Validate each trial — open source record</title><rect x="531" y="196" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="548" y="228" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Validate each trial</text>
+<text x="548" y="258" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Check rule digest, trial key, horizon, curve and Q.</text>
+<text x="548" y="282" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Reject duplicate keys and incompatible records.</text>
+</a>
+<path d="M974 254h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/V2_5C_GPU_Results/v25c_engine.py" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/src/V2_5C_GPU_Results/v25c_engine.py" target="_blank"><title>Reuse or evaluate — open source record</title><rect x="1014" y="196" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="1031" y="228" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Reuse or evaluate</text>
+<text x="1031" y="258" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Reuse identical rule/profile/graph/block trials.</text>
+<text x="1031" y="282" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Save records and selections in an atomic ZIP.</text>
+</a>
+<text x="51" y="342" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#14585c" font-weight="400">Recovered checkpoint: 158 trials. Its primary data are sufficient for the comparison; outstanding control and topology cells stay unfilled.</text>
+<path d="M48 382H1452" stroke="#aabad0"/>
+<text x="50" y="422" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#14585c" font-weight="700">Reconstruct and verify</text>
+<text x="1230" y="420" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#14585c" font-weight="700">Archived evidence</text>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_5C_GPU_Results/searches.json" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/results/archive/V2_5C_GPU_Results/searches.json" target="_blank"><title>Join selected hashes — open source record</title><rect x="48" y="446" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="65" y="478" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Join selected hashes</text>
+<text x="65" y="508" font-family="Arial, Helvetica, sans-serif" font-size="17.32" fill="#243d43" font-weight="400">Read the Gen 2 rule and comparator for each search</text>
+<text x="65" y="532" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">seed from the saved development search ledger.</text>
+</a>
+<path d="M491 504h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/scripts/Verify-Results.ps1" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/scripts/Verify-Results.ps1" target="_blank"><title>Aggregate matched cells — open source record</title><rect x="531" y="446" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="548" y="478" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Aggregate matched cells</text>
+<text x="548" y="508" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Require complete, unique, full-horizon cells.</text>
+<text x="548" y="532" font-family="Arial, Helvetica, sans-serif" font-size="16.65" fill="#243d43" font-weight="400">Average Q within each arm and compute paired deltas.</text>
+</a>
+<path d="M974 504h30m-6 -5 6 5 -6 5" stroke="#14585c" stroke-width="2" fill="none"/>
+<a href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/scripts/build_evidence.py" xlink:href="https://github.com/HARSH0177/NeuroForge-RSI/blob/f8ac2771ac9782a0a53098beecc897609a4f0e54/scripts/build_evidence.py" target="_blank"><title>Regenerate CSV and SVG — open source record</title><rect x="1014" y="446" width="438" height="116" rx="9" fill="#eef5f2" stroke="#9abcb4" />
+<text x="1031" y="478" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#14585c" font-weight="700">Regenerate CSV and SVG</text>
+<text x="1031" y="508" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Export plot values with JSON source fields.</text>
+<text x="1031" y="532" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243d43" font-weight="400">Check regenerated output against committed files.</text>
+</a>
+<text x="51" y="592" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#14585c" font-weight="400">For V2.4, V2.5A/B and the CPU branch, the generator uses the corresponding archived aggregate, trial records or program-hash scores.</text>
+<text x="50" y="638" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52686c" font-weight="400">Source records are linked from each box.  •  NeuroForge-RSI research record and prospective design</text></svg>
