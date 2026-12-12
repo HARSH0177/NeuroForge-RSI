@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 298" role="img">
+<title>V2.4 · Successor comparison</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="system-ui, sans-serif" fill="#172d3e">
+<text x="20.00" y="32.00" font-size="22" text-anchor="start">V2.4 · Successor comparison</text>
+<text x="20.00" y="56.00" font-size="14" text-anchor="start">Q gain</text>
+<rect x="20" y="70" width="11" height="11" fill="#176984"/>
+<text x="36.00" y="80.00" font-size="12" text-anchor="start">ancestor delta</text>
+<rect x="214" y="70" width="11" height="11" fill="#9a4b21"/>
+<text x="230.00" y="80.00" font-size="12" text-anchor="start">trained evolver delta</text>
+<path d="M 182.00,94 V 256" stroke="#d8e2ea"/>
+<text x="182.00" y="277.00" font-size="11" text-anchor="middle">0</text>
+<path d="M 315.00,94 V 256" stroke="#d8e2ea"/>
+<text x="315.00" y="277.00" font-size="11" text-anchor="middle">0.00428</text>
+<path d="M 448.00,94 V 256" stroke="#d8e2ea"/>
+<text x="448.00" y="277.00" font-size="11" text-anchor="middle">0.00856</text>
+<path d="M 581.00,94 V 256" stroke="#d8e2ea"/>
+<text x="581.00" y="277.00" font-size="11" text-anchor="middle">0.0128</text>
+<path d="M 714.00,94 V 256" stroke="#d8e2ea"/>
+<text x="714.00" y="277.00" font-size="11" text-anchor="middle">0.0171</text>
+<path d="M 182.00,94 V 256" stroke="#708694"/>
+<text x="172.00" y="120.00" font-size="13" text-anchor="end">Replicate 0</text>
+<rect x="182.00" y="96" height="15" width="0.00" fill="#176984"/>
+<text x="187.00" y="108.00" font-size="11" text-anchor="start">0</text>
+<rect x="182.00" y="118" height="15" width="0.00" fill="#9a4b21"/>
+<text x="187.00" y="130.00" font-size="11" text-anchor="start">0</text>
+<text x="172.00" y="174.00" font-size="13" text-anchor="end">Replicate 1</text>
+<rect x="182.00" y="150" height="15" width="526.47" fill="#176984"/>
+<text x="713.47" y="162.00" font-size="11" text-anchor="start">0.016947</text>
+<rect x="182.00" y="172" height="15" width="532.00" fill="#9a4b21"/>
+<text x="719.00" y="184.00" font-size="11" text-anchor="start">0.017125</text>
+<text x="172.00" y="228.00" font-size="13" text-anchor="end">Replicate 2</text>
+<rect x="182.00" y="204" height="15" width="0.00" fill="#176984"/>
+<text x="187.00" y="216.00" font-size="11" text-anchor="start">0</text>
+<rect x="182.00" y="226" height="15" width="0.00" fill="#9a4b21"/>
+<text x="187.00" y="238.00" font-size="11" text-anchor="start">0</text>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+group,series,value,source_file,source_fields
+fixed,Transfer,0.28705925950613187,results/archive/V2_5B_GPU_Results/records.json,27/Q + 28/Q + 29/Q
+static adaptive,Transfer,0.2573172251740847,results/archive/V2_5B_GPU_Results/records.json,33/Q + 34/Q + 35/Q
+parent best,Transfer,0.28705925950613187,results/archive/V2_5B_GPU_Results/records.json,27/Q + 28/Q + 29/Q
+learning rate family,Transfer,0.28705925950613187,results/archive/V2_5B_GPU_Results/records.json,27/Q + 28/Q + 29/Q
+self only negative,Transfer,0.28705925950613187,results/archive/V2_5B_GPU_Results/records.json,27/Q + 28/Q + 29/Q
+inherited gen1,Transfer,0.28705925950613187,results/archive/V2_5B_GPU_Results/records.json,27/Q + 28/Q + 29/Q
+inherited gen2,Transfer,0.4877765322131437,results/archive/V2_5B_GPU_Results/records.json,36/Q + 37/Q + 38/Q
+Lion 0.024,Transfer,0.5407496421188925,results/archive/V2_5B_GPU_Results/summary.json,fresh_tuned_Lion024/mean_Q

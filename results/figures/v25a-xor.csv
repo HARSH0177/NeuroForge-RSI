@@ -1,0 +1,17 @@
+group,series,value,source_file,source_fields
+standard,zero,50.78125,results/archive/V2_5A_GPU_Results/records.json,32/curve/6/conflict_acc + 33/curve/6/conflict_acc
+standard,Lion 0.012,100.0,results/archive/V2_5A_GPU_Results/records.json,34/curve/6/conflict_acc + 35/curve/6/conflict_acc
+standard,Lion 0.024,100.0,results/archive/V2_5A_GPU_Results/records.json,36/curve/6/conflict_acc + 37/curve/6/conflict_acc
+standard,AdamW 0.012,100.0,results/archive/V2_5A_GPU_Results/records.json,38/curve/6/conflict_acc + 39/curve/6/conflict_acc
+sparse cues,zero,48.4375,results/archive/V2_5A_GPU_Results/records.json,40/curve/6/conflict_acc + 41/curve/6/conflict_acc
+sparse cues,Lion 0.012,100.0,results/archive/V2_5A_GPU_Results/records.json,42/curve/6/conflict_acc + 43/curve/6/conflict_acc
+sparse cues,Lion 0.024,100.0,results/archive/V2_5A_GPU_Results/records.json,44/curve/6/conflict_acc + 45/curve/6/conflict_acc
+sparse cues,AdamW 0.012,100.0,results/archive/V2_5A_GPU_Results/records.json,46/curve/6/conflict_acc + 47/curve/6/conflict_acc
+interference,zero,52.34375,results/archive/V2_5A_GPU_Results/records.json,48/curve/6/conflict_acc + 49/curve/6/conflict_acc
+interference,Lion 0.012,100.0,results/archive/V2_5A_GPU_Results/records.json,50/curve/6/conflict_acc + 51/curve/6/conflict_acc
+interference,Lion 0.024,100.0,results/archive/V2_5A_GPU_Results/records.json,52/curve/6/conflict_acc + 53/curve/6/conflict_acc
+interference,AdamW 0.012,100.0,results/archive/V2_5A_GPU_Results/records.json,54/curve/6/conflict_acc + 55/curve/6/conflict_acc
+sparse interference,zero,50.78125,results/archive/V2_5A_GPU_Results/records.json,56/curve/6/conflict_acc + 57/curve/6/conflict_acc
+sparse interference,Lion 0.012,100.0,results/archive/V2_5A_GPU_Results/records.json,58/curve/6/conflict_acc + 59/curve/6/conflict_acc
+sparse interference,Lion 0.024,100.0,results/archive/V2_5A_GPU_Results/records.json,60/curve/6/conflict_acc + 61/curve/6/conflict_acc
+sparse interference,AdamW 0.012,100.0,results/archive/V2_5A_GPU_Results/records.json,62/curve/6/conflict_acc + 63/curve/6/conflict_acc

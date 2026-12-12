@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 392" role="img">
+<title>V2.5B · Single-block transfer</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="system-ui, sans-serif" fill="#172d3e">
+<text x="20.00" y="32.00" font-size="22" text-anchor="start">V2.5B · Single-block transfer</text>
+<text x="20.00" y="56.00" font-size="14" text-anchor="start">Q</text>
+<path d="M 182.00,94 V 350" stroke="#d8e2ea"/>
+<text x="182.00" y="371.00" font-size="11" text-anchor="middle">0</text>
+<path d="M 315.00,94 V 350" stroke="#d8e2ea"/>
+<text x="315.00" y="371.00" font-size="11" text-anchor="middle">0.135</text>
+<path d="M 448.00,94 V 350" stroke="#d8e2ea"/>
+<text x="448.00" y="371.00" font-size="11" text-anchor="middle">0.27</text>
+<path d="M 581.00,94 V 350" stroke="#d8e2ea"/>
+<text x="581.00" y="371.00" font-size="11" text-anchor="middle">0.406</text>
+<path d="M 714.00,94 V 350" stroke="#d8e2ea"/>
+<text x="714.00" y="371.00" font-size="11" text-anchor="middle">0.541</text>
+<path d="M 182.00,94 V 350" stroke="#708694"/>
+<text x="172.00" y="109.00" font-size="13" text-anchor="end">fixed</text>
+<rect x="182.00" y="96" height="15" width="282.41" fill="#176984"/>
+<text x="469.41" y="108.00" font-size="11" text-anchor="start">0.28706</text>
+<text x="172.00" y="141.00" font-size="13" text-anchor="end">static adaptive</text>
+<rect x="182.00" y="128" height="15" width="253.15" fill="#176984"/>
+<text x="440.15" y="140.00" font-size="11" text-anchor="start">0.25732</text>
+<text x="172.00" y="173.00" font-size="13" text-anchor="end">parent best</text>
+<rect x="182.00" y="160" height="15" width="282.41" fill="#176984"/>
+<text x="469.41" y="172.00" font-size="11" text-anchor="start">0.28706</text>
+<text x="172.00" y="205.00" font-size="13" text-anchor="end">learning rate family</text>
+<rect x="182.00" y="192" height="15" width="282.41" fill="#176984"/>
+<text x="469.41" y="204.00" font-size="11" text-anchor="start">0.28706</text>
+<text x="172.00" y="237.00" font-size="13" text-anchor="end">self only negative</text>
+<rect x="182.00" y="224" height="15" width="282.41" fill="#176984"/>
+<text x="469.41" y="236.00" font-size="11" text-anchor="start">0.28706</text>
+<text x="172.00" y="269.00" font-size="13" text-anchor="end">inherited gen1</text>
+<rect x="182.00" y="256" height="15" width="282.41" fill="#176984"/>
+<text x="469.41" y="268.00" font-size="11" text-anchor="start">0.28706</text>
+<text x="172.00" y="301.00" font-size="13" text-anchor="end">inherited gen2</text>
+<rect x="182.00" y="288" height="15" width="479.88" fill="#176984"/>
+<text x="666.88" y="300.00" font-size="11" text-anchor="start">0.48778</text>
+<text x="172.00" y="333.00" font-size="13" text-anchor="end">Lion 0.024</text>
+<rect x="182.00" y="320" height="15" width="532.00" fill="#176984"/>
+<text x="719.00" y="332.00" font-size="11" text-anchor="start">0.54075</text>
+</g>
+</svg>

@@ -1,0 +1,13 @@
+group,series,value,source_file,source_fields
+Replicate 0,fixed,0.007288922242200846,results/archive/V2_4_GPU_Results/aggregate.json,primary_table/0/fixed
+Replicate 0,static adaptive,0.00657321028240232,results/archive/V2_4_GPU_Results/aggregate.json,primary_table/0/static_adaptive
+Replicate 0,adaptive,0.007288922242200846,results/archive/V2_4_GPU_Results/aggregate.json,primary_table/0/adaptive
+Replicate 0,random,0.007288922242200846,results/archive/V2_4_GPU_Results/aggregate.json,primary_table/0/random
+Replicate 1,fixed,0.28966170387101103,results/archive/V2_4_GPU_Results/aggregate.json,primary_table/1/fixed
+Replicate 1,static adaptive,0.2871945244564051,results/archive/V2_4_GPU_Results/aggregate.json,primary_table/1/static_adaptive
+Replicate 1,adaptive,0.28966170387101103,results/archive/V2_4_GPU_Results/aggregate.json,primary_table/1/adaptive
+Replicate 1,random,0.28966170387101103,results/archive/V2_4_GPU_Results/aggregate.json,primary_table/1/random
+Replicate 2,fixed,0.017120438496102175,results/archive/V2_4_GPU_Results/aggregate.json,primary_table/2/fixed
+Replicate 2,static adaptive,0.013534298993986282,results/archive/V2_4_GPU_Results/aggregate.json,primary_table/2/static_adaptive
+Replicate 2,adaptive,0.017120438496102175,results/archive/V2_4_GPU_Results/aggregate.json,primary_table/2/adaptive
+Replicate 2,random,0.017120438496102175,results/archive/V2_4_GPU_Results/aggregate.json,primary_table/2/random

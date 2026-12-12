@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 264" role="img">
+<title>CPU · Program synthesis on fresh seeds</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="system-ui, sans-serif" fill="#172d3e">
+<text x="20.00" y="32.00" font-size="22" text-anchor="start">CPU · Program synthesis on fresh seeds</text>
+<text x="20.00" y="56.00" font-size="14" text-anchor="start">Q</text>
+<path d="M 182.00,94 V 222" stroke="#d8e2ea"/>
+<text x="182.00" y="243.00" font-size="11" text-anchor="middle">0</text>
+<path d="M 315.00,94 V 222" stroke="#d8e2ea"/>
+<text x="315.00" y="243.00" font-size="11" text-anchor="middle">0.168</text>
+<path d="M 448.00,94 V 222" stroke="#d8e2ea"/>
+<text x="448.00" y="243.00" font-size="11" text-anchor="middle">0.336</text>
+<path d="M 581.00,94 V 222" stroke="#d8e2ea"/>
+<text x="581.00" y="243.00" font-size="11" text-anchor="middle">0.505</text>
+<path d="M 714.00,94 V 222" stroke="#d8e2ea"/>
+<text x="714.00" y="243.00" font-size="11" text-anchor="middle">0.673</text>
+<path d="M 182.00,94 V 222" stroke="#708694"/>
+<text x="172.00" y="109.00" font-size="13" text-anchor="end">sgd</text>
+<rect x="182.00" y="96" height="15" width="432.14" fill="#176984"/>
+<text x="619.14" y="108.00" font-size="11" text-anchor="start">0.54644</text>
+<text x="172.00" y="141.00" font-size="13" text-anchor="end">rmsprop99</text>
+<rect x="182.00" y="128" height="15" width="532.00" fill="#176984"/>
+<text x="719.00" y="140.00" font-size="11" text-anchor="start">0.67272</text>
+<text x="172.00" y="173.00" font-size="13" text-anchor="end">lion</text>
+<rect x="182.00" y="160" height="15" width="476.34" fill="#176984"/>
+<text x="663.34" y="172.00" font-size="11" text-anchor="start">0.60234</text>
+<text x="172.00" y="205.00" font-size="13" text-anchor="end">synth_002</text>
+<rect x="182.00" y="192" height="15" width="465.39" fill="#176984"/>
+<text x="652.39" y="204.00" font-size="11" text-anchor="start">0.5885</text>
+</g>
+</svg>

@@ -1,5 +1,16 @@
 # Reproduction guide
 
+## Regenerate the figures and data
+
+From the repository root with Python 3.10 or later, run the standard-library generator. It reads the committed ledgers and writes SVGs and their plot-ready CSVs, including source paths and fields.
+
+```sh
+python scripts/build_evidence.py
+python scripts/build_evidence.py --check
+```
+
+The check compares every generated output without modifying files. Use the [evidence table](results.md#figure-provenance) to identify the inputs, selection rules and averaging units.
+
 ## Verify the archived results
 
 Run the following from the repository root with PowerShell 7.
@@ -14,10 +25,11 @@ The script checks staged SHA-256 digests, counts V2.4 trials, checks all three V
 
 Open [the self-contained notebook](../notebooks/NeuroForge_ProgramSynthesis_CPU.ipynb) in Colab with a CPU runtime and run all cells. The notebook writes its Python modules, runs the bundled unit tests and saves new results. Run from a fresh notebook workspace so its output stays separate from the archived result JSON.
 
-For a shell run, use Python 3.10 or newer with NumPy installed in your active environment. These commands use the original notebook settings.
+For a shell run, activate a Python 3.12 virtual environment and install the pinned NumPy version. These commands use the original notebook settings.
 
 ```sh
 cd src/cpu
+python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 python -m neuroforge_ps.demo --out prototype_results_rerun.json --candidates 24 --steps 80
 ```
@@ -31,6 +43,16 @@ Compare the new output with [the archived CPU results](../results/prototype_resu
 3. Save each new checkpoint separately. Use the latest compatible checkpoint if the runtime interrupts. The [recorded protocol](../results/archive/V2_5C_GPU_Results/protocol.json) fixes the task profiles, development and holdout blocks, GPU trial horizon and source hashes.
 
 The recovered checkpoint ends at the session limit after the primary comparison became computable. A continuation may add the remaining secondary and topology trials. A historical V2.4 notebook and its completed ledgers are also included.
+
+## Earlier GPU notebooks
+
+Use separate Colab T4 runtimes and output locations for each experiment. Start with the supplied Phase 3C graph ZIP and the notebook's default experiment configuration. Save the exact runtime versions, emitted protocol, preflight records and full outputs. The notebooks use their original Colab environment assumptions. The protocol and archive audit are the local reproducibility path when a matching GPU runtime is unavailable.
+
+| Experiment | Entry point | Archived reference |
+| --- | --- | --- |
+| V2.4 | [Corrected resume notebook](../notebooks/NeuroForge_RSI_V2_4_Resume_Fixed_v2_GPU.ipynb) | [Complete three-replication aggregate and per-replication protocols](../results/archive/V2_4_GPU_Results/) |
+| V2.5A | [Benchmark sensitivity](../notebooks/NeuroForge_RSI_V2_5A_Benchmark_Sensitivity_GPU.ipynb) | [Calibration protocol and raw trial curves](../results/archive/V2_5A_GPU_Results/) |
+| V2.5B | [Editor capability](../notebooks/NeuroForge_RSI_V2_5B_Editor_Capability_GPU.ipynb) | [Protocol, lineage fixture and transfer records](../results/archive/V2_5B_GPU_Results/) |
 
 ## Data and release scope
 

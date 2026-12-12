@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 528" role="img">
+<title>V2.5A · XOR sensitivity</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="system-ui, sans-serif" fill="#172d3e">
+<text x="20.00" y="32.00" font-size="22" text-anchor="start">V2.5A · XOR sensitivity</text>
+<text x="20.00" y="56.00" font-size="14" text-anchor="start">Final conflict accuracy (%)</text>
+<rect x="20" y="70" width="11" height="11" fill="#176984"/>
+<text x="36.00" y="80.00" font-size="12" text-anchor="start">zero</text>
+<rect x="214" y="70" width="11" height="11" fill="#9a4b21"/>
+<text x="230.00" y="80.00" font-size="12" text-anchor="start">Lion 0.012</text>
+<rect x="408" y="70" width="11" height="11" fill="#60479b"/>
+<text x="424.00" y="80.00" font-size="12" text-anchor="start">Lion 0.024</text>
+<rect x="602" y="70" width="11" height="11" fill="#287153"/>
+<text x="618.00" y="80.00" font-size="12" text-anchor="start">AdamW 0.012</text>
+<path d="M 182.00,94 V 486" stroke="#d8e2ea"/>
+<text x="182.00" y="507.00" font-size="11" text-anchor="middle">0</text>
+<path d="M 315.00,94 V 486" stroke="#d8e2ea"/>
+<text x="315.00" y="507.00" font-size="11" text-anchor="middle">25</text>
+<path d="M 448.00,94 V 486" stroke="#d8e2ea"/>
+<text x="448.00" y="507.00" font-size="11" text-anchor="middle">50</text>
+<path d="M 581.00,94 V 486" stroke="#d8e2ea"/>
+<text x="581.00" y="507.00" font-size="11" text-anchor="middle">75</text>
+<path d="M 714.00,94 V 486" stroke="#d8e2ea"/>
+<text x="714.00" y="507.00" font-size="11" text-anchor="middle">100</text>
+<path d="M 182.00,94 V 486" stroke="#708694"/>
+<text x="172.00" y="142.00" font-size="13" text-anchor="end">standard</text>
+<rect x="182.00" y="96" height="15" width="270.16" fill="#176984"/>
+<text x="457.16" y="108.00" font-size="11" text-anchor="start">50.781</text>
+<rect x="182.00" y="118" height="15" width="532.00" fill="#9a4b21"/>
+<text x="719.00" y="130.00" font-size="11" text-anchor="start">100</text>
+<rect x="182.00" y="140" height="15" width="532.00" fill="#60479b"/>
+<text x="719.00" y="152.00" font-size="11" text-anchor="start">100</text>
+<rect x="182.00" y="162" height="15" width="532.00" fill="#287153"/>
+<text x="719.00" y="174.00" font-size="11" text-anchor="start">100</text>
+<text x="172.00" y="240.00" font-size="13" text-anchor="end">sparse cues</text>
+<rect x="182.00" y="194" height="15" width="257.69" fill="#176984"/>
+<text x="444.69" y="206.00" font-size="11" text-anchor="start">48.438</text>
+<rect x="182.00" y="216" height="15" width="532.00" fill="#9a4b21"/>
+<text x="719.00" y="228.00" font-size="11" text-anchor="start">100</text>
+<rect x="182.00" y="238" height="15" width="532.00" fill="#60479b"/>
+<text x="719.00" y="250.00" font-size="11" text-anchor="start">100</text>
+<rect x="182.00" y="260" height="15" width="532.00" fill="#287153"/>
+<text x="719.00" y="272.00" font-size="11" text-anchor="start">100</text>
+<text x="172.00" y="338.00" font-size="13" text-anchor="end">interference</text>
+<rect x="182.00" y="292" height="15" width="278.47" fill="#176984"/>
+<text x="465.47" y="304.00" font-size="11" text-anchor="start">52.344</text>
+<rect x="182.00" y="314" height="15" width="532.00" fill="#9a4b21"/>
+<text x="719.00" y="326.00" font-size="11" text-anchor="start">100</text>
+<rect x="182.00" y="336" height="15" width="532.00" fill="#60479b"/>
+<text x="719.00" y="348.00" font-size="11" text-anchor="start">100</text>
+<rect x="182.00" y="358" height="15" width="532.00" fill="#287153"/>
+<text x="719.00" y="370.00" font-size="11" text-anchor="start">100</text>
+<text x="172.00" y="436.00" font-size="13" text-anchor="end">sparse interference</text>
+<rect x="182.00" y="390" height="15" width="270.16" fill="#176984"/>
+<text x="457.16" y="402.00" font-size="11" text-anchor="start">50.781</text>
+<rect x="182.00" y="412" height="15" width="532.00" fill="#9a4b21"/>
+<text x="719.00" y="424.00" font-size="11" text-anchor="start">100</text>
+<rect x="182.00" y="434" height="15" width="532.00" fill="#60479b"/>
+<text x="719.00" y="446.00" font-size="11" text-anchor="start">100</text>
+<rect x="182.00" y="456" height="15" width="532.00" fill="#287153"/>
+<text x="719.00" y="468.00" font-size="11" text-anchor="start">100</text>
+</g>
+</svg>

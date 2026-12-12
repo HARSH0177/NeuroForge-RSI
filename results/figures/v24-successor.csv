@@ -1,0 +1,7 @@
+group,series,value,source_file,source_fields
+Replicate 0,ancestor delta,0.0,results/archive/V2_4_GPU_Results/aggregate.json,successor_table/0/ancestor_delta
+Replicate 0,trained evolver delta,0.0,results/archive/V2_4_GPU_Results/aggregate.json,successor_table/0/trained_evolver_delta
+Replicate 1,ancestor delta,0.016946818128357466,results/archive/V2_4_GPU_Results/aggregate.json,successor_table/1/ancestor_delta
+Replicate 1,trained evolver delta,0.01712476461144319,results/archive/V2_4_GPU_Results/aggregate.json,successor_table/1/trained_evolver_delta
+Replicate 2,ancestor delta,0.0,results/archive/V2_4_GPU_Results/aggregate.json,successor_table/2/ancestor_delta
+Replicate 2,trained evolver delta,0.0,results/archive/V2_4_GPU_Results/aggregate.json,successor_table/2/trained_evolver_delta

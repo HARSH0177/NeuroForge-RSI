@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 430" role="img">
+<title>V2.4 · Primary comparison</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="system-ui, sans-serif" fill="#172d3e">
+<text x="20.00" y="32.00" font-size="22" text-anchor="start">V2.4 · Primary comparison</text>
+<text x="20.00" y="56.00" font-size="14" text-anchor="start">Q gain</text>
+<rect x="20" y="70" width="11" height="11" fill="#176984"/>
+<text x="36.00" y="80.00" font-size="12" text-anchor="start">fixed</text>
+<rect x="214" y="70" width="11" height="11" fill="#9a4b21"/>
+<text x="230.00" y="80.00" font-size="12" text-anchor="start">static adaptive</text>
+<rect x="408" y="70" width="11" height="11" fill="#60479b"/>
+<text x="424.00" y="80.00" font-size="12" text-anchor="start">adaptive</text>
+<rect x="602" y="70" width="11" height="11" fill="#287153"/>
+<text x="618.00" y="80.00" font-size="12" text-anchor="start">random</text>
+<path d="M 182.00,94 V 388" stroke="#d8e2ea"/>
+<text x="182.00" y="409.00" font-size="11" text-anchor="middle">0</text>
+<path d="M 315.00,94 V 388" stroke="#d8e2ea"/>
+<text x="315.00" y="409.00" font-size="11" text-anchor="middle">0.0724</text>
+<path d="M 448.00,94 V 388" stroke="#d8e2ea"/>
+<text x="448.00" y="409.00" font-size="11" text-anchor="middle">0.145</text>
+<path d="M 581.00,94 V 388" stroke="#d8e2ea"/>
+<text x="581.00" y="409.00" font-size="11" text-anchor="middle">0.217</text>
+<path d="M 714.00,94 V 388" stroke="#d8e2ea"/>
+<text x="714.00" y="409.00" font-size="11" text-anchor="middle">0.29</text>
+<path d="M 182.00,94 V 388" stroke="#708694"/>
+<text x="172.00" y="142.00" font-size="13" text-anchor="end">Replicate 0</text>
+<rect x="182.00" y="96" height="15" width="13.39" fill="#176984"/>
+<text x="200.39" y="108.00" font-size="11" text-anchor="start">0.0072889</text>
+<rect x="182.00" y="118" height="15" width="12.07" fill="#9a4b21"/>
+<text x="199.07" y="130.00" font-size="11" text-anchor="start">0.0065732</text>
+<rect x="182.00" y="140" height="15" width="13.39" fill="#60479b"/>
+<text x="200.39" y="152.00" font-size="11" text-anchor="start">0.0072889</text>
+<rect x="182.00" y="162" height="15" width="13.39" fill="#287153"/>
+<text x="200.39" y="174.00" font-size="11" text-anchor="start">0.0072889</text>
+<text x="172.00" y="240.00" font-size="13" text-anchor="end">Replicate 1</text>
+<rect x="182.00" y="194" height="15" width="532.00" fill="#176984"/>
+<text x="719.00" y="206.00" font-size="11" text-anchor="start">0.28966</text>
+<rect x="182.00" y="216" height="15" width="527.47" fill="#9a4b21"/>
+<text x="714.47" y="228.00" font-size="11" text-anchor="start">0.28719</text>
+<rect x="182.00" y="238" height="15" width="532.00" fill="#60479b"/>
+<text x="719.00" y="250.00" font-size="11" text-anchor="start">0.28966</text>
+<rect x="182.00" y="260" height="15" width="532.00" fill="#287153"/>
+<text x="719.00" y="272.00" font-size="11" text-anchor="start">0.28966</text>
+<text x="172.00" y="338.00" font-size="13" text-anchor="end">Replicate 2</text>
+<rect x="182.00" y="292" height="15" width="31.44" fill="#176984"/>
+<text x="218.44" y="304.00" font-size="11" text-anchor="start">0.01712</text>
+<rect x="182.00" y="314" height="15" width="24.86" fill="#9a4b21"/>
+<text x="211.86" y="326.00" font-size="11" text-anchor="start">0.013534</text>
+<rect x="182.00" y="336" height="15" width="31.44" fill="#60479b"/>
+<text x="218.44" y="348.00" font-size="11" text-anchor="start">0.01712</text>
+<rect x="182.00" y="358" height="15" width="31.44" fill="#287153"/>
+<text x="218.44" y="370.00" font-size="11" text-anchor="start">0.01712</text>
+</g>
+</svg>

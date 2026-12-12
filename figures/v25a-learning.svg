@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 360" role="img">
+<title>V2.5A · Combined-stress recall</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="system-ui, sans-serif" fill="#172d3e" font-size="13">
+<text x="20" y="32" font-size="22">V2.5A · Combined-stress recall</text>
+<text x="20" y="56">Conflict accuracy (%)</text>
+<path d="M 70,274.0 H 754" stroke="#d8e2ea"/>
+<text x="60" y="278.0" text-anchor="end">0</text>
+<path d="M 70,229.0 H 754" stroke="#d8e2ea"/>
+<text x="60" y="233.0" text-anchor="end">25</text>
+<path d="M 70,184.0 H 754" stroke="#d8e2ea"/>
+<text x="60" y="188.0" text-anchor="end">50</text>
+<path d="M 70,139.0 H 754" stroke="#d8e2ea"/>
+<text x="60" y="143.0" text-anchor="end">75</text>
+<path d="M 70,94.0 H 754" stroke="#d8e2ea"/>
+<text x="60" y="98.0" text-anchor="end">100</text>
+<text x="70.0" y="296" text-anchor="middle">0</text>
+<text x="184.0" y="296" text-anchor="middle">100</text>
+<text x="298.0" y="296" text-anchor="middle">200</text>
+<text x="411.99999999999994" y="296" text-anchor="middle">300</text>
+<text x="526.0" y="296" text-anchor="middle">400</text>
+<text x="640.0" y="296" text-anchor="middle">500</text>
+<text x="753.9999999999999" y="296" text-anchor="middle">600</text>
+<text x="412" y="320" text-anchor="middle">Training updates</text>
+<polyline points="70.00,182.59 184.00,182.59 298.00,182.59 412.00,182.59 526.00,182.59 640.00,182.59 754.00,182.59" fill="none" stroke="#176984" stroke-width="3"/>
+<circle cx="70.00" cy="182.59" r="3.4" fill="#176984"/>
+<circle cx="184.00" cy="182.59" r="3.4" fill="#176984"/>
+<circle cx="298.00" cy="182.59" r="3.4" fill="#176984"/>
+<circle cx="412.00" cy="182.59" r="3.4" fill="#176984"/>
+<circle cx="526.00" cy="182.59" r="3.4" fill="#176984"/>
+<circle cx="640.00" cy="182.59" r="3.4" fill="#176984"/>
+<circle cx="754.00" cy="182.59" r="3.4" fill="#176984"/>
+<text x="75" y="344" fill="#176984">zero</text>
+<polyline points="70.00,182.59 184.00,191.03 298.00,188.22 412.00,181.19 526.00,186.81 640.00,181.19 754.00,179.78" fill="none" stroke="#9a4b21" stroke-width="3"/>
+<circle cx="70.00" cy="182.59" r="3.4" fill="#9a4b21"/>
+<circle cx="184.00" cy="191.03" r="3.4" fill="#9a4b21"/>
+<circle cx="298.00" cy="188.22" r="3.4" fill="#9a4b21"/>
+<circle cx="412.00" cy="181.19" r="3.4" fill="#9a4b21"/>
+<circle cx="526.00" cy="186.81" r="3.4" fill="#9a4b21"/>
+<circle cx="640.00" cy="181.19" r="3.4" fill="#9a4b21"/>
+<circle cx="754.00" cy="179.78" r="3.4" fill="#9a4b21"/>
+<text x="255" y="344" fill="#9a4b21">Lion 0.012</text>
+<polyline points="70.00,182.59 184.00,191.03 298.00,185.41 412.00,169.94 526.00,155.88 640.00,144.62 754.00,116.50" fill="none" stroke="#60479b" stroke-width="3"/>
+<circle cx="70.00" cy="182.59" r="3.4" fill="#60479b"/>
+<circle cx="184.00" cy="191.03" r="3.4" fill="#60479b"/>
+<circle cx="298.00" cy="185.41" r="3.4" fill="#60479b"/>
+<circle cx="412.00" cy="169.94" r="3.4" fill="#60479b"/>
+<circle cx="526.00" cy="155.88" r="3.4" fill="#60479b"/>
+<circle cx="640.00" cy="144.62" r="3.4" fill="#60479b"/>
+<circle cx="754.00" cy="116.50" r="3.4" fill="#60479b"/>
+<text x="435" y="344" fill="#60479b">Lion 0.024</text>
+<polyline points="70.00,182.59 184.00,184.00 298.00,189.62 412.00,181.19 526.00,185.41 640.00,186.81 754.00,186.81" fill="none" stroke="#287153" stroke-width="3"/>
+<circle cx="70.00" cy="182.59" r="3.4" fill="#287153"/>
+<circle cx="184.00" cy="184.00" r="3.4" fill="#287153"/>
+<circle cx="298.00" cy="189.62" r="3.4" fill="#287153"/>
+<circle cx="412.00" cy="181.19" r="3.4" fill="#287153"/>
+<circle cx="526.00" cy="185.41" r="3.4" fill="#287153"/>
+<circle cx="640.00" cy="186.81" r="3.4" fill="#287153"/>
+<circle cx="754.00" cy="186.81" r="3.4" fill="#287153"/>
+<text x="615" y="344" fill="#287153">AdamW 0.012</text>
+</g>
+</svg>

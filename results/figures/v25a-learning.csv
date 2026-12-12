@@ -1,0 +1,29 @@
+group,series,value,source_file,source_fields
+0,zero,50.78125,results/archive/V2_5A_GPU_Results/records.json,24/curve/0/conflict_acc + 25/curve/0/conflict_acc
+0,Lion 0.012,50.78125,results/archive/V2_5A_GPU_Results/records.json,26/curve/0/conflict_acc + 27/curve/0/conflict_acc
+0,Lion 0.024,50.78125,results/archive/V2_5A_GPU_Results/records.json,28/curve/0/conflict_acc + 29/curve/0/conflict_acc
+0,AdamW 0.012,50.78125,results/archive/V2_5A_GPU_Results/records.json,30/curve/0/conflict_acc + 31/curve/0/conflict_acc
+100,zero,50.78125,results/archive/V2_5A_GPU_Results/records.json,24/curve/1/conflict_acc + 25/curve/1/conflict_acc
+100,Lion 0.012,46.09375,results/archive/V2_5A_GPU_Results/records.json,26/curve/1/conflict_acc + 27/curve/1/conflict_acc
+100,Lion 0.024,46.09375,results/archive/V2_5A_GPU_Results/records.json,28/curve/1/conflict_acc + 29/curve/1/conflict_acc
+100,AdamW 0.012,50.0,results/archive/V2_5A_GPU_Results/records.json,30/curve/1/conflict_acc + 31/curve/1/conflict_acc
+200,zero,50.78125,results/archive/V2_5A_GPU_Results/records.json,24/curve/2/conflict_acc + 25/curve/2/conflict_acc
+200,Lion 0.012,47.65625,results/archive/V2_5A_GPU_Results/records.json,26/curve/2/conflict_acc + 27/curve/2/conflict_acc
+200,Lion 0.024,49.21875,results/archive/V2_5A_GPU_Results/records.json,28/curve/2/conflict_acc + 29/curve/2/conflict_acc
+200,AdamW 0.012,46.875,results/archive/V2_5A_GPU_Results/records.json,30/curve/2/conflict_acc + 31/curve/2/conflict_acc
+300,zero,50.78125,results/archive/V2_5A_GPU_Results/records.json,24/curve/3/conflict_acc + 25/curve/3/conflict_acc
+300,Lion 0.012,51.5625,results/archive/V2_5A_GPU_Results/records.json,26/curve/3/conflict_acc + 27/curve/3/conflict_acc
+300,Lion 0.024,57.8125,results/archive/V2_5A_GPU_Results/records.json,28/curve/3/conflict_acc + 29/curve/3/conflict_acc
+300,AdamW 0.012,51.5625,results/archive/V2_5A_GPU_Results/records.json,30/curve/3/conflict_acc + 31/curve/3/conflict_acc
+400,zero,50.78125,results/archive/V2_5A_GPU_Results/records.json,24/curve/4/conflict_acc + 25/curve/4/conflict_acc
+400,Lion 0.012,48.4375,results/archive/V2_5A_GPU_Results/records.json,26/curve/4/conflict_acc + 27/curve/4/conflict_acc
+400,Lion 0.024,65.625,results/archive/V2_5A_GPU_Results/records.json,28/curve/4/conflict_acc + 29/curve/4/conflict_acc
+400,AdamW 0.012,49.21875,results/archive/V2_5A_GPU_Results/records.json,30/curve/4/conflict_acc + 31/curve/4/conflict_acc
+500,zero,50.78125,results/archive/V2_5A_GPU_Results/records.json,24/curve/5/conflict_acc + 25/curve/5/conflict_acc
+500,Lion 0.012,51.5625,results/archive/V2_5A_GPU_Results/records.json,26/curve/5/conflict_acc + 27/curve/5/conflict_acc
+500,Lion 0.024,71.875,results/archive/V2_5A_GPU_Results/records.json,28/curve/5/conflict_acc + 29/curve/5/conflict_acc
+500,AdamW 0.012,48.4375,results/archive/V2_5A_GPU_Results/records.json,30/curve/5/conflict_acc + 31/curve/5/conflict_acc
+600,zero,50.78125,results/archive/V2_5A_GPU_Results/records.json,24/curve/6/conflict_acc + 25/curve/6/conflict_acc
+600,Lion 0.012,52.34375,results/archive/V2_5A_GPU_Results/records.json,26/curve/6/conflict_acc + 27/curve/6/conflict_acc
+600,Lion 0.024,87.5,results/archive/V2_5A_GPU_Results/records.json,28/curve/6/conflict_acc + 29/curve/6/conflict_acc
+600,AdamW 0.012,48.4375,results/archive/V2_5A_GPU_Results/records.json,30/curve/6/conflict_acc + 31/curve/6/conflict_acc

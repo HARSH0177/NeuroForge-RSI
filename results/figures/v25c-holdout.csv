@@ -1,0 +1,7 @@
+group,series,value,source_file,source_fields
+83017,Frozen Gen 2,0.2007294376570798,results/archive/V2_5C_GPU_Results/records.json,132/Q + 133/Q + 134/Q + 135/Q + 136/Q + 137/Q
+83017,Dev-selected control,0.5001136903550898,results/archive/V2_5C_GPU_Results/records.json,150/Q + 151/Q + 152/Q + 153/Q + 154/Q + 155/Q
+93113,Frozen Gen 2,0.5926243462333128,results/archive/V2_5C_GPU_Results/records.json,144/Q + 145/Q + 146/Q + 147/Q + 148/Q + 149/Q
+93113,Dev-selected control,0.5001136903550898,results/archive/V2_5C_GPU_Results/records.json,150/Q + 151/Q + 152/Q + 153/Q + 154/Q + 155/Q
+103213,Frozen Gen 2,0.2007294376570798,results/archive/V2_5C_GPU_Results/records.json,132/Q + 133/Q + 134/Q + 135/Q + 136/Q + 137/Q
+103213,Dev-selected control,0.5001136903550898,results/archive/V2_5C_GPU_Results/records.json,150/Q + 151/Q + 152/Q + 153/Q + 154/Q + 155/Q
