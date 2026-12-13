@@ -6,7 +6,7 @@ An experimental codebase for symbolic optimizer discovery and for testing whethe
 
 ## Research map and fly circuit
 
-![End-to-end NeuroForge research map](figures/diagrams/research-program.svg)
+![End-to-end NeuroForge research map](https://raw.githubusercontent.com/HARSH0177/NeuroForge-RSI/c5db9112a3f788af825759a7fa8fb1b661809eed/figures/diagrams/research-program.svg)
 
 The map follows the DNge104 neighborhood into a masked neural trial, through rule selection and into the frozen-editor comparison. The CPU branch has its own tasks and score. The amber section shows the proposed matched-budget successor assay and a topology control that would test how much the original wiring contributes. [Open the full-size research map](figures/diagrams/research-program.svg) · [Circuit to trial](figures/diagrams/circuit-to-trial.svg) · [Editor lineage and holdout](figures/diagrams/editor-to-holdout.svg) · [Checkpoint to figure](figures/diagrams/checkpoint-to-figure.svg)
 
