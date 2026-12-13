@@ -6,9 +6,9 @@ An experimental codebase for symbolic optimizer discovery and for testing whethe
 
 ## Research map and fly circuit
 
-![NeuroForge-RSI completed experiments and open research question](https://raw.githubusercontent.com/HARSH0177/NeuroForge-RSI/4e0983be86a28b9e51f9384c0196a8fe15c02f71/figures/diagrams/research-program.svg)
+![End-to-end NeuroForge research map](https://raw.githubusercontent.com/HARSH0177/NeuroForge-RSI/c5db9112a3f788af825759a7fa8fb1b661809eed/figures/diagrams/research-program.svg)
 
-The GPU experiments tested optimizer rules on a recurrent network constrained by fly wiring. A separate CPU experiment generated optimizer programs and evaluated them on fresh numerical tasks. The main research question remains open: can an improver build a better improver? [Full-size research map](figures/diagrams/research-program.svg) · [Circuit to trial](figures/diagrams/circuit-to-trial.svg) · [Editor lineage and holdout](figures/diagrams/editor-to-holdout.svg) · [Checkpoint to figure](figures/diagrams/checkpoint-to-figure.svg)
+The map follows the DNge104 neighborhood into a masked neural trial, through rule selection and into the frozen-editor comparison. The CPU branch has its own tasks and score. The amber section shows the proposed matched-budget successor assay and a topology control that would test how much the original wiring contributes. [Open the full-size research map](figures/diagrams/research-program.svg) · [Circuit to trial](figures/diagrams/circuit-to-trial.svg) · [Editor lineage and holdout](figures/diagrams/editor-to-holdout.svg) · [Checkpoint to figure](figures/diagrams/checkpoint-to-figure.svg)
 
 ![MaleCNS atlas with bilateral DNge104 skeletons, selected-neuron wiring matrix and synaptic contacts by class](figures/diagrams/MaleCNS-circuit-atlas.svg)
 
@@ -27,7 +27,7 @@ flowchart LR
   A -->|"freeze selected rule and comparator"| H["Independent holdout blocks"]
 ```
 
-The architecture notes describe the implemented code interfaces, scoring and trial data flow. [Implemented architecture](docs/architecture.md)
+Read the [implemented architecture](docs/architecture.md) for the code interfaces, scoring and trial data flow, and the [proposed evaluation](docs/proposal.md) for a future, cost-matched successor assay.
 
 ## Experimental record
 
