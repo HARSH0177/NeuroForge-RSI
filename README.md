@@ -8,11 +8,11 @@ An experimental codebase for symbolic optimizer discovery and for testing whethe
 
 ![End-to-end NeuroForge research map](figures/diagrams/research-program.svg)
 
-Teal boxes show archived research. Dashed amber boxes show the proposed successor evaluation, which is in development. Follow the implementation in the [circuit-to-trial diagram](figures/diagrams/circuit-to-trial.svg), [editor lineage and holdout diagram](figures/diagrams/editor-to-holdout.svg), and [checkpoint-to-figure diagram](figures/diagrams/checkpoint-to-figure.svg).
+The map follows the DNge104 neighborhood into a masked neural trial, through rule selection and into the frozen-editor comparison. The CPU branch has its own tasks and score. The amber section shows the proposed matched-budget successor assay and a topology control that would test how much the original wiring contributes. [Open the full-size research map](figures/diagrams/research-program.svg) · [Circuit to trial](figures/diagrams/circuit-to-trial.svg) · [Editor lineage and holdout](figures/diagrams/editor-to-holdout.svg) · [Checkpoint to figure](figures/diagrams/checkpoint-to-figure.svg)
 
-![DNge104 seed neurons inside the fly brain and ventral nerve cord](figures/diagrams/MaleCNS-anatomical-atlas.png)
+![MaleCNS atlas with bilateral DNge104 skeletons, selected-neuron wiring matrix and synaptic contacts by class](figures/diagrams/MaleCNS-circuit-atlas.svg)
 
-The anatomical figure shows the DNge104 pair used to select a 160-neuron neighborhood. The model uses its binary mask of 2,601 directed connections. [Wiring detail](figures/diagrams/MaleCNS-wiring-detail.png) · [Paired anatomy and wiring view](figures/diagrams/NeuroForge-MaleCNS-circuit.png) · [Three views of the broader CNS](figures/diagrams/MaleCNS-three-views.svg)
+Both DNge104 skeletons are projected in the atlas EM coordinate frame. The matrix marks connections between the 160 selected neurons. The ribbons count 31,744 contacts grouped by the sending and receiving neuron classes. Model training uses the binary mask. The visual, auditory and olfactory examples describe published fly circuits. [Open the full-size circuit atlas](figures/diagrams/MaleCNS-circuit-atlas.svg) · [Cell paper](https://www.sciencedirect.com/science/article/pii/S0092867426009426) · [Wiring detail](figures/diagrams/MaleCNS-wiring-detail.png) · [Three views of the broader CNS](figures/diagrams/MaleCNS-three-views.svg)
 
 MaleCNS data are credited to FlyEM at HHMI Janelia, the University of Cambridge, the MRC Laboratory of Molecular Biology and Google Research. The anatomical figures project atlas surfaces and skeletons; the three-view figure traces gallery images. [Dataset and CC BY attribution](https://male-cns.janelia.org/download/) · [Original gallery](https://male-cns.janelia.org/media/) · [Archived model wiring](data/NeuroForge_RSI_TrackA_Phase3C_GPU_Results.zip)
 
